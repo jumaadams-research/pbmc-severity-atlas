@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pbmc-severity-atlas"
+version = "1.0.0"
+description = "Cross-study immune atlas with a reusable scANVI reference model and held-out replication"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Juma Adams Awiti"}]
+dependencies = [
+  "anndata>=0.10", "scanpy>=1.10", "scvi-tools>=1.2", "scib-metrics>=0.5", "harmonypy>=0.0.10",
+  "pertpy>=1.0", "liana>=1.4", "scikit-learn>=1.4", "statsmodels>=0.14", "pandas>=2.1", "numpy>=1.26",
+  "matplotlib>=3.8", "pyyaml", "tabulate", "scrublet", "cellxgene-census>=1.15", "snakemake>=8",
+]
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff"]
+publish = ["huggingface_hub>=0.23"]
+[project.scripts]
+atlas = "atlas.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.setuptools.package-data]
+atlas = ["explorer_template.html"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::FutureWarning", "ignore::UserWarning"]
+
+[tool.ruff]
+line-length = 120

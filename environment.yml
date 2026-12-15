@@ -1,0 +1,14 @@
+# conda env create -f environment.yml && conda activate atlas && pip install -e .
+name: atlas
+channels: [conda-forge, bioconda]
+dependencies:
+  - python=3.11
+  - pip
+  - snakemake>=8
+  - r-base>=4.3
+  - bioconductor-edger>=4
+  - bioconductor-limma
+  - r-seurat>=5                 # only for the seurat_rpca benchmark arm
+  - r-matrix
+  - pip:
+      - -e .[dev,publish]

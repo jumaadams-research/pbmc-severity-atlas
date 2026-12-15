@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this atlas or its reference model, please cite it as below."
+title: "pbmc-severity-atlas: a cross-study immune atlas with a reusable reference model"
+authors:
+  - family-names: Awiti
+    given-names: Juma Adams
+    orcid: "https://orcid.org/0009-0001-4548-2758"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/jumaadams-research/pbmc-severity-atlas"
