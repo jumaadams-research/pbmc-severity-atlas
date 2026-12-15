@@ -1,0 +1,11 @@
+data/
+data_test/
+results/
+results_test/
+!results_example/
+.snakemake/
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
+*.h5ad
+*.pt
