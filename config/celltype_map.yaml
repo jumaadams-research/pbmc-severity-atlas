@@ -1,0 +1,29 @@
+# Map author cell-type labels (Cell Ontology names, as standardised by
+# CELLxGENE) to one shared atlas level. Ordered regex rules, first match wins.
+#
+# Labels coarser than the atlas level (e.g. plain "B cell", "T cell",
+# "monocyte") are NOT forced into a fine class. They become "Unknown"
+# (unlabelled for scANVI, which then predicts them) and keep a `parent` so the
+# label-transfer evaluation can still score them at their own resolution.
+unknown_label: Unknown
+rules:
+  - {pattern: 'regulatory T', label: Treg, parent: T}
+  - {pattern: 'mucosal invariant|gamma-delta|natural killer T|double negative|innate lymphoid', label: other T, parent: T}
+  - {pattern: 'CD4', label: CD4 T, parent: T}
+  - {pattern: 'CD8', label: CD8 T, parent: T}
+  - {pattern: 'natural killer', label: NK, parent: NK}
+  - {pattern: 'plasmablast|plasma cell', label: Plasmablast, parent: B}
+  - {pattern: 'naive B|transitional B', label: B naive, parent: B}
+  - {pattern: 'memory B|class switched', label: B memory, parent: B}
+  - {pattern: 'CD14-low|CD16-positive monocyte|non-classical monocyte', label: CD16 Mono, parent: Mono}
+  - {pattern: 'CD14-positive monocyte|classical monocyte', label: CD14 Mono, parent: Mono}
+  - {pattern: 'plasmacytoid', label: pDC, parent: DC}
+  - {pattern: 'dendritic', label: cDC, parent: DC}
+  - {pattern: 'platelet|megakaryocyte', label: Platelet, parent: Platelet}
+  - {pattern: 'erythro', label: Erythrocyte, parent: Erythrocyte}
+  - {pattern: 'hematopoietic|progenitor|stem cell', label: HSPC, parent: HSPC}
+  # generic labels: coarser than the atlas -> unlabelled, parent kept
+  - {pattern: '^(T cell|alpha-beta T cell|mature alpha-beta T cell|lymphocyte of B lineage)$', label: Unknown, parent: T}
+  - {pattern: '^(B cell|mature B cell)$', label: Unknown, parent: B}
+  - {pattern: '^monocyte$', label: Unknown, parent: Mono}
+  - {pattern: '^(unknown|unassigned|doublet|na|nan|)$', label: Unknown, parent: Unknown}

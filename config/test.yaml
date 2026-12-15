@@ -1,0 +1,44 @@
+# End-to-end test on the simulated six-study cohort (runs on a laptop CPU,
+# ~15 min). Same pipeline, same rules as the real run; only data source and
+# sizes differ. Used by CI on a smaller subsample (see .github/workflows).
+run_name: simulated_6_studies
+title: "Simulated PBMC severity atlas (pipeline test)"
+mode: simulate
+results_dir: results_test
+data_dir: data_test
+threads: 2
+simulate: {seed: 0, n_background: 1300}
+
+studies:
+  S1_newcastle: {cohort: train}
+  S2_berlin:    {cohort: train}
+  S3_seattle:   {cohort: train}
+  S4_stanford:  {cohort: train}
+  S5_cambridge: {cohort: heldout}
+  S6_seoul:     {cohort: heldout}
+
+metadata_map: config/metadata_map.sim.yaml
+severity_vocab: config/severity_vocab.yaml
+celltype_map: config/celltype_map.yaml
+
+qc: {nmads: 5, nmads_mt: 3, max_pct_mt: 20, min_counts: 300, min_genes: 150, doublets: true,
+     expected_doublet_rate: 0.06, ambient_min_rho: 0.10, ambient_fold_over_median: 2.0,
+     ambient_exclude_flagged: true, min_cells_per_sample: 50}
+merge: {n_hvg: 1000, max_cells_per_sample: 600, min_cells_per_gene: 10}
+integration:
+  batch_key: study
+  methods: [pca, harmony, scvi, scanvi]      # seurat_rpca needs r-seurat (enabled in config.yaml)
+  n_pcs: 30
+  seed: 0
+  scvi: {n_latent: 20, max_epochs: 60, scanvi_epochs: 15, query_epochs: 60, batch_size: 512, n_samples_per_label: 100}
+benchmark: {max_cells: 30000, n_jobs: 2, selection_pool: all}
+annotation: {heldout_label_source: predicted}
+pseudobulk: {min_cells_per_pseudobulk: 10, min_samples_per_celltype: 6, covariates: "study,sex", min_samples_per_group: 3}
+milo: {k: 30, prop: 0.1, spatial_fdr: 0.1, min_annotation_frac: 0.6}
+programs: {cell_types: [CD14 Mono, CD4 T, CD8 T, NK, B naive], ks: [3, 5, 7], seeds: [0, 1, 2],
+           min_stability: 0.9, n_hvg: 800, max_cells: 8000}
+ccc: {resource: consensus, expr_prop: 0.1, n_perms: 100, max_cells_per_group: 15000,
+      specific_rank: 0.05, nonspecific_rank: 0.2}
+replication: {alpha: 0.05, replication_p: 0.05, min_lfc: 0.5, min_frac_nhoods: 0.2}
+explorer: {max_cells: 16000, title: "Simulated PBMC severity atlas",
+           subtitle: "Pipeline demonstration on six simulated studies (4 training, 2 held-out)"}

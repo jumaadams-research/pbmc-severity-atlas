@@ -1,0 +1,47 @@
+# Shared severity vocabulary. Every raw value in every study is mapped to one
+# level below, and every mapping is logged with the rule that produced it.
+# Resolution order per raw value:
+#   1. explicit per-study value map in metadata_map.yaml  (rule = "explicit")
+#   2. WHO ordinal scale number, e.g. "5", "WHO 6"         (rule = "who_scale")
+#   3. ordered regex rules below, first match wins         (rule = "regex:<pattern>")
+#   4. otherwise -> "unmapped" and the cells are excluded from severity analyses
+levels: [healthy, asymptomatic, mild, moderate, severe, critical]
+
+# Analysis groups. Asymptomatic/mild/moderate are pooled as "mild" and
+# severe/critical as "severe": the 6-level scale is not applied consistently
+# across studies (e.g. ICU vs WHO 6/7), but the hospital-oxygen boundary is.
+groups:
+  healthy: healthy
+  asymptomatic: mild
+  mild: mild
+  moderate: mild
+  severe: severe
+  critical: severe
+
+ordinal:
+  healthy: 0
+  asymptomatic: 1
+  mild: 2
+  moderate: 3
+  severe: 4
+  critical: 5
+
+# WHO Clinical Progression Scale (WHO R&D Blueprint, 2020)
+# 0 uninfected; 1-3 ambulatory; 4-5 hospitalised, no or mask oxygen;
+# 6-9 hospitalised severe (high-flow / ventilation); 10 dead.
+# Many 2020 datasets used the older 8-point WHO ordinal scale instead
+# (0 uninfected ... 3-4 hospitalised mild ... 5-7 severe ... 8 dead).
+# Pick the scale per study in metadata_map.yaml (who_scale: ordinal8 | cps10).
+who_scales:
+  ordinal8: {0: healthy, 1: mild, 2: mild, 3: moderate, 4: moderate, 5: severe, 6: critical, 7: critical, 8: critical}
+  cps10: {0: healthy, 1: mild, 2: mild, 3: mild, 4: moderate, 5: moderate, 6: severe, 7: critical, 8: critical, 9: critical, 10: critical}
+
+rules:
+  - {pattern: '^(healthy|control|hc|normal|uninfected|healthy control|covid-19 negative|negative)$', level: healthy}
+  - {pattern: 'healthy|control', level: healthy}
+  - {pattern: 'asymptomatic', level: asymptomatic}
+  - {pattern: 'critical|icu|intensive|fatal|deceased|death|ventilat|ecmo', level: critical}
+  - {pattern: 'severe', level: severe}
+  - {pattern: 'non[- ]?hospitali|outpatient|ambulatory|convalescent', level: mild}
+  - {pattern: 'moderate|hospitali[sz]ed|ward', level: moderate}
+  - {pattern: 'mild', level: mild}

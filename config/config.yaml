@@ -1,0 +1,95 @@
+# Real run: COVID-19 PBMC studies from CELLxGENE Census.
+# Workflow: 1) `atlas discover` lists eligible studies -> 2) fill `studies` below
+# 3) inspect results/harmonise/*_columns.tsv after the first run and complete
+#    config/metadata_map.yaml -> 4) run the full pipeline.
+run_name: covid19_pbmc
+title: "COVID-19 PBMC severity atlas"
+mode: census                     # census | simulate
+results_dir: results
+data_dir: data
+threads: 4
+
+census:
+  version: "2025-01-30"          # pin an LTS release for reproducibility
+  organism: homo_sapiens
+  disease: COVID-19
+  control_disease: normal
+  tissue_general: blood
+  tissue_keep: [blood, peripheral blood mononuclear cell, venous blood]
+  assays: ["10x 3' v2", "10x 3' v3", "10x 5' v1", "10x 5' v2"]
+  min_disease_donors: 8
+  max_cells_per_study: 400000    # memory guard for Kaggle (30 GB RAM)
+
+# study_key: {dataset_id: <Census dataset_id>, cohort: train | heldout}
+# Fill from results/census/candidates.csv. Hold out 1-2 complete studies that
+# span all severity groups (ideally from a different centre/assay than training).
+studies:
+  # stephenson_2021: {dataset_id: "<id>", cohort: train}
+  # schulte_2020:    {dataset_id: "<id>", cohort: train}
+  # wilk_2020:       {dataset_id: "<id>", cohort: train}
+  # ren_2021:        {dataset_id: "<id>", cohort: train}
+  # yoshida_2022:    {dataset_id: "<id>", cohort: heldout}
+  # combat_2022:     {dataset_id: "<id>", cohort: heldout}
+
+metadata_map: config/metadata_map.yaml
+severity_vocab: config/severity_vocab.yaml
+celltype_map: config/celltype_map.yaml
+
+qc:
+  nmads: 5
+  nmads_mt: 3
+  max_pct_mt: 20
+  min_counts: 300
+  min_genes: 150
+  doublets: true
+  expected_doublet_rate: 0.06
+  ambient_min_rho: 0.10
+  ambient_fold_over_median: 2.0
+  ambient_exclude_flagged: true
+  min_cells_per_sample: 100
+
+merge:
+  n_hvg: 3000
+  max_cells_per_sample: 1500     # donor-level analysis; caps memory and sample dominance
+  min_cells_per_gene: 20
+
+integration:
+  batch_key: study               # NOT sample: severity is donor-level
+  methods: [pca, harmony, scvi, scanvi, seurat_rpca]
+  n_pcs: 50
+  seed: 0
+  scvi: {n_latent: 30, max_epochs: 200, scanvi_epochs: 40, query_epochs: 150, batch_size: 1024, n_samples_per_label: 200}
+
+benchmark:
+  max_cells: 60000
+  n_jobs: 4
+  selection_pool: all            # all | label_free
+
+annotation:
+  heldout_label_source: predicted   # predicted (atlas user view) | author
+
+pseudobulk:
+  min_cells_per_pseudobulk: 10
+  min_samples_per_celltype: 6
+  covariates: study,sex,age
+  min_samples_per_group: 3
+
+milo: {k: 30, prop: 0.05, spatial_fdr: 0.1, min_annotation_frac: 0.6}
+
+programs:
+  cell_types: [CD14 Mono, CD16 Mono, CD4 T, CD8 T, NK, B naive, Plasmablast]
+  ks: [5, 7, 9, 11]
+  seeds: [0, 1, 2, 3]
+  min_stability: 0.9
+  n_hvg: 2000
+  max_cells: 20000
+
+ccc: {resource: consensus, expr_prop: 0.1, n_perms: 1000, max_cells_per_group: 40000,
+      specific_rank: 0.05, nonspecific_rank: 0.2}
+
+replication: {alpha: 0.05, replication_p: 0.05, min_lfc: 0.5, min_frac_nhoods: 0.2}
+
+explorer:
+  max_cells: 60000
+  title: "COVID-19 PBMC severity atlas"
+  subtitle: "Circulating immune cells across COVID-19 severity, mapped into one reference"

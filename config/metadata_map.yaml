@@ -1,0 +1,29 @@
+# Per-study metadata mapping for real Census studies.
+# After the first run, open results/harmonise/<study>_columns.tsv: it lists
+# every author column with example values and flags severity candidates.
+# Fill one block per study. Anything not set falls back to `defaults`
+# (CELLxGENE schema columns, present in every Census dataset).
+#
+# Keys
+#   donor, sample        obs columns identifying donor and sample
+#   severity             obs column holding severity / WHO score / care setting
+#   who_scale            ordinal8 | cps10, required if severity is numeric
+#   severity_values      explicit raw -> level overrides (logged as "explicit")
+#   age, sex             obs columns (age may be numeric, "50-59" or HsapDv stage)
+#   sampling_day         days from symptom onset
+#   cell_type            author label column (default: CELLxGENE `cell_type`)
+#   notes                free text copied into docs/mapping_decisions.md
+defaults:
+  donor: donor_id
+  sex: sex
+  age: development_stage
+  cell_type: cell_type
+
+studies:
+  # example (column names as used by Stephenson et al. 2021; verify in *_columns.tsv):
+  # stephenson_2021:
+  #   sample: sample_id
+  #   severity: Status_on_day_collection_summary
+  #   severity_values: {LPS_10hours: unmapped, LPS_90mins: unmapped, Non_covid: unmapped}
+  #   sampling_day: Days_from_onset
+  #   notes: LPS-stimulated and non-COVID respiratory controls excluded from severity groups.

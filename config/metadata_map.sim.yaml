@@ -1,0 +1,49 @@
+# Per-study metadata mapping for the simulated test cohort.
+# Same format as config/metadata_map.yaml used for real Census studies.
+# Keys: donor, sample, severity, severity_values (explicit raw->level),
+#       who_scale (ordinal8 | cps10), age, sex, sampling_day, cell_type, notes
+defaults:
+  donor: donor_id
+  sample: sample_id
+  sex: sex
+  age: development_stage
+  cell_type: cell_type
+
+studies:
+  S1_newcastle:
+    donor: patient_id
+    severity: Status_on_day_collection_summary
+    age: Age
+    sampling_day: Days_from_onset
+  S2_berlin:
+    donor: donor
+    severity: who_per_sample
+    who_scale: ordinal8
+    age: age_range
+    sampling_day: days_after_onset
+    notes: WHO 8-point ordinal scale recorded per sample.
+  S3_seattle:
+    donor: Donor_ID
+    severity: severity
+    notes: >
+      Pooled categories ("mild/moderate", "severe/critical") match the atlas
+      analysis groups exactly, so no information is lost at group level.
+  S4_stanford:
+    donor: subject
+    severity: disease_status
+    severity_values: {ICU: critical, hospitalised: moderate, outpatient: mild, control: healthy}
+    age: Age
+    sampling_day: DPO
+    notes: >
+      Severity recorded as care setting. ICU admission is mapped to critical
+      (severe group); general ward to moderate (mild group).
+  S5_cambridge:
+    donor: sample_donor
+    severity: Clinical status
+    age: Age
+    sampling_day: days_since_symptom_onset
+  S6_seoul:
+    donor: individual
+    severity: WHO_ordinal_scale
+    who_scale: ordinal8
+    sampling_day: sampling_day
