@@ -1,0 +1,204 @@
+# Cross-study immune atlas with a reusable reference model.
+#   snakemake -s workflow/Snakefile --configfile config/test.yaml -c 2      (simulated test)
+#   snakemake -s workflow/Snakefile --configfile config/config.yaml -c 8    (Census run)
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(workflow.basedir).parent / "src"))
+
+configfile: "config/config.yaml"
+
+R = config.get("results_dir", "results")
+D = config.get("data_dir", "data")
+STUDIES = config["studies"] or {}
+TRAIN = [s for s, v in STUDIES.items() if v["cohort"] == "train"]
+HELD = [s for s, v in STUDIES.items() if v["cohort"] == "heldout"]
+METHODS = config["integration"]["methods"]
+COHORTS = ["train", "heldout"]
+STEP = "scripts/step.py"
+THREADS = config.get("threads", 2)
+
+if not TRAIN or not HELD:
+    raise ValueError("config: need >=1 training and >=1 held-out study (see `atlas discover`).")
+
+FIGS = [f"{R}/figures/{f}.png" for f in ["qc_waterfall", "integration_benchmark", "label_transfer", "umap_atlas",
+                                          "composition", "de_landscape", "milo_da", "programs", "replication"]]
+
+
+rule all:
+    input:
+        f"{R}/REPORT.md",
+        "docs/mapping_decisions.md" if config["mode"] == "census" else f"{R}/mapping_decisions.md",
+        f"{R}/explorer/index.html",
+        f"{R}/reference_model/README.md",
+        FIGS
+
+
+# ------------------------------------------------------------------ 0. data
+if config["mode"] == "simulate":
+    rule simulate:
+        output: expand(f"{D}/raw/{{s}}.h5ad", s=list(STUDIES))
+        params: step="simulate"
+        script: STEP
+else:
+    rule download:
+        output: f"{D}/raw/{{study}}.h5ad"
+        params: step="download"
+        resources: downloads=1
+        script: STEP
+
+# ------------------------------------------------------------------ 1. harmonisation
+rule harmonise:
+    input: f"{D}/raw/{{study}}.h5ad"
+    output:
+        h5ad=f"{D}/harmonised/{{study}}.h5ad",
+        decisions=f"{R}/harmonise/{{study}}_decisions.tsv",
+        columns=f"{R}/harmonise/{{study}}_columns.tsv"
+    params: step="harmonise"
+    script: STEP
+
+# ------------------------------------------------------------------ 2. QC
+rule qc:
+    input: f"{D}/harmonised/{{study}}.h5ad"
+    output:
+        h5ad=f"{D}/qc/{{study}}.h5ad",
+        summary=f"{R}/qc/{{study}}_summary.csv",
+        thresholds=f"{R}/qc/{{study}}_thresholds.json",
+        ambient=f"{R}/qc/{{study}}_ambient.csv"
+    params: step="qc"
+    script: STEP
+
+rule merge:
+    input: expand(f"{D}/qc/{{s}}.h5ad", s=list(STUDIES))
+    output: train=f"{D}/merged/train.h5ad", heldout=f"{D}/merged/heldout.h5ad", info=f"{R}/cohorts.json"
+    params: step="merge"
+    script: STEP
+
+# ------------------------------------------------------------------ 3. integration benchmark
+rule integrate:
+    input:
+        train=f"{D}/merged/train.h5ad",
+        dep=lambda w: [f"{R}/integration/scvi.npz"] if w.method == "scanvi" else []
+    output: f"{R}/integration/{{method}}.npz"
+    params: step="integrate"
+    threads: THREADS
+    script: STEP
+
+rule benchmark:
+    input: train=f"{D}/merged/train.h5ad", emb=expand(f"{R}/integration/{{m}}.npz", m=METHODS)
+    output: csv=f"{R}/benchmark/scib_metrics.csv", choice=f"{R}/benchmark/selection.json",
+            fig=f"{R}/figures/integration_benchmark.png"
+    params: step="benchmark"
+    threads: THREADS
+    script: STEP
+
+# ------------------------------------------------------------------ 4. reference model + mapping
+rule map_query:
+    input: train=f"{D}/merged/train.h5ad", heldout=f"{D}/merged/heldout.h5ad", model=f"{R}/integration/scanvi.npz"
+    output: mapped=f"{D}/mapped/heldout_mapped.h5ad", ref_latent=f"{R}/reference/ref_latent.npz"
+    params: step="map_query"
+    threads: THREADS
+    script: STEP
+
+rule evaluate_mapping:
+    input: f"{D}/mapped/heldout_mapped.h5ad"
+    output: metrics=f"{R}/label_transfer/metrics.json", fig=f"{R}/figures/label_transfer.png"
+    params: step="evaluate_mapping"
+    script: STEP
+
+rule package_model:
+    input: model=f"{R}/integration/scanvi.npz", train=f"{D}/merged/train.h5ad", info=f"{R}/cohorts.json",
+           metrics=f"{R}/label_transfer/metrics.json", choice=f"{R}/benchmark/selection.json"
+    output: f"{R}/reference_model/README.md"
+    params: step="package_model"
+    script: STEP
+
+# ------------------------------------------------------------------ 5. biology
+rule annotate:
+    input: train=f"{D}/merged/train.h5ad", mapped=f"{D}/mapped/heldout_mapped.h5ad",
+           ref_latent=f"{R}/reference/ref_latent.npz", choice=f"{R}/benchmark/selection.json"
+    output: train=f"{D}/atlas/train.h5ad", heldout=f"{D}/atlas/heldout.h5ad", umap=f"{R}/atlas/umap.csv"
+    params: step="annotate"
+    script: STEP
+
+rule pseudobulk:
+    input: f"{D}/atlas/{{cohort}}.h5ad"
+    output: directory(f"{R}/pseudobulk/{{cohort}}")
+    params: step="pseudobulk"
+    script: STEP
+
+rule edger:
+    input: f"{R}/pseudobulk/{{cohort}}"
+    output: de=f"{R}/de/{{cohort}}_de.tsv.gz", comp=f"{R}/composition/{{cohort}}_composition.tsv"
+    params: cov=config["pseudobulk"]["covariates"], n=config["pseudobulk"]["min_samples_per_group"]
+    log: f"{R}/logs/edger_{{cohort}}.log"
+    shell: "Rscript workflow/scripts/edger_pseudobulk.R {input} {output.de} {output.comp} {params.cov} {params.n} 2> {log}"
+
+rule milo:
+    input: f"{D}/atlas/{{cohort}}.h5ad"
+    output: res=f"{R}/da/{{cohort}}_nhoods.csv", summary=f"{R}/da/{{cohort}}_summary.csv"
+    params: step="milo"
+    script: STEP
+
+rule programs:
+    input: train=f"{D}/atlas/train.h5ad", heldout=f"{D}/atlas/heldout.h5ad"
+    output: csv=f"{R}/programs/programs.csv", usage=f"{R}/programs/usage_by_sample.csv"
+    params: step="programs"
+    script: STEP
+
+rule ccc:
+    input: f"{D}/atlas/{{cohort}}.h5ad"
+    output: res=f"{R}/ccc/{{cohort}}_liana.csv", calls=f"{R}/ccc/{{cohort}}_calls.csv"
+    params: step="ccc"
+    script: STEP
+
+# ------------------------------------------------------------------ 6. replication
+rule replication:
+    input:
+        comp_train=f"{R}/composition/train_composition.tsv", comp_heldout=f"{R}/composition/heldout_composition.tsv",
+        de_train=f"{R}/de/train_de.tsv.gz", de_heldout=f"{R}/de/heldout_de.tsv.gz",
+        da_train=f"{R}/da/train_summary.csv", da_heldout=f"{R}/da/heldout_summary.csv",
+        programs=f"{R}/programs/programs.csv", ccc_train=f"{R}/ccc/train_calls.csv",
+        ccc_heldout=f"{R}/ccc/heldout_calls.csv", ccc_heldout_all=f"{R}/ccc/heldout_liana.csv",
+        info=f"{R}/cohorts.json"
+    output: summary=f"{R}/replication/summary.csv", md=f"{R}/replication/REPLICATION.md",
+            fig=f"{R}/figures/replication.png"
+    params: step="replication"
+    script: STEP
+
+# ------------------------------------------------------------------ 7. delivery
+rule figures:
+    input:
+        qc=expand(f"{R}/qc/{{s}}_summary.csv", s=list(STUDIES)),
+        train=f"{D}/atlas/train.h5ad", heldout=f"{D}/atlas/heldout.h5ad",
+        comp_train=f"{R}/composition/train_composition.tsv", comp_heldout=f"{R}/composition/heldout_composition.tsv",
+        de_train=f"{R}/de/train_de.tsv.gz", milo=f"{R}/da/train_nhoods.csv", programs=f"{R}/programs/programs.csv"
+    output:
+        qc=f"{R}/figures/qc_waterfall.png", qc_table=f"{R}/qc/qc_table.csv", umap=f"{R}/figures/umap_atlas.png",
+        comp=f"{R}/figures/composition.png", de=f"{R}/figures/de_landscape.png",
+        milo=f"{R}/figures/milo_da.png", programs=f"{R}/figures/programs.png"
+    params: step="figures"
+    script: STEP
+
+rule mapping_decisions:
+    input: dec=expand(f"{R}/harmonise/{{s}}_decisions.tsv", s=list(STUDIES)),
+           thr=expand(f"{R}/qc/{{s}}_thresholds.json", s=list(STUDIES))
+    output: "docs/mapping_decisions.md" if config["mode"] == "census" else f"{R}/mapping_decisions.md"
+    params: step="mapping_decisions"
+    script: STEP
+
+rule explorer:
+    input: train=f"{D}/atlas/train.h5ad", heldout=f"{D}/atlas/heldout.h5ad", de=f"{R}/de/train_de.tsv.gz"
+    output: html=f"{R}/explorer/index.html", data=f"{R}/explorer/data.json"
+    params: step="explorer"
+    script: STEP
+
+rule report:
+    input:
+        info=f"{R}/cohorts.json", choice=f"{R}/benchmark/selection.json", lt_metrics=f"{R}/label_transfer/metrics.json",
+        qc_table=f"{R}/qc/qc_table.csv", comp_train=f"{R}/composition/train_composition.tsv",
+        de_train=f"{R}/de/train_de.tsv.gz", rep_summary=f"{R}/replication/summary.csv",
+        programs=f"{R}/programs/programs.csv", figs=FIGS
+    output: f"{R}/REPORT.md"
+    params: step="report"
+    script: STEP
