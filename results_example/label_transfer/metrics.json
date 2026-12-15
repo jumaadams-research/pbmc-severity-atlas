@@ -1,0 +1,44 @@
+{
+  "n_cells_scored": 7927,
+  "n_cells_total": 8165,
+  "scanvi": {
+    "accuracy": 0.9857449224170556,
+    "balanced_accuracy": 0.9857630659581015,
+    "macro_f1": 0.9819385977648528,
+    "weighted_f1": 0.9857795142878902,
+    "per_study": {
+      "S5_cambridge": {
+        "accuracy": 0.9835164835164835,
+        "macro_f1": 0.9805412475727492
+      },
+      "S6_seoul": {
+        "accuracy": 0.9884799100871031,
+        "macro_f1": 0.9022047656501356
+      }
+    }
+  },
+  "knn": {
+    "accuracy": 0.9859972246751608,
+    "balanced_accuracy": 0.9811164691980454,
+    "macro_f1": 0.9803342867035658,
+    "weighted_f1": 0.986013737169092,
+    "per_study": {
+      "S5_cambridge": {
+        "accuracy": 0.9826007326007326,
+        "macro_f1": 0.9798609863284398
+      },
+      "S6_seoul": {
+        "accuracy": 0.9901657769036246,
+        "macro_f1": 0.896447300494784
+      }
+    }
+  },
+  "parent_level": {
+    "n_cells": 238,
+    "accuracy": 0.9957983193277311,
+    "author_labels": [
+      "B cell"
+    ]
+  },
+  "expected_calibration_error": 0.04089190042739225
+}
