@@ -1,0 +1,2178 @@
+sample_id,program,usage,cohort,cell_type
+S1_newcastle:S1-D01-T1,CD14Mono_P1,0.09315356,train,CD14 Mono
+S1_newcastle:S1-D02-T1,CD14Mono_P1,0.019516395,train,CD14 Mono
+S1_newcastle:S1-D03-T1,CD14Mono_P1,0.0168292,train,CD14 Mono
+S1_newcastle:S1-D04-T1,CD14Mono_P1,0.0033137402,train,CD14 Mono
+S1_newcastle:S1-D05-T1,CD14Mono_P1,0.09695029,train,CD14 Mono
+S1_newcastle:S1-D06-T1,CD14Mono_P1,0.021223726,train,CD14 Mono
+S1_newcastle:S1-D07-T1,CD14Mono_P1,0.020439485,train,CD14 Mono
+S1_newcastle:S1-D08-T1,CD14Mono_P1,0.0044071465,train,CD14 Mono
+S1_newcastle:S1-D09-T1,CD14Mono_P1,0.003428885,train,CD14 Mono
+S1_newcastle:S1-D10-T1,CD14Mono_P1,0.004348151,train,CD14 Mono
+S1_newcastle:S1-D11-T1,CD14Mono_P1,0.02116782,train,CD14 Mono
+S1_newcastle:S1-D12-T1,CD14Mono_P1,0.099640675,train,CD14 Mono
+S2_berlin:S2-D01-T1,CD14Mono_P1,0.004375305,train,CD14 Mono
+S2_berlin:S2-D02-T1,CD14Mono_P1,0.02439049,train,CD14 Mono
+S2_berlin:S2-D03-T1,CD14Mono_P1,0.020160703,train,CD14 Mono
+S2_berlin:S2-D04-T1,CD14Mono_P1,0.018510753,train,CD14 Mono
+S2_berlin:S2-D05-T1,CD14Mono_P1,0.0036512641,train,CD14 Mono
+S2_berlin:S2-D06-T1,CD14Mono_P1,0.031333037,train,CD14 Mono
+S2_berlin:S2-D07-T1,CD14Mono_P1,0.031801384,train,CD14 Mono
+S2_berlin:S2-D08-T1,CD14Mono_P1,0.019281117,train,CD14 Mono
+S2_berlin:S2-D09-T1,CD14Mono_P1,0.017914318,train,CD14 Mono
+S2_berlin:S2-D10-T1,CD14Mono_P1,0.0036300088,train,CD14 Mono
+S2_berlin:S2-D11-T1,CD14Mono_P1,0.030919056,train,CD14 Mono
+S3_seattle:S3-D01-T1,CD14Mono_P1,0.0014607548,train,CD14 Mono
+S3_seattle:S3-D02-T1,CD14Mono_P1,0.002798389,train,CD14 Mono
+S3_seattle:S3-D03-T1,CD14Mono_P1,0.012399945,train,CD14 Mono
+S3_seattle:S3-D04-T1,CD14Mono_P1,0.06203815,train,CD14 Mono
+S3_seattle:S3-D05-T1,CD14Mono_P1,0.010041392,train,CD14 Mono
+S3_seattle:S3-D06-T1,CD14Mono_P1,0.063973755,train,CD14 Mono
+S3_seattle:S3-D07-T1,CD14Mono_P1,0.062336802,train,CD14 Mono
+S3_seattle:S3-D08-T1,CD14Mono_P1,0.01072288,train,CD14 Mono
+S3_seattle:S3-D09-T1,CD14Mono_P1,0.010358702,train,CD14 Mono
+S3_seattle:S3-D10-T1,CD14Mono_P1,0.0021754396,train,CD14 Mono
+S4_stanford:S4-D01-T1,CD14Mono_P1,0.16110827,train,CD14 Mono
+S4_stanford:S4-D02-T1,CD14Mono_P1,0.16120638,train,CD14 Mono
+S4_stanford:S4-D03-T1,CD14Mono_P1,0.023608247,train,CD14 Mono
+S4_stanford:S4-D04-T1,CD14Mono_P1,0.024634926,train,CD14 Mono
+S4_stanford:S4-D05-T1,CD14Mono_P1,0.0043495987,train,CD14 Mono
+S4_stanford:S4-D06-T1,CD14Mono_P1,0.0037819708,train,CD14 Mono
+S4_stanford:S4-D07-T1,CD14Mono_P1,0.025006084,train,CD14 Mono
+S4_stanford:S4-D08-T1,CD14Mono_P1,0.003430436,train,CD14 Mono
+S4_stanford:S4-D09-T1,CD14Mono_P1,0.020731367,train,CD14 Mono
+S4_stanford:S4-D10-T1,CD14Mono_P1,0.16212109,train,CD14 Mono
+S1_newcastle:S1-D01-T1,CD14Mono_P2,0.013819806,train,CD14 Mono
+S1_newcastle:S1-D02-T1,CD14Mono_P2,0.008128343,train,CD14 Mono
+S1_newcastle:S1-D03-T1,CD14Mono_P2,0.010488615,train,CD14 Mono
+S1_newcastle:S1-D04-T1,CD14Mono_P2,0.009042754,train,CD14 Mono
+S1_newcastle:S1-D05-T1,CD14Mono_P2,0.011590733,train,CD14 Mono
+S1_newcastle:S1-D06-T1,CD14Mono_P2,0.008516951,train,CD14 Mono
+S1_newcastle:S1-D07-T1,CD14Mono_P2,0.008340108,train,CD14 Mono
+S1_newcastle:S1-D08-T1,CD14Mono_P2,0.009760616,train,CD14 Mono
+S1_newcastle:S1-D09-T1,CD14Mono_P2,0.008389149,train,CD14 Mono
+S1_newcastle:S1-D10-T1,CD14Mono_P2,0.009030693,train,CD14 Mono
+S1_newcastle:S1-D11-T1,CD14Mono_P2,0.008126086,train,CD14 Mono
+S1_newcastle:S1-D12-T1,CD14Mono_P2,0.013494629,train,CD14 Mono
+S2_berlin:S2-D01-T1,CD14Mono_P2,0.009035246,train,CD14 Mono
+S2_berlin:S2-D02-T1,CD14Mono_P2,0.016623633,train,CD14 Mono
+S2_berlin:S2-D03-T1,CD14Mono_P2,0.010734702,train,CD14 Mono
+S2_berlin:S2-D04-T1,CD14Mono_P2,0.008448512,train,CD14 Mono
+S2_berlin:S2-D05-T1,CD14Mono_P2,0.007454912,train,CD14 Mono
+S2_berlin:S2-D06-T1,CD14Mono_P2,0.015410851,train,CD14 Mono
+S2_berlin:S2-D07-T1,CD14Mono_P2,0.015062054,train,CD14 Mono
+S2_berlin:S2-D08-T1,CD14Mono_P2,0.00982711,train,CD14 Mono
+S2_berlin:S2-D09-T1,CD14Mono_P2,0.009813691,train,CD14 Mono
+S2_berlin:S2-D10-T1,CD14Mono_P2,0.0078022256,train,CD14 Mono
+S2_berlin:S2-D11-T1,CD14Mono_P2,0.016628843,train,CD14 Mono
+S3_seattle:S3-D01-T1,CD14Mono_P2,0.005918805,train,CD14 Mono
+S3_seattle:S3-D02-T1,CD14Mono_P2,0.0065944945,train,CD14 Mono
+S3_seattle:S3-D03-T1,CD14Mono_P2,0.006025779,train,CD14 Mono
+S3_seattle:S3-D04-T1,CD14Mono_P2,0.009383837,train,CD14 Mono
+S3_seattle:S3-D05-T1,CD14Mono_P2,0.007119117,train,CD14 Mono
+S3_seattle:S3-D06-T1,CD14Mono_P2,0.008362764,train,CD14 Mono
+S3_seattle:S3-D07-T1,CD14Mono_P2,0.008360372,train,CD14 Mono
+S3_seattle:S3-D08-T1,CD14Mono_P2,0.0056777284,train,CD14 Mono
+S3_seattle:S3-D09-T1,CD14Mono_P2,0.0064834794,train,CD14 Mono
+S3_seattle:S3-D10-T1,CD14Mono_P2,0.006317074,train,CD14 Mono
+S4_stanford:S4-D01-T1,CD14Mono_P2,0.15276402,train,CD14 Mono
+S4_stanford:S4-D02-T1,CD14Mono_P2,0.1565518,train,CD14 Mono
+S4_stanford:S4-D03-T1,CD14Mono_P2,0.06998526,train,CD14 Mono
+S4_stanford:S4-D04-T1,CD14Mono_P2,0.06646974,train,CD14 Mono
+S4_stanford:S4-D05-T1,CD14Mono_P2,0.059572626,train,CD14 Mono
+S4_stanford:S4-D06-T1,CD14Mono_P2,0.056602586,train,CD14 Mono
+S4_stanford:S4-D07-T1,CD14Mono_P2,0.070556685,train,CD14 Mono
+S4_stanford:S4-D08-T1,CD14Mono_P2,0.056517933,train,CD14 Mono
+S4_stanford:S4-D09-T1,CD14Mono_P2,0.06582924,train,CD14 Mono
+S4_stanford:S4-D10-T1,CD14Mono_P2,0.15930018,train,CD14 Mono
+S1_newcastle:S1-D01-T1,CD14Mono_P3,0.0045545413,train,CD14 Mono
+S1_newcastle:S1-D02-T1,CD14Mono_P3,0.0015454399,train,CD14 Mono
+S1_newcastle:S1-D03-T1,CD14Mono_P3,0.0021457602,train,CD14 Mono
+S1_newcastle:S1-D04-T1,CD14Mono_P3,0.0019459452,train,CD14 Mono
+S1_newcastle:S1-D05-T1,CD14Mono_P3,0.0049514086,train,CD14 Mono
+S1_newcastle:S1-D06-T1,CD14Mono_P3,0.0018538221,train,CD14 Mono
+S1_newcastle:S1-D07-T1,CD14Mono_P3,0.0019002261,train,CD14 Mono
+S1_newcastle:S1-D08-T1,CD14Mono_P3,0.0027193625,train,CD14 Mono
+S1_newcastle:S1-D09-T1,CD14Mono_P3,0.0023097198,train,CD14 Mono
+S1_newcastle:S1-D10-T1,CD14Mono_P3,0.002082811,train,CD14 Mono
+S1_newcastle:S1-D11-T1,CD14Mono_P3,0.0015736584,train,CD14 Mono
+S1_newcastle:S1-D12-T1,CD14Mono_P3,0.0073056812,train,CD14 Mono
+S2_berlin:S2-D01-T1,CD14Mono_P3,0.004144921,train,CD14 Mono
+S2_berlin:S2-D02-T1,CD14Mono_P3,0.15571524,train,CD14 Mono
+S2_berlin:S2-D03-T1,CD14Mono_P3,0.0028162901,train,CD14 Mono
+S2_berlin:S2-D04-T1,CD14Mono_P3,0.0023227257,train,CD14 Mono
+S2_berlin:S2-D05-T1,CD14Mono_P3,0.004379751,train,CD14 Mono
+S2_berlin:S2-D06-T1,CD14Mono_P3,0.16157931,train,CD14 Mono
+S2_berlin:S2-D07-T1,CD14Mono_P3,0.1674523,train,CD14 Mono
+S2_berlin:S2-D08-T1,CD14Mono_P3,0.0026723943,train,CD14 Mono
+S2_berlin:S2-D09-T1,CD14Mono_P3,0.0032199146,train,CD14 Mono
+S2_berlin:S2-D10-T1,CD14Mono_P3,0.0029250088,train,CD14 Mono
+S2_berlin:S2-D11-T1,CD14Mono_P3,0.16338263,train,CD14 Mono
+S3_seattle:S3-D01-T1,CD14Mono_P3,0.00075874926,train,CD14 Mono
+S3_seattle:S3-D02-T1,CD14Mono_P3,0.0011452729,train,CD14 Mono
+S3_seattle:S3-D03-T1,CD14Mono_P3,0.0011937277,train,CD14 Mono
+S3_seattle:S3-D04-T1,CD14Mono_P3,0.0038721086,train,CD14 Mono
+S3_seattle:S3-D05-T1,CD14Mono_P3,0.0016747678,train,CD14 Mono
+S3_seattle:S3-D06-T1,CD14Mono_P3,0.0039987997,train,CD14 Mono
+S3_seattle:S3-D07-T1,CD14Mono_P3,0.0043172985,train,CD14 Mono
+S3_seattle:S3-D08-T1,CD14Mono_P3,0.0018127721,train,CD14 Mono
+S3_seattle:S3-D09-T1,CD14Mono_P3,0.00095743884,train,CD14 Mono
+S3_seattle:S3-D10-T1,CD14Mono_P3,0.0019109433,train,CD14 Mono
+S4_stanford:S4-D01-T1,CD14Mono_P3,0.00985582,train,CD14 Mono
+S4_stanford:S4-D02-T1,CD14Mono_P3,0.006317184,train,CD14 Mono
+S4_stanford:S4-D03-T1,CD14Mono_P3,0.0019175013,train,CD14 Mono
+S4_stanford:S4-D04-T1,CD14Mono_P3,0.0019305389,train,CD14 Mono
+S4_stanford:S4-D05-T1,CD14Mono_P3,0.0020352046,train,CD14 Mono
+S4_stanford:S4-D06-T1,CD14Mono_P3,0.0020582313,train,CD14 Mono
+S4_stanford:S4-D07-T1,CD14Mono_P3,0.0016426254,train,CD14 Mono
+S4_stanford:S4-D08-T1,CD14Mono_P3,0.0021475893,train,CD14 Mono
+S4_stanford:S4-D09-T1,CD14Mono_P3,0.0019518477,train,CD14 Mono
+S4_stanford:S4-D10-T1,CD14Mono_P3,0.0080561675,train,CD14 Mono
+S1_newcastle:S1-D01-T1,CD14Mono_P4,0.3812121,train,CD14 Mono
+S1_newcastle:S1-D02-T1,CD14Mono_P4,0.22074223,train,CD14 Mono
+S1_newcastle:S1-D03-T1,CD14Mono_P4,0.21255739,train,CD14 Mono
+S1_newcastle:S1-D04-T1,CD14Mono_P4,0.18718214,train,CD14 Mono
+S1_newcastle:S1-D05-T1,CD14Mono_P4,0.39686027,train,CD14 Mono
+S1_newcastle:S1-D06-T1,CD14Mono_P4,0.22898084,train,CD14 Mono
+S1_newcastle:S1-D07-T1,CD14Mono_P4,0.22649197,train,CD14 Mono
+S1_newcastle:S1-D08-T1,CD14Mono_P4,0.1942698,train,CD14 Mono
+S1_newcastle:S1-D09-T1,CD14Mono_P4,0.19771683,train,CD14 Mono
+S1_newcastle:S1-D10-T1,CD14Mono_P4,0.19644317,train,CD14 Mono
+S1_newcastle:S1-D11-T1,CD14Mono_P4,0.22680384,train,CD14 Mono
+S1_newcastle:S1-D12-T1,CD14Mono_P4,0.3966867,train,CD14 Mono
+S2_berlin:S2-D01-T1,CD14Mono_P4,0.043217514,train,CD14 Mono
+S2_berlin:S2-D02-T1,CD14Mono_P4,0.074043065,train,CD14 Mono
+S2_berlin:S2-D03-T1,CD14Mono_P4,0.055552714,train,CD14 Mono
+S2_berlin:S2-D04-T1,CD14Mono_P4,0.045719557,train,CD14 Mono
+S2_berlin:S2-D05-T1,CD14Mono_P4,0.037625097,train,CD14 Mono
+S2_berlin:S2-D06-T1,CD14Mono_P4,0.07650468,train,CD14 Mono
+S2_berlin:S2-D07-T1,CD14Mono_P4,0.086589485,train,CD14 Mono
+S2_berlin:S2-D08-T1,CD14Mono_P4,0.04752507,train,CD14 Mono
+S2_berlin:S2-D09-T1,CD14Mono_P4,0.04517779,train,CD14 Mono
+S2_berlin:S2-D10-T1,CD14Mono_P4,0.041614965,train,CD14 Mono
+S2_berlin:S2-D11-T1,CD14Mono_P4,0.08311239,train,CD14 Mono
+S3_seattle:S3-D01-T1,CD14Mono_P4,0.029544277,train,CD14 Mono
+S3_seattle:S3-D02-T1,CD14Mono_P4,0.035477143,train,CD14 Mono
+S3_seattle:S3-D03-T1,CD14Mono_P4,0.03531078,train,CD14 Mono
+S3_seattle:S3-D04-T1,CD14Mono_P4,0.0548105,train,CD14 Mono
+S3_seattle:S3-D05-T1,CD14Mono_P4,0.042913932,train,CD14 Mono
+S3_seattle:S3-D06-T1,CD14Mono_P4,0.057880193,train,CD14 Mono
+S3_seattle:S3-D07-T1,CD14Mono_P4,0.049925774,train,CD14 Mono
+S3_seattle:S3-D08-T1,CD14Mono_P4,0.033912327,train,CD14 Mono
+S3_seattle:S3-D09-T1,CD14Mono_P4,0.035299215,train,CD14 Mono
+S3_seattle:S3-D10-T1,CD14Mono_P4,0.031979933,train,CD14 Mono
+S4_stanford:S4-D01-T1,CD14Mono_P4,0.09496561,train,CD14 Mono
+S4_stanford:S4-D02-T1,CD14Mono_P4,0.09184457,train,CD14 Mono
+S4_stanford:S4-D03-T1,CD14Mono_P4,0.054387346,train,CD14 Mono
+S4_stanford:S4-D04-T1,CD14Mono_P4,0.046014242,train,CD14 Mono
+S4_stanford:S4-D05-T1,CD14Mono_P4,0.039079875,train,CD14 Mono
+S4_stanford:S4-D06-T1,CD14Mono_P4,0.040116206,train,CD14 Mono
+S4_stanford:S4-D07-T1,CD14Mono_P4,0.048458625,train,CD14 Mono
+S4_stanford:S4-D08-T1,CD14Mono_P4,0.039894693,train,CD14 Mono
+S4_stanford:S4-D09-T1,CD14Mono_P4,0.048896413,train,CD14 Mono
+S4_stanford:S4-D10-T1,CD14Mono_P4,0.09135318,train,CD14 Mono
+S1_newcastle:S1-D01-T1,CD14Mono_P5,0.13314374,train,CD14 Mono
+S1_newcastle:S1-D02-T1,CD14Mono_P5,0.067057475,train,CD14 Mono
+S1_newcastle:S1-D03-T1,CD14Mono_P5,0.06549393,train,CD14 Mono
+S1_newcastle:S1-D04-T1,CD14Mono_P5,0.06977234,train,CD14 Mono
+S1_newcastle:S1-D05-T1,CD14Mono_P5,0.12818071,train,CD14 Mono
+S1_newcastle:S1-D06-T1,CD14Mono_P5,0.07911281,train,CD14 Mono
+S1_newcastle:S1-D07-T1,CD14Mono_P5,0.0837397,train,CD14 Mono
+S1_newcastle:S1-D08-T1,CD14Mono_P5,0.06858349,train,CD14 Mono
+S1_newcastle:S1-D09-T1,CD14Mono_P5,0.074931115,train,CD14 Mono
+S1_newcastle:S1-D10-T1,CD14Mono_P5,0.06729228,train,CD14 Mono
+S1_newcastle:S1-D11-T1,CD14Mono_P5,0.07722696,train,CD14 Mono
+S1_newcastle:S1-D12-T1,CD14Mono_P5,0.11394715,train,CD14 Mono
+S2_berlin:S2-D01-T1,CD14Mono_P5,0.07219188,train,CD14 Mono
+S2_berlin:S2-D02-T1,CD14Mono_P5,0.115279056,train,CD14 Mono
+S2_berlin:S2-D03-T1,CD14Mono_P5,0.08114681,train,CD14 Mono
+S2_berlin:S2-D04-T1,CD14Mono_P5,0.07123276,train,CD14 Mono
+S2_berlin:S2-D05-T1,CD14Mono_P5,0.06834424,train,CD14 Mono
+S2_berlin:S2-D06-T1,CD14Mono_P5,0.12050192,train,CD14 Mono
+S2_berlin:S2-D07-T1,CD14Mono_P5,0.12633492,train,CD14 Mono
+S2_berlin:S2-D08-T1,CD14Mono_P5,0.08253022,train,CD14 Mono
+S2_berlin:S2-D09-T1,CD14Mono_P5,0.07592359,train,CD14 Mono
+S2_berlin:S2-D10-T1,CD14Mono_P5,0.08195268,train,CD14 Mono
+S2_berlin:S2-D11-T1,CD14Mono_P5,0.11798745,train,CD14 Mono
+S3_seattle:S3-D01-T1,CD14Mono_P5,0.20820883,train,CD14 Mono
+S3_seattle:S3-D02-T1,CD14Mono_P5,0.21880068,train,CD14 Mono
+S3_seattle:S3-D03-T1,CD14Mono_P5,0.21742424,train,CD14 Mono
+S3_seattle:S3-D04-T1,CD14Mono_P5,0.35105154,train,CD14 Mono
+S3_seattle:S3-D05-T1,CD14Mono_P5,0.21909608,train,CD14 Mono
+S3_seattle:S3-D06-T1,CD14Mono_P5,0.35663483,train,CD14 Mono
+S3_seattle:S3-D07-T1,CD14Mono_P5,0.36515576,train,CD14 Mono
+S3_seattle:S3-D08-T1,CD14Mono_P5,0.21892722,train,CD14 Mono
+S3_seattle:S3-D09-T1,CD14Mono_P5,0.22938919,train,CD14 Mono
+S3_seattle:S3-D10-T1,CD14Mono_P5,0.2005603,train,CD14 Mono
+S4_stanford:S4-D01-T1,CD14Mono_P5,0.12044133,train,CD14 Mono
+S4_stanford:S4-D02-T1,CD14Mono_P5,0.12531146,train,CD14 Mono
+S4_stanford:S4-D03-T1,CD14Mono_P5,0.07426359,train,CD14 Mono
+S4_stanford:S4-D04-T1,CD14Mono_P5,0.080487244,train,CD14 Mono
+S4_stanford:S4-D05-T1,CD14Mono_P5,0.067661986,train,CD14 Mono
+S4_stanford:S4-D06-T1,CD14Mono_P5,0.058061343,train,CD14 Mono
+S4_stanford:S4-D07-T1,CD14Mono_P5,0.071004175,train,CD14 Mono
+S4_stanford:S4-D08-T1,CD14Mono_P5,0.05692827,train,CD14 Mono
+S4_stanford:S4-D09-T1,CD14Mono_P5,0.07574985,train,CD14 Mono
+S4_stanford:S4-D10-T1,CD14Mono_P5,0.12503868,train,CD14 Mono
+S1_newcastle:S1-D01-T1,CD14Mono_P6,0.28464177,train,CD14 Mono
+S1_newcastle:S1-D02-T1,CD14Mono_P6,0.6115183,train,CD14 Mono
+S1_newcastle:S1-D03-T1,CD14Mono_P6,0.6177079,train,CD14 Mono
+S1_newcastle:S1-D04-T1,CD14Mono_P6,0.6566178,train,CD14 Mono
+S1_newcastle:S1-D05-T1,CD14Mono_P6,0.27000603,train,CD14 Mono
+S1_newcastle:S1-D06-T1,CD14Mono_P6,0.5882713,train,CD14 Mono
+S1_newcastle:S1-D07-T1,CD14Mono_P6,0.5850594,train,CD14 Mono
+S1_newcastle:S1-D08-T1,CD14Mono_P6,0.6577181,train,CD14 Mono
+S1_newcastle:S1-D09-T1,CD14Mono_P6,0.64745086,train,CD14 Mono
+S1_newcastle:S1-D10-T1,CD14Mono_P6,0.6473188,train,CD14 Mono
+S1_newcastle:S1-D11-T1,CD14Mono_P6,0.5931608,train,CD14 Mono
+S1_newcastle:S1-D12-T1,CD14Mono_P6,0.28858167,train,CD14 Mono
+S2_berlin:S2-D01-T1,CD14Mono_P6,0.51691914,train,CD14 Mono
+S2_berlin:S2-D02-T1,CD14Mono_P6,0.35325748,train,CD14 Mono
+S2_berlin:S2-D03-T1,CD14Mono_P6,0.4287585,train,CD14 Mono
+S2_berlin:S2-D04-T1,CD14Mono_P6,0.466891,train,CD14 Mono
+S2_berlin:S2-D05-T1,CD14Mono_P6,0.54806596,train,CD14 Mono
+S2_berlin:S2-D06-T1,CD14Mono_P6,0.3155105,train,CD14 Mono
+S2_berlin:S2-D07-T1,CD14Mono_P6,0.29150712,train,CD14 Mono
+S2_berlin:S2-D08-T1,CD14Mono_P6,0.44418657,train,CD14 Mono
+S2_berlin:S2-D09-T1,CD14Mono_P6,0.45422354,train,CD14 Mono
+S2_berlin:S2-D10-T1,CD14Mono_P6,0.51159084,train,CD14 Mono
+S2_berlin:S2-D11-T1,CD14Mono_P6,0.32141003,train,CD14 Mono
+S3_seattle:S3-D01-T1,CD14Mono_P6,0.6915016,train,CD14 Mono
+S3_seattle:S3-D02-T1,CD14Mono_P6,0.66565955,train,CD14 Mono
+S3_seattle:S3-D03-T1,CD14Mono_P6,0.6701291,train,CD14 Mono
+S3_seattle:S3-D04-T1,CD14Mono_P6,0.43734735,train,CD14 Mono
+S3_seattle:S3-D05-T1,CD14Mono_P6,0.66190124,train,CD14 Mono
+S3_seattle:S3-D06-T1,CD14Mono_P6,0.44320795,train,CD14 Mono
+S3_seattle:S3-D07-T1,CD14Mono_P6,0.42560044,train,CD14 Mono
+S3_seattle:S3-D08-T1,CD14Mono_P6,0.68022025,train,CD14 Mono
+S3_seattle:S3-D09-T1,CD14Mono_P6,0.6564286,train,CD14 Mono
+S3_seattle:S3-D10-T1,CD14Mono_P6,0.7003717,train,CD14 Mono
+S4_stanford:S4-D01-T1,CD14Mono_P6,0.33975795,train,CD14 Mono
+S4_stanford:S4-D02-T1,CD14Mono_P6,0.34428647,train,CD14 Mono
+S4_stanford:S4-D03-T1,CD14Mono_P6,0.7048489,train,CD14 Mono
+S4_stanford:S4-D04-T1,CD14Mono_P6,0.70751053,train,CD14 Mono
+S4_stanford:S4-D05-T1,CD14Mono_P6,0.7577741,train,CD14 Mono
+S4_stanford:S4-D06-T1,CD14Mono_P6,0.77581453,train,CD14 Mono
+S4_stanford:S4-D07-T1,CD14Mono_P6,0.71315,train,CD14 Mono
+S4_stanford:S4-D08-T1,CD14Mono_P6,0.76968867,train,CD14 Mono
+S4_stanford:S4-D09-T1,CD14Mono_P6,0.71339834,train,CD14 Mono
+S4_stanford:S4-D10-T1,CD14Mono_P6,0.33119133,train,CD14 Mono
+S1_newcastle:S1-D01-T1,CD14Mono_P7,0.08947449,train,CD14 Mono
+S1_newcastle:S1-D02-T1,CD14Mono_P7,0.0714918,train,CD14 Mono
+S1_newcastle:S1-D03-T1,CD14Mono_P7,0.07477716,train,CD14 Mono
+S1_newcastle:S1-D04-T1,CD14Mono_P7,0.07212525,train,CD14 Mono
+S1_newcastle:S1-D05-T1,CD14Mono_P7,0.09146055,train,CD14 Mono
+S1_newcastle:S1-D06-T1,CD14Mono_P7,0.07204052,train,CD14 Mono
+S1_newcastle:S1-D07-T1,CD14Mono_P7,0.0740291,train,CD14 Mono
+S1_newcastle:S1-D08-T1,CD14Mono_P7,0.06254144,train,CD14 Mono
+S1_newcastle:S1-D09-T1,CD14Mono_P7,0.06577341,train,CD14 Mono
+S1_newcastle:S1-D10-T1,CD14Mono_P7,0.07348412,train,CD14 Mono
+S1_newcastle:S1-D11-T1,CD14Mono_P7,0.071940795,train,CD14 Mono
+S1_newcastle:S1-D12-T1,CD14Mono_P7,0.08034351,train,CD14 Mono
+S2_berlin:S2-D01-T1,CD14Mono_P7,0.35011604,train,CD14 Mono
+S2_berlin:S2-D02-T1,CD14Mono_P7,0.26069102,train,CD14 Mono
+S2_berlin:S2-D03-T1,CD14Mono_P7,0.40083027,train,CD14 Mono
+S2_berlin:S2-D04-T1,CD14Mono_P7,0.38687468,train,CD14 Mono
+S2_berlin:S2-D05-T1,CD14Mono_P7,0.33047882,train,CD14 Mono
+S2_berlin:S2-D06-T1,CD14Mono_P7,0.2791597,train,CD14 Mono
+S2_berlin:S2-D07-T1,CD14Mono_P7,0.28125274,train,CD14 Mono
+S2_berlin:S2-D08-T1,CD14Mono_P7,0.3939775,train,CD14 Mono
+S2_berlin:S2-D09-T1,CD14Mono_P7,0.39372715,train,CD14 Mono
+S2_berlin:S2-D10-T1,CD14Mono_P7,0.35048425,train,CD14 Mono
+S2_berlin:S2-D11-T1,CD14Mono_P7,0.26655963,train,CD14 Mono
+S3_seattle:S3-D01-T1,CD14Mono_P7,0.06260696,train,CD14 Mono
+S3_seattle:S3-D02-T1,CD14Mono_P7,0.069524474,train,CD14 Mono
+S3_seattle:S3-D03-T1,CD14Mono_P7,0.05751642,train,CD14 Mono
+S3_seattle:S3-D04-T1,CD14Mono_P7,0.081496514,train,CD14 Mono
+S3_seattle:S3-D05-T1,CD14Mono_P7,0.057253454,train,CD14 Mono
+S3_seattle:S3-D06-T1,CD14Mono_P7,0.065941714,train,CD14 Mono
+S3_seattle:S3-D07-T1,CD14Mono_P7,0.08430356,train,CD14 Mono
+S3_seattle:S3-D08-T1,CD14Mono_P7,0.04872682,train,CD14 Mono
+S3_seattle:S3-D09-T1,CD14Mono_P7,0.06108339,train,CD14 Mono
+S3_seattle:S3-D10-T1,CD14Mono_P7,0.05668458,train,CD14 Mono
+S4_stanford:S4-D01-T1,CD14Mono_P7,0.121107005,train,CD14 Mono
+S4_stanford:S4-D02-T1,CD14Mono_P7,0.11448215,train,CD14 Mono
+S4_stanford:S4-D03-T1,CD14Mono_P7,0.07098917,train,CD14 Mono
+S4_stanford:S4-D04-T1,CD14Mono_P7,0.07295279,train,CD14 Mono
+S4_stanford:S4-D05-T1,CD14Mono_P7,0.06952658,train,CD14 Mono
+S4_stanford:S4-D06-T1,CD14Mono_P7,0.063565135,train,CD14 Mono
+S4_stanford:S4-D07-T1,CD14Mono_P7,0.0701818,train,CD14 Mono
+S4_stanford:S4-D08-T1,CD14Mono_P7,0.07139237,train,CD14 Mono
+S4_stanford:S4-D09-T1,CD14Mono_P7,0.07344293,train,CD14 Mono
+S4_stanford:S4-D10-T1,CD14Mono_P7,0.12293937,train,CD14 Mono
+S5_cambridge:S5-D02-T1,CD14Mono_P1,0.021776073,heldout,CD14 Mono
+S5_cambridge:S5-D03-T1,CD14Mono_P1,0.020626655,heldout,CD14 Mono
+S5_cambridge:S5-D04-T1,CD14Mono_P1,0.004768424,heldout,CD14 Mono
+S5_cambridge:S5-D05-T1,CD14Mono_P1,0.021395685,heldout,CD14 Mono
+S5_cambridge:S5-D06-T1,CD14Mono_P1,0.0050223665,heldout,CD14 Mono
+S5_cambridge:S5-D07-T1,CD14Mono_P1,0.022914883,heldout,CD14 Mono
+S5_cambridge:S5-D08-T1,CD14Mono_P1,0.08810263,heldout,CD14 Mono
+S5_cambridge:S5-D09-T1,CD14Mono_P1,0.021514967,heldout,CD14 Mono
+S5_cambridge:S5-D10-T1,CD14Mono_P1,0.005650163,heldout,CD14 Mono
+S5_cambridge:S5-D11-T1,CD14Mono_P1,0.09917378,heldout,CD14 Mono
+S5_cambridge:S5-D12-T1,CD14Mono_P1,0.005348952,heldout,CD14 Mono
+S6_seoul:S6-D01-T1,CD14Mono_P1,0.0023985729,heldout,CD14 Mono
+S6_seoul:S6-D02-T1,CD14Mono_P1,0.08945472,heldout,CD14 Mono
+S6_seoul:S6-D03-T1,CD14Mono_P1,0.004426464,heldout,CD14 Mono
+S6_seoul:S6-D04-T1,CD14Mono_P1,0.085282534,heldout,CD14 Mono
+S6_seoul:S6-D05-T1,CD14Mono_P1,0.020687614,heldout,CD14 Mono
+S6_seoul:S6-D06-T1,CD14Mono_P1,0.088767,heldout,CD14 Mono
+S6_seoul:S6-D07-T1,CD14Mono_P1,0.003633587,heldout,CD14 Mono
+S6_seoul:S6-D08-T1,CD14Mono_P1,0.019164722,heldout,CD14 Mono
+S6_seoul:S6-D09-T1,CD14Mono_P1,0.09668546,heldout,CD14 Mono
+S6_seoul:S6-D10-T1,CD14Mono_P1,0.018273024,heldout,CD14 Mono
+S5_cambridge:S5-D02-T1,CD14Mono_P2,0.015492,heldout,CD14 Mono
+S5_cambridge:S5-D03-T1,CD14Mono_P2,0.015031132,heldout,CD14 Mono
+S5_cambridge:S5-D04-T1,CD14Mono_P2,0.013494384,heldout,CD14 Mono
+S5_cambridge:S5-D05-T1,CD14Mono_P2,0.014764952,heldout,CD14 Mono
+S5_cambridge:S5-D06-T1,CD14Mono_P2,0.014080531,heldout,CD14 Mono
+S5_cambridge:S5-D07-T1,CD14Mono_P2,0.015003674,heldout,CD14 Mono
+S5_cambridge:S5-D08-T1,CD14Mono_P2,0.023317156,heldout,CD14 Mono
+S5_cambridge:S5-D09-T1,CD14Mono_P2,0.0138321575,heldout,CD14 Mono
+S5_cambridge:S5-D10-T1,CD14Mono_P2,0.014063502,heldout,CD14 Mono
+S5_cambridge:S5-D11-T1,CD14Mono_P2,0.023961965,heldout,CD14 Mono
+S5_cambridge:S5-D12-T1,CD14Mono_P2,0.01411504,heldout,CD14 Mono
+S6_seoul:S6-D01-T1,CD14Mono_P2,0.017417748,heldout,CD14 Mono
+S6_seoul:S6-D02-T1,CD14Mono_P2,0.03303081,heldout,CD14 Mono
+S6_seoul:S6-D03-T1,CD14Mono_P2,0.017424855,heldout,CD14 Mono
+S6_seoul:S6-D04-T1,CD14Mono_P2,0.033802725,heldout,CD14 Mono
+S6_seoul:S6-D05-T1,CD14Mono_P2,0.01958812,heldout,CD14 Mono
+S6_seoul:S6-D06-T1,CD14Mono_P2,0.0332749,heldout,CD14 Mono
+S6_seoul:S6-D07-T1,CD14Mono_P2,0.01864039,heldout,CD14 Mono
+S6_seoul:S6-D08-T1,CD14Mono_P2,0.019530708,heldout,CD14 Mono
+S6_seoul:S6-D09-T1,CD14Mono_P2,0.03466812,heldout,CD14 Mono
+S6_seoul:S6-D10-T1,CD14Mono_P2,0.020728681,heldout,CD14 Mono
+S5_cambridge:S5-D02-T1,CD14Mono_P3,0.0018366975,heldout,CD14 Mono
+S5_cambridge:S5-D03-T1,CD14Mono_P3,0.0019749166,heldout,CD14 Mono
+S5_cambridge:S5-D04-T1,CD14Mono_P3,0.0028128189,heldout,CD14 Mono
+S5_cambridge:S5-D05-T1,CD14Mono_P3,0.0026566808,heldout,CD14 Mono
+S5_cambridge:S5-D06-T1,CD14Mono_P3,0.002704274,heldout,CD14 Mono
+S5_cambridge:S5-D07-T1,CD14Mono_P3,0.003065518,heldout,CD14 Mono
+S5_cambridge:S5-D08-T1,CD14Mono_P3,0.008148978,heldout,CD14 Mono
+S5_cambridge:S5-D09-T1,CD14Mono_P3,0.002639977,heldout,CD14 Mono
+S5_cambridge:S5-D10-T1,CD14Mono_P3,0.0027310273,heldout,CD14 Mono
+S5_cambridge:S5-D11-T1,CD14Mono_P3,0.010028383,heldout,CD14 Mono
+S5_cambridge:S5-D12-T1,CD14Mono_P3,0.0021616474,heldout,CD14 Mono
+S6_seoul:S6-D01-T1,CD14Mono_P3,0.0012193214,heldout,CD14 Mono
+S6_seoul:S6-D02-T1,CD14Mono_P3,0.005355127,heldout,CD14 Mono
+S6_seoul:S6-D03-T1,CD14Mono_P3,0.0019188982,heldout,CD14 Mono
+S6_seoul:S6-D04-T1,CD14Mono_P3,0.0055157505,heldout,CD14 Mono
+S6_seoul:S6-D05-T1,CD14Mono_P3,0.002461318,heldout,CD14 Mono
+S6_seoul:S6-D06-T1,CD14Mono_P3,0.007094672,heldout,CD14 Mono
+S6_seoul:S6-D07-T1,CD14Mono_P3,0.0017670203,heldout,CD14 Mono
+S6_seoul:S6-D08-T1,CD14Mono_P3,0.0016728878,heldout,CD14 Mono
+S6_seoul:S6-D09-T1,CD14Mono_P3,0.006983428,heldout,CD14 Mono
+S6_seoul:S6-D10-T1,CD14Mono_P3,0.0009422578,heldout,CD14 Mono
+S5_cambridge:S5-D02-T1,CD14Mono_P4,0.10124555,heldout,CD14 Mono
+S5_cambridge:S5-D03-T1,CD14Mono_P4,0.087092474,heldout,CD14 Mono
+S5_cambridge:S5-D04-T1,CD14Mono_P4,0.07604634,heldout,CD14 Mono
+S5_cambridge:S5-D05-T1,CD14Mono_P4,0.09403776,heldout,CD14 Mono
+S5_cambridge:S5-D06-T1,CD14Mono_P4,0.075791866,heldout,CD14 Mono
+S5_cambridge:S5-D07-T1,CD14Mono_P4,0.10450443,heldout,CD14 Mono
+S5_cambridge:S5-D08-T1,CD14Mono_P4,0.15007277,heldout,CD14 Mono
+S5_cambridge:S5-D09-T1,CD14Mono_P4,0.09206764,heldout,CD14 Mono
+S5_cambridge:S5-D10-T1,CD14Mono_P4,0.0800785,heldout,CD14 Mono
+S5_cambridge:S5-D11-T1,CD14Mono_P4,0.1699825,heldout,CD14 Mono
+S5_cambridge:S5-D12-T1,CD14Mono_P4,0.07941041,heldout,CD14 Mono
+S6_seoul:S6-D01-T1,CD14Mono_P4,0.08504536,heldout,CD14 Mono
+S6_seoul:S6-D02-T1,CD14Mono_P4,0.16558759,heldout,CD14 Mono
+S6_seoul:S6-D03-T1,CD14Mono_P4,0.088491775,heldout,CD14 Mono
+S6_seoul:S6-D04-T1,CD14Mono_P4,0.16197523,heldout,CD14 Mono
+S6_seoul:S6-D05-T1,CD14Mono_P4,0.09819809,heldout,CD14 Mono
+S6_seoul:S6-D06-T1,CD14Mono_P4,0.17060186,heldout,CD14 Mono
+S6_seoul:S6-D07-T1,CD14Mono_P4,0.085870355,heldout,CD14 Mono
+S6_seoul:S6-D08-T1,CD14Mono_P4,0.09972762,heldout,CD14 Mono
+S6_seoul:S6-D09-T1,CD14Mono_P4,0.18753846,heldout,CD14 Mono
+S6_seoul:S6-D10-T1,CD14Mono_P4,0.08298844,heldout,CD14 Mono
+S5_cambridge:S5-D02-T1,CD14Mono_P5,0.15320292,heldout,CD14 Mono
+S5_cambridge:S5-D03-T1,CD14Mono_P5,0.13001569,heldout,CD14 Mono
+S5_cambridge:S5-D04-T1,CD14Mono_P5,0.10744299,heldout,CD14 Mono
+S5_cambridge:S5-D05-T1,CD14Mono_P5,0.12650886,heldout,CD14 Mono
+S5_cambridge:S5-D06-T1,CD14Mono_P5,0.11618759,heldout,CD14 Mono
+S5_cambridge:S5-D07-T1,CD14Mono_P5,0.12527889,heldout,CD14 Mono
+S5_cambridge:S5-D08-T1,CD14Mono_P5,0.20146978,heldout,CD14 Mono
+S5_cambridge:S5-D09-T1,CD14Mono_P5,0.14152285,heldout,CD14 Mono
+S5_cambridge:S5-D10-T1,CD14Mono_P5,0.11839726,heldout,CD14 Mono
+S5_cambridge:S5-D11-T1,CD14Mono_P5,0.23991057,heldout,CD14 Mono
+S5_cambridge:S5-D12-T1,CD14Mono_P5,0.120864555,heldout,CD14 Mono
+S6_seoul:S6-D01-T1,CD14Mono_P5,0.12712012,heldout,CD14 Mono
+S6_seoul:S6-D02-T1,CD14Mono_P5,0.23779206,heldout,CD14 Mono
+S6_seoul:S6-D03-T1,CD14Mono_P5,0.123403594,heldout,CD14 Mono
+S6_seoul:S6-D04-T1,CD14Mono_P5,0.23278767,heldout,CD14 Mono
+S6_seoul:S6-D05-T1,CD14Mono_P5,0.14610493,heldout,CD14 Mono
+S6_seoul:S6-D06-T1,CD14Mono_P5,0.24127753,heldout,CD14 Mono
+S6_seoul:S6-D07-T1,CD14Mono_P5,0.13847247,heldout,CD14 Mono
+S6_seoul:S6-D08-T1,CD14Mono_P5,0.14105192,heldout,CD14 Mono
+S6_seoul:S6-D09-T1,CD14Mono_P5,0.25596705,heldout,CD14 Mono
+S6_seoul:S6-D10-T1,CD14Mono_P5,0.1348237,heldout,CD14 Mono
+S5_cambridge:S5-D02-T1,CD14Mono_P6,0.5667813,heldout,CD14 Mono
+S5_cambridge:S5-D03-T1,CD14Mono_P6,0.61463636,heldout,CD14 Mono
+S5_cambridge:S5-D04-T1,CD14Mono_P6,0.6782117,heldout,CD14 Mono
+S5_cambridge:S5-D05-T1,CD14Mono_P6,0.61191726,heldout,CD14 Mono
+S5_cambridge:S5-D06-T1,CD14Mono_P6,0.66742766,heldout,CD14 Mono
+S5_cambridge:S5-D07-T1,CD14Mono_P6,0.6123278,heldout,CD14 Mono
+S5_cambridge:S5-D08-T1,CD14Mono_P6,0.3593382,heldout,CD14 Mono
+S5_cambridge:S5-D09-T1,CD14Mono_P6,0.5992822,heldout,CD14 Mono
+S5_cambridge:S5-D10-T1,CD14Mono_P6,0.6614072,heldout,CD14 Mono
+S5_cambridge:S5-D11-T1,CD14Mono_P6,0.264893,heldout,CD14 Mono
+S5_cambridge:S5-D12-T1,CD14Mono_P6,0.6582168,heldout,CD14 Mono
+S6_seoul:S6-D01-T1,CD14Mono_P6,0.6183352,heldout,CD14 Mono
+S6_seoul:S6-D02-T1,CD14Mono_P6,0.24642259,heldout,CD14 Mono
+S6_seoul:S6-D03-T1,CD14Mono_P6,0.6136831,heldout,CD14 Mono
+S6_seoul:S6-D04-T1,CD14Mono_P6,0.25348654,heldout,CD14 Mono
+S6_seoul:S6-D05-T1,CD14Mono_P6,0.55712783,heldout,CD14 Mono
+S6_seoul:S6-D06-T1,CD14Mono_P6,0.23976484,heldout,CD14 Mono
+S6_seoul:S6-D07-T1,CD14Mono_P6,0.6080001,heldout,CD14 Mono
+S6_seoul:S6-D08-T1,CD14Mono_P6,0.57798743,heldout,CD14 Mono
+S6_seoul:S6-D09-T1,CD14Mono_P6,0.18316144,heldout,CD14 Mono
+S6_seoul:S6-D10-T1,CD14Mono_P6,0.58604395,heldout,CD14 Mono
+S5_cambridge:S5-D02-T1,CD14Mono_P7,0.1396655,heldout,CD14 Mono
+S5_cambridge:S5-D03-T1,CD14Mono_P7,0.13062274,heldout,CD14 Mono
+S5_cambridge:S5-D04-T1,CD14Mono_P7,0.11722335,heldout,CD14 Mono
+S5_cambridge:S5-D05-T1,CD14Mono_P7,0.1287188,heldout,CD14 Mono
+S5_cambridge:S5-D06-T1,CD14Mono_P7,0.11878574,heldout,CD14 Mono
+S5_cambridge:S5-D07-T1,CD14Mono_P7,0.116904765,heldout,CD14 Mono
+S5_cambridge:S5-D08-T1,CD14Mono_P7,0.16955051,heldout,CD14 Mono
+S5_cambridge:S5-D09-T1,CD14Mono_P7,0.12914021,heldout,CD14 Mono
+S5_cambridge:S5-D10-T1,CD14Mono_P7,0.1176724,heldout,CD14 Mono
+S5_cambridge:S5-D11-T1,CD14Mono_P7,0.1920498,heldout,CD14 Mono
+S5_cambridge:S5-D12-T1,CD14Mono_P7,0.11988259,heldout,CD14 Mono
+S6_seoul:S6-D01-T1,CD14Mono_P7,0.14846367,heldout,CD14 Mono
+S6_seoul:S6-D02-T1,CD14Mono_P7,0.2223571,heldout,CD14 Mono
+S6_seoul:S6-D03-T1,CD14Mono_P7,0.1506513,heldout,CD14 Mono
+S6_seoul:S6-D04-T1,CD14Mono_P7,0.22714953,heldout,CD14 Mono
+S6_seoul:S6-D05-T1,CD14Mono_P7,0.15583213,heldout,CD14 Mono
+S6_seoul:S6-D06-T1,CD14Mono_P7,0.21921916,heldout,CD14 Mono
+S6_seoul:S6-D07-T1,CD14Mono_P7,0.14361612,heldout,CD14 Mono
+S6_seoul:S6-D08-T1,CD14Mono_P7,0.14086471,heldout,CD14 Mono
+S6_seoul:S6-D09-T1,CD14Mono_P7,0.23499605,heldout,CD14 Mono
+S6_seoul:S6-D10-T1,CD14Mono_P7,0.15619995,heldout,CD14 Mono
+S1_newcastle:S1-D01-T1,CD4T_P1,0.015259322,train,CD4 T
+S1_newcastle:S1-D02-T1,CD4T_P1,0.01712571,train,CD4 T
+S1_newcastle:S1-D03-T1,CD4T_P1,0.01381186,train,CD4 T
+S1_newcastle:S1-D04-T1,CD4T_P1,0.0139910905,train,CD4 T
+S1_newcastle:S1-D05-T1,CD4T_P1,0.09980966,train,CD4 T
+S1_newcastle:S1-D06-T1,CD4T_P1,0.09249882,train,CD4 T
+S1_newcastle:S1-D07-T1,CD4T_P1,0.094460204,train,CD4 T
+S1_newcastle:S1-D08-T1,CD4T_P1,0.09261201,train,CD4 T
+S1_newcastle:S1-D09-T1,CD4T_P1,0.09952349,train,CD4 T
+S1_newcastle:S1-D10-T1,CD4T_P1,0.0118313385,train,CD4 T
+S1_newcastle:S1-D11-T1,CD4T_P1,0.101437435,train,CD4 T
+S1_newcastle:S1-D12-T1,CD4T_P1,0.09823349,train,CD4 T
+S2_berlin:S2-D01-T1,CD4T_P1,0.06738401,train,CD4 T
+S2_berlin:S2-D02-T1,CD4T_P1,0.006238891,train,CD4 T
+S2_berlin:S2-D03-T1,CD4T_P1,0.06701108,train,CD4 T
+S2_berlin:S2-D04-T1,CD4T_P1,0.00965454,train,CD4 T
+S2_berlin:S2-D05-T1,CD4T_P1,0.059369933,train,CD4 T
+S2_berlin:S2-D06-T1,CD4T_P1,0.005659611,train,CD4 T
+S2_berlin:S2-D07-T1,CD4T_P1,0.03609579,train,CD4 T
+S2_berlin:S2-D08-T1,CD4T_P1,0.010148084,train,CD4 T
+S2_berlin:S2-D09-T1,CD4T_P1,0.009172715,train,CD4 T
+S2_berlin:S2-D10-T1,CD4T_P1,0.006542156,train,CD4 T
+S2_berlin:S2-D11-T1,CD4T_P1,0.037203286,train,CD4 T
+S3_seattle:S3-D01-T1,CD4T_P1,0.023899242,train,CD4 T
+S3_seattle:S3-D02-T1,CD4T_P1,0.13522899,train,CD4 T
+S3_seattle:S3-D03-T1,CD4T_P1,0.027149294,train,CD4 T
+S3_seattle:S3-D04-T1,CD4T_P1,0.023526728,train,CD4 T
+S3_seattle:S3-D05-T1,CD4T_P1,0.027558856,train,CD4 T
+S3_seattle:S3-D06-T1,CD4T_P1,0.13976738,train,CD4 T
+S3_seattle:S3-D07-T1,CD4T_P1,0.15505774,train,CD4 T
+S3_seattle:S3-D08-T1,CD4T_P1,0.02488398,train,CD4 T
+S3_seattle:S3-D09-T1,CD4T_P1,0.018587576,train,CD4 T
+S3_seattle:S3-D10-T1,CD4T_P1,0.13410468,train,CD4 T
+S4_stanford:S4-D01-T1,CD4T_P1,0.16285579,train,CD4 T
+S4_stanford:S4-D02-T1,CD4T_P1,0.017750524,train,CD4 T
+S4_stanford:S4-D03-T1,CD4T_P1,0.025798336,train,CD4 T
+S4_stanford:S4-D04-T1,CD4T_P1,0.1661564,train,CD4 T
+S4_stanford:S4-D05-T1,CD4T_P1,0.014298406,train,CD4 T
+S4_stanford:S4-D06-T1,CD4T_P1,0.020291857,train,CD4 T
+S4_stanford:S4-D07-T1,CD4T_P1,0.020238046,train,CD4 T
+S4_stanford:S4-D08-T1,CD4T_P1,0.019688772,train,CD4 T
+S4_stanford:S4-D09-T1,CD4T_P1,0.01766963,train,CD4 T
+S4_stanford:S4-D10-T1,CD4T_P1,0.020511575,train,CD4 T
+S1_newcastle:S1-D01-T1,CD4T_P2,0.008228784,train,CD4 T
+S1_newcastle:S1-D02-T1,CD4T_P2,0.006945045,train,CD4 T
+S1_newcastle:S1-D03-T1,CD4T_P2,0.008076298,train,CD4 T
+S1_newcastle:S1-D04-T1,CD4T_P2,0.0059172655,train,CD4 T
+S1_newcastle:S1-D05-T1,CD4T_P2,0.015684366,train,CD4 T
+S1_newcastle:S1-D06-T1,CD4T_P2,0.013979612,train,CD4 T
+S1_newcastle:S1-D07-T1,CD4T_P2,0.0150428815,train,CD4 T
+S1_newcastle:S1-D08-T1,CD4T_P2,0.015723865,train,CD4 T
+S1_newcastle:S1-D09-T1,CD4T_P2,0.0143764345,train,CD4 T
+S1_newcastle:S1-D10-T1,CD4T_P2,0.005504556,train,CD4 T
+S1_newcastle:S1-D11-T1,CD4T_P2,0.014662221,train,CD4 T
+S1_newcastle:S1-D12-T1,CD4T_P2,0.015759815,train,CD4 T
+S2_berlin:S2-D01-T1,CD4T_P2,0.010695708,train,CD4 T
+S2_berlin:S2-D02-T1,CD4T_P2,0.0040466366,train,CD4 T
+S2_berlin:S2-D03-T1,CD4T_P2,0.0101808105,train,CD4 T
+S2_berlin:S2-D04-T1,CD4T_P2,0.005878999,train,CD4 T
+S2_berlin:S2-D05-T1,CD4T_P2,0.01053746,train,CD4 T
+S2_berlin:S2-D06-T1,CD4T_P2,0.0038285626,train,CD4 T
+S2_berlin:S2-D07-T1,CD4T_P2,0.005627742,train,CD4 T
+S2_berlin:S2-D08-T1,CD4T_P2,0.0055687367,train,CD4 T
+S2_berlin:S2-D09-T1,CD4T_P2,0.005478372,train,CD4 T
+S2_berlin:S2-D10-T1,CD4T_P2,0.0047699935,train,CD4 T
+S2_berlin:S2-D11-T1,CD4T_P2,0.005890567,train,CD4 T
+S3_seattle:S3-D01-T1,CD4T_P2,0.007046535,train,CD4 T
+S3_seattle:S3-D02-T1,CD4T_P2,0.018834976,train,CD4 T
+S3_seattle:S3-D03-T1,CD4T_P2,0.009349872,train,CD4 T
+S3_seattle:S3-D04-T1,CD4T_P2,0.009640911,train,CD4 T
+S3_seattle:S3-D05-T1,CD4T_P2,0.008008633,train,CD4 T
+S3_seattle:S3-D06-T1,CD4T_P2,0.02304638,train,CD4 T
+S3_seattle:S3-D07-T1,CD4T_P2,0.022200782,train,CD4 T
+S3_seattle:S3-D08-T1,CD4T_P2,0.008779285,train,CD4 T
+S3_seattle:S3-D09-T1,CD4T_P2,0.009510188,train,CD4 T
+S3_seattle:S3-D10-T1,CD4T_P2,0.022211075,train,CD4 T
+S4_stanford:S4-D01-T1,CD4T_P2,0.14983802,train,CD4 T
+S4_stanford:S4-D02-T1,CD4T_P2,0.07025161,train,CD4 T
+S4_stanford:S4-D03-T1,CD4T_P2,0.07084547,train,CD4 T
+S4_stanford:S4-D04-T1,CD4T_P2,0.1517114,train,CD4 T
+S4_stanford:S4-D05-T1,CD4T_P2,0.06551428,train,CD4 T
+S4_stanford:S4-D06-T1,CD4T_P2,0.06660817,train,CD4 T
+S4_stanford:S4-D07-T1,CD4T_P2,0.07061276,train,CD4 T
+S4_stanford:S4-D08-T1,CD4T_P2,0.06888993,train,CD4 T
+S4_stanford:S4-D09-T1,CD4T_P2,0.0653906,train,CD4 T
+S4_stanford:S4-D10-T1,CD4T_P2,0.06829587,train,CD4 T
+S1_newcastle:S1-D01-T1,CD4T_P3,0.03473943,train,CD4 T
+S1_newcastle:S1-D02-T1,CD4T_P3,0.03801833,train,CD4 T
+S1_newcastle:S1-D03-T1,CD4T_P3,0.034211677,train,CD4 T
+S1_newcastle:S1-D04-T1,CD4T_P3,0.03174274,train,CD4 T
+S1_newcastle:S1-D05-T1,CD4T_P3,0.06564108,train,CD4 T
+S1_newcastle:S1-D06-T1,CD4T_P3,0.06840422,train,CD4 T
+S1_newcastle:S1-D07-T1,CD4T_P3,0.06713545,train,CD4 T
+S1_newcastle:S1-D08-T1,CD4T_P3,0.06151966,train,CD4 T
+S1_newcastle:S1-D09-T1,CD4T_P3,0.07131402,train,CD4 T
+S1_newcastle:S1-D10-T1,CD4T_P3,0.032899477,train,CD4 T
+S1_newcastle:S1-D11-T1,CD4T_P3,0.06511367,train,CD4 T
+S1_newcastle:S1-D12-T1,CD4T_P3,0.057697378,train,CD4 T
+S2_berlin:S2-D01-T1,CD4T_P3,0.038969833,train,CD4 T
+S2_berlin:S2-D02-T1,CD4T_P3,0.016194629,train,CD4 T
+S2_berlin:S2-D03-T1,CD4T_P3,0.043064315,train,CD4 T
+S2_berlin:S2-D04-T1,CD4T_P3,0.025938522,train,CD4 T
+S2_berlin:S2-D05-T1,CD4T_P3,0.04237344,train,CD4 T
+S2_berlin:S2-D06-T1,CD4T_P3,0.01850826,train,CD4 T
+S2_berlin:S2-D07-T1,CD4T_P3,0.019692672,train,CD4 T
+S2_berlin:S2-D08-T1,CD4T_P3,0.023514386,train,CD4 T
+S2_berlin:S2-D09-T1,CD4T_P3,0.024315462,train,CD4 T
+S2_berlin:S2-D10-T1,CD4T_P3,0.027521545,train,CD4 T
+S2_berlin:S2-D11-T1,CD4T_P3,0.021837521,train,CD4 T
+S3_seattle:S3-D01-T1,CD4T_P3,0.1575914,train,CD4 T
+S3_seattle:S3-D02-T1,CD4T_P3,0.29850045,train,CD4 T
+S3_seattle:S3-D03-T1,CD4T_P3,0.15541759,train,CD4 T
+S3_seattle:S3-D04-T1,CD4T_P3,0.15779288,train,CD4 T
+S3_seattle:S3-D05-T1,CD4T_P3,0.15511693,train,CD4 T
+S3_seattle:S3-D06-T1,CD4T_P3,0.29873142,train,CD4 T
+S3_seattle:S3-D07-T1,CD4T_P3,0.31306052,train,CD4 T
+S3_seattle:S3-D08-T1,CD4T_P3,0.16312848,train,CD4 T
+S3_seattle:S3-D09-T1,CD4T_P3,0.16217202,train,CD4 T
+S3_seattle:S3-D10-T1,CD4T_P3,0.28456432,train,CD4 T
+S4_stanford:S4-D01-T1,CD4T_P3,0.08580966,train,CD4 T
+S4_stanford:S4-D02-T1,CD4T_P3,0.036401607,train,CD4 T
+S4_stanford:S4-D03-T1,CD4T_P3,0.034689747,train,CD4 T
+S4_stanford:S4-D04-T1,CD4T_P3,0.10437666,train,CD4 T
+S4_stanford:S4-D05-T1,CD4T_P3,0.03477815,train,CD4 T
+S4_stanford:S4-D06-T1,CD4T_P3,0.02930709,train,CD4 T
+S4_stanford:S4-D07-T1,CD4T_P3,0.03684819,train,CD4 T
+S4_stanford:S4-D08-T1,CD4T_P3,0.03398886,train,CD4 T
+S4_stanford:S4-D09-T1,CD4T_P3,0.032279756,train,CD4 T
+S4_stanford:S4-D10-T1,CD4T_P3,0.033298753,train,CD4 T
+S1_newcastle:S1-D01-T1,CD4T_P4,0.34617776,train,CD4 T
+S1_newcastle:S1-D02-T1,CD4T_P4,0.35463542,train,CD4 T
+S1_newcastle:S1-D03-T1,CD4T_P4,0.34583378,train,CD4 T
+S1_newcastle:S1-D04-T1,CD4T_P4,0.35214183,train,CD4 T
+S1_newcastle:S1-D05-T1,CD4T_P4,0.5607526,train,CD4 T
+S1_newcastle:S1-D06-T1,CD4T_P4,0.5456941,train,CD4 T
+S1_newcastle:S1-D07-T1,CD4T_P4,0.5548228,train,CD4 T
+S1_newcastle:S1-D08-T1,CD4T_P4,0.56000465,train,CD4 T
+S1_newcastle:S1-D09-T1,CD4T_P4,0.5824823,train,CD4 T
+S1_newcastle:S1-D10-T1,CD4T_P4,0.34957615,train,CD4 T
+S1_newcastle:S1-D11-T1,CD4T_P4,0.58221614,train,CD4 T
+S1_newcastle:S1-D12-T1,CD4T_P4,0.5565452,train,CD4 T
+S2_berlin:S2-D01-T1,CD4T_P4,0.06558553,train,CD4 T
+S2_berlin:S2-D02-T1,CD4T_P4,0.029462054,train,CD4 T
+S2_berlin:S2-D03-T1,CD4T_P4,0.07785159,train,CD4 T
+S2_berlin:S2-D04-T1,CD4T_P4,0.05513241,train,CD4 T
+S2_berlin:S2-D05-T1,CD4T_P4,0.06491329,train,CD4 T
+S2_berlin:S2-D06-T1,CD4T_P4,0.03121326,train,CD4 T
+S2_berlin:S2-D07-T1,CD4T_P4,0.036494303,train,CD4 T
+S2_berlin:S2-D08-T1,CD4T_P4,0.05045216,train,CD4 T
+S2_berlin:S2-D09-T1,CD4T_P4,0.04908982,train,CD4 T
+S2_berlin:S2-D10-T1,CD4T_P4,0.055842366,train,CD4 T
+S2_berlin:S2-D11-T1,CD4T_P4,0.036693055,train,CD4 T
+S3_seattle:S3-D01-T1,CD4T_P4,0.06376965,train,CD4 T
+S3_seattle:S3-D02-T1,CD4T_P4,0.10723619,train,CD4 T
+S3_seattle:S3-D03-T1,CD4T_P4,0.07245107,train,CD4 T
+S3_seattle:S3-D04-T1,CD4T_P4,0.079384744,train,CD4 T
+S3_seattle:S3-D05-T1,CD4T_P4,0.07640192,train,CD4 T
+S3_seattle:S3-D06-T1,CD4T_P4,0.13151556,train,CD4 T
+S3_seattle:S3-D07-T1,CD4T_P4,0.09210884,train,CD4 T
+S3_seattle:S3-D08-T1,CD4T_P4,0.07231183,train,CD4 T
+S3_seattle:S3-D09-T1,CD4T_P4,0.066184774,train,CD4 T
+S3_seattle:S3-D10-T1,CD4T_P4,0.10759857,train,CD4 T
+S4_stanford:S4-D01-T1,CD4T_P4,0.118028805,train,CD4 T
+S4_stanford:S4-D02-T1,CD4T_P4,0.07784973,train,CD4 T
+S4_stanford:S4-D03-T1,CD4T_P4,0.095299885,train,CD4 T
+S4_stanford:S4-D04-T1,CD4T_P4,0.11376132,train,CD4 T
+S4_stanford:S4-D05-T1,CD4T_P4,0.07757292,train,CD4 T
+S4_stanford:S4-D06-T1,CD4T_P4,0.08124369,train,CD4 T
+S4_stanford:S4-D07-T1,CD4T_P4,0.07530462,train,CD4 T
+S4_stanford:S4-D08-T1,CD4T_P4,0.07244272,train,CD4 T
+S4_stanford:S4-D09-T1,CD4T_P4,0.07116323,train,CD4 T
+S4_stanford:S4-D10-T1,CD4T_P4,0.08047871,train,CD4 T
+S1_newcastle:S1-D01-T1,CD4T_P5,0.06375645,train,CD4 T
+S1_newcastle:S1-D02-T1,CD4T_P5,0.036443744,train,CD4 T
+S1_newcastle:S1-D03-T1,CD4T_P5,0.049029313,train,CD4 T
+S1_newcastle:S1-D04-T1,CD4T_P5,0.015169895,train,CD4 T
+S1_newcastle:S1-D05-T1,CD4T_P5,0.077489786,train,CD4 T
+S1_newcastle:S1-D06-T1,CD4T_P5,0.06352039,train,CD4 T
+S1_newcastle:S1-D07-T1,CD4T_P5,0.04912242,train,CD4 T
+S1_newcastle:S1-D08-T1,CD4T_P5,0.021133559,train,CD4 T
+S1_newcastle:S1-D09-T1,CD4T_P5,0.01622541,train,CD4 T
+S1_newcastle:S1-D10-T1,CD4T_P5,0.014986637,train,CD4 T
+S1_newcastle:S1-D11-T1,CD4T_P5,0.06551023,train,CD4 T
+S1_newcastle:S1-D12-T1,CD4T_P5,0.1039898,train,CD4 T
+S2_berlin:S2-D01-T1,CD4T_P5,0.0185651,train,CD4 T
+S2_berlin:S2-D02-T1,CD4T_P5,0.58064336,train,CD4 T
+S2_berlin:S2-D03-T1,CD4T_P5,0.06691582,train,CD4 T
+S2_berlin:S2-D04-T1,CD4T_P5,0.050601568,train,CD4 T
+S2_berlin:S2-D05-T1,CD4T_P5,0.026070938,train,CD4 T
+S2_berlin:S2-D06-T1,CD4T_P5,0.5790962,train,CD4 T
+S2_berlin:S2-D07-T1,CD4T_P5,0.7441279,train,CD4 T
+S2_berlin:S2-D08-T1,CD4T_P5,0.0719415,train,CD4 T
+S2_berlin:S2-D09-T1,CD4T_P5,0.05542666,train,CD4 T
+S2_berlin:S2-D10-T1,CD4T_P5,0.021907756,train,CD4 T
+S2_berlin:S2-D11-T1,CD4T_P5,0.7489596,train,CD4 T
+S3_seattle:S3-D01-T1,CD4T_P5,0.009720813,train,CD4 T
+S3_seattle:S3-D02-T1,CD4T_P5,0.014574395,train,CD4 T
+S3_seattle:S3-D03-T1,CD4T_P5,0.032815527,train,CD4 T
+S3_seattle:S3-D04-T1,CD4T_P5,0.05067222,train,CD4 T
+S3_seattle:S3-D05-T1,CD4T_P5,0.03000167,train,CD4 T
+S3_seattle:S3-D06-T1,CD4T_P5,0.120683715,train,CD4 T
+S3_seattle:S3-D07-T1,CD4T_P5,0.11355699,train,CD4 T
+S3_seattle:S3-D08-T1,CD4T_P5,0.04248671,train,CD4 T
+S3_seattle:S3-D09-T1,CD4T_P5,0.025970388,train,CD4 T
+S3_seattle:S3-D10-T1,CD4T_P5,0.023083327,train,CD4 T
+S4_stanford:S4-D01-T1,CD4T_P5,0.12851082,train,CD4 T
+S4_stanford:S4-D02-T1,CD4T_P5,0.05347249,train,CD4 T
+S4_stanford:S4-D03-T1,CD4T_P5,0.0428839,train,CD4 T
+S4_stanford:S4-D04-T1,CD4T_P5,0.07863563,train,CD4 T
+S4_stanford:S4-D05-T1,CD4T_P5,0.0061079143,train,CD4 T
+S4_stanford:S4-D06-T1,CD4T_P5,0.0056031356,train,CD4 T
+S4_stanford:S4-D07-T1,CD4T_P5,0.03256128,train,CD4 T
+S4_stanford:S4-D08-T1,CD4T_P5,0.012655927,train,CD4 T
+S4_stanford:S4-D09-T1,CD4T_P5,0.035859298,train,CD4 T
+S4_stanford:S4-D10-T1,CD4T_P5,0.07427952,train,CD4 T
+S1_newcastle:S1-D01-T1,CD4T_P6,0.057106636,train,CD4 T
+S1_newcastle:S1-D02-T1,CD4T_P6,0.08823694,train,CD4 T
+S1_newcastle:S1-D03-T1,CD4T_P6,0.07864004,train,CD4 T
+S1_newcastle:S1-D04-T1,CD4T_P6,0.07941155,train,CD4 T
+S1_newcastle:S1-D05-T1,CD4T_P6,0.08807372,train,CD4 T
+S1_newcastle:S1-D06-T1,CD4T_P6,0.11724074,train,CD4 T
+S1_newcastle:S1-D07-T1,CD4T_P6,0.14506741,train,CD4 T
+S1_newcastle:S1-D08-T1,CD4T_P6,0.15312126,train,CD4 T
+S1_newcastle:S1-D09-T1,CD4T_P6,0.14974639,train,CD4 T
+S1_newcastle:S1-D10-T1,CD4T_P6,0.09283778,train,CD4 T
+S1_newcastle:S1-D11-T1,CD4T_P6,0.1141261,train,CD4 T
+S1_newcastle:S1-D12-T1,CD4T_P6,0.078247935,train,CD4 T
+S2_berlin:S2-D01-T1,CD4T_P6,0.74932826,train,CD4 T
+S2_berlin:S2-D02-T1,CD4T_P6,0.10682175,train,CD4 T
+S2_berlin:S2-D03-T1,CD4T_P6,0.6962226,train,CD4 T
+S2_berlin:S2-D04-T1,CD4T_P6,0.47048345,train,CD4 T
+S2_berlin:S2-D05-T1,CD4T_P6,0.72469234,train,CD4 T
+S2_berlin:S2-D06-T1,CD4T_P6,0.10575542,train,CD4 T
+S2_berlin:S2-D07-T1,CD4T_P6,0.11076991,train,CD4 T
+S2_berlin:S2-D08-T1,CD4T_P6,0.4540614,train,CD4 T
+S2_berlin:S2-D09-T1,CD4T_P6,0.47527876,train,CD4 T
+S2_berlin:S2-D10-T1,CD4T_P6,0.49380016,train,CD4 T
+S2_berlin:S2-D11-T1,CD4T_P6,0.11287717,train,CD4 T
+S3_seattle:S3-D01-T1,CD4T_P6,0.13674434,train,CD4 T
+S3_seattle:S3-D02-T1,CD4T_P6,0.2577162,train,CD4 T
+S3_seattle:S3-D03-T1,CD4T_P6,0.11815326,train,CD4 T
+S3_seattle:S3-D04-T1,CD4T_P6,0.09878565,train,CD4 T
+S3_seattle:S3-D05-T1,CD4T_P6,0.10663446,train,CD4 T
+S3_seattle:S3-D06-T1,CD4T_P6,0.16760424,train,CD4 T
+S3_seattle:S3-D07-T1,CD4T_P6,0.18893655,train,CD4 T
+S3_seattle:S3-D08-T1,CD4T_P6,0.106228925,train,CD4 T
+S3_seattle:S3-D09-T1,CD4T_P6,0.12944598,train,CD4 T
+S3_seattle:S3-D10-T1,CD4T_P6,0.24463628,train,CD4 T
+S4_stanford:S4-D01-T1,CD4T_P6,0.17867187,train,CD4 T
+S4_stanford:S4-D02-T1,CD4T_P6,0.08463802,train,CD4 T
+S4_stanford:S4-D03-T1,CD4T_P6,0.08505897,train,CD4 T
+S4_stanford:S4-D04-T1,CD4T_P6,0.2367864,train,CD4 T
+S4_stanford:S4-D05-T1,CD4T_P6,0.119902626,train,CD4 T
+S4_stanford:S4-D06-T1,CD4T_P6,0.11815287,train,CD4 T
+S4_stanford:S4-D07-T1,CD4T_P6,0.10682841,train,CD4 T
+S4_stanford:S4-D08-T1,CD4T_P6,0.1495176,train,CD4 T
+S4_stanford:S4-D09-T1,CD4T_P6,0.090665944,train,CD4 T
+S4_stanford:S4-D10-T1,CD4T_P6,0.082816266,train,CD4 T
+S1_newcastle:S1-D01-T1,CD4T_P7,0.47473162,train,CD4 T
+S1_newcastle:S1-D02-T1,CD4T_P7,0.4585948,train,CD4 T
+S1_newcastle:S1-D03-T1,CD4T_P7,0.47039703,train,CD4 T
+S1_newcastle:S1-D04-T1,CD4T_P7,0.50162566,train,CD4 T
+S1_newcastle:S1-D05-T1,CD4T_P7,0.092548795,train,CD4 T
+S1_newcastle:S1-D06-T1,CD4T_P7,0.098662145,train,CD4 T
+S1_newcastle:S1-D07-T1,CD4T_P7,0.07434879,train,CD4 T
+S1_newcastle:S1-D08-T1,CD4T_P7,0.09588496,train,CD4 T
+S1_newcastle:S1-D09-T1,CD4T_P7,0.06633197,train,CD4 T
+S1_newcastle:S1-D10-T1,CD4T_P7,0.49236408,train,CD4 T
+S1_newcastle:S1-D11-T1,CD4T_P7,0.056934197,train,CD4 T
+S1_newcastle:S1-D12-T1,CD4T_P7,0.08952636,train,CD4 T
+S2_berlin:S2-D01-T1,CD4T_P7,0.04947156,train,CD4 T
+S2_berlin:S2-D02-T1,CD4T_P7,0.2565927,train,CD4 T
+S2_berlin:S2-D03-T1,CD4T_P7,0.038753793,train,CD4 T
+S2_berlin:S2-D04-T1,CD4T_P7,0.3823105,train,CD4 T
+S2_berlin:S2-D05-T1,CD4T_P7,0.07204254,train,CD4 T
+S2_berlin:S2-D06-T1,CD4T_P7,0.25593868,train,CD4 T
+S2_berlin:S2-D07-T1,CD4T_P7,0.04719161,train,CD4 T
+S2_berlin:S2-D08-T1,CD4T_P7,0.3843137,train,CD4 T
+S2_berlin:S2-D09-T1,CD4T_P7,0.38123822,train,CD4 T
+S2_berlin:S2-D10-T1,CD4T_P7,0.38961604,train,CD4 T
+S2_berlin:S2-D11-T1,CD4T_P7,0.03653881,train,CD4 T
+S3_seattle:S3-D01-T1,CD4T_P7,0.601228,train,CD4 T
+S3_seattle:S3-D02-T1,CD4T_P7,0.16790883,train,CD4 T
+S3_seattle:S3-D03-T1,CD4T_P7,0.5846634,train,CD4 T
+S3_seattle:S3-D04-T1,CD4T_P7,0.58019686,train,CD4 T
+S3_seattle:S3-D05-T1,CD4T_P7,0.59627753,train,CD4 T
+S3_seattle:S3-D06-T1,CD4T_P7,0.118651316,train,CD4 T
+S3_seattle:S3-D07-T1,CD4T_P7,0.11507859,train,CD4 T
+S3_seattle:S3-D08-T1,CD4T_P7,0.5821808,train,CD4 T
+S3_seattle:S3-D09-T1,CD4T_P7,0.58812904,train,CD4 T
+S3_seattle:S3-D10-T1,CD4T_P7,0.18380171,train,CD4 T
+S4_stanford:S4-D01-T1,CD4T_P7,0.17628503,train,CD4 T
+S4_stanford:S4-D02-T1,CD4T_P7,0.659636,train,CD4 T
+S4_stanford:S4-D03-T1,CD4T_P7,0.6454237,train,CD4 T
+S4_stanford:S4-D04-T1,CD4T_P7,0.14857219,train,CD4 T
+S4_stanford:S4-D05-T1,CD4T_P7,0.6818257,train,CD4 T
+S4_stanford:S4-D06-T1,CD4T_P7,0.6787932,train,CD4 T
+S4_stanford:S4-D07-T1,CD4T_P7,0.6576067,train,CD4 T
+S4_stanford:S4-D08-T1,CD4T_P7,0.6428162,train,CD4 T
+S4_stanford:S4-D09-T1,CD4T_P7,0.6869715,train,CD4 T
+S4_stanford:S4-D10-T1,CD4T_P7,0.6403193,train,CD4 T
+S5_cambridge:S5-D02-T1,CD4T_P1,0.026586425,heldout,CD4 T
+S5_cambridge:S5-D03-T1,CD4T_P1,0.024609393,heldout,CD4 T
+S5_cambridge:S5-D04-T1,CD4T_P1,0.021633616,heldout,CD4 T
+S5_cambridge:S5-D05-T1,CD4T_P1,0.09457708,heldout,CD4 T
+S5_cambridge:S5-D06-T1,CD4T_P1,0.01982158,heldout,CD4 T
+S5_cambridge:S5-D07-T1,CD4T_P1,0.0826026,heldout,CD4 T
+S5_cambridge:S5-D08-T1,CD4T_P1,0.025318362,heldout,CD4 T
+S5_cambridge:S5-D09-T1,CD4T_P1,0.09162137,heldout,CD4 T
+S5_cambridge:S5-D10-T1,CD4T_P1,0.022010691,heldout,CD4 T
+S5_cambridge:S5-D11-T1,CD4T_P1,0.087436244,heldout,CD4 T
+S5_cambridge:S5-D12-T1,CD4T_P1,0.02176274,heldout,CD4 T
+S6_seoul:S6-D01-T1,CD4T_P1,0.017247764,heldout,CD4 T
+S6_seoul:S6-D02-T1,CD4T_P1,0.07894806,heldout,CD4 T
+S6_seoul:S6-D03-T1,CD4T_P1,0.08038294,heldout,CD4 T
+S6_seoul:S6-D04-T1,CD4T_P1,0.016769035,heldout,CD4 T
+S6_seoul:S6-D05-T1,CD4T_P1,0.08040498,heldout,CD4 T
+S6_seoul:S6-D06-T1,CD4T_P1,0.07513245,heldout,CD4 T
+S6_seoul:S6-D07-T1,CD4T_P1,0.013181932,heldout,CD4 T
+S6_seoul:S6-D08-T1,CD4T_P1,0.067161575,heldout,CD4 T
+S6_seoul:S6-D09-T1,CD4T_P1,0.08058987,heldout,CD4 T
+S6_seoul:S6-D10-T1,CD4T_P1,0.013162452,heldout,CD4 T
+S5_cambridge:S5-D02-T1,CD4T_P2,0.0148515105,heldout,CD4 T
+S5_cambridge:S5-D03-T1,CD4T_P2,0.013478272,heldout,CD4 T
+S5_cambridge:S5-D04-T1,CD4T_P2,0.013514993,heldout,CD4 T
+S5_cambridge:S5-D05-T1,CD4T_P2,0.027219938,heldout,CD4 T
+S5_cambridge:S5-D06-T1,CD4T_P2,0.014449851,heldout,CD4 T
+S5_cambridge:S5-D07-T1,CD4T_P2,0.024733605,heldout,CD4 T
+S5_cambridge:S5-D08-T1,CD4T_P2,0.01476434,heldout,CD4 T
+S5_cambridge:S5-D09-T1,CD4T_P2,0.024395676,heldout,CD4 T
+S5_cambridge:S5-D10-T1,CD4T_P2,0.0129504,heldout,CD4 T
+S5_cambridge:S5-D11-T1,CD4T_P2,0.026918862,heldout,CD4 T
+S5_cambridge:S5-D12-T1,CD4T_P2,0.01360735,heldout,CD4 T
+S6_seoul:S6-D01-T1,CD4T_P2,0.01923372,heldout,CD4 T
+S6_seoul:S6-D02-T1,CD4T_P2,0.034174792,heldout,CD4 T
+S6_seoul:S6-D03-T1,CD4T_P2,0.02957977,heldout,CD4 T
+S6_seoul:S6-D04-T1,CD4T_P2,0.019306008,heldout,CD4 T
+S6_seoul:S6-D05-T1,CD4T_P2,0.03299851,heldout,CD4 T
+S6_seoul:S6-D06-T1,CD4T_P2,0.033346,heldout,CD4 T
+S6_seoul:S6-D07-T1,CD4T_P2,0.019220777,heldout,CD4 T
+S6_seoul:S6-D08-T1,CD4T_P2,0.028508063,heldout,CD4 T
+S6_seoul:S6-D09-T1,CD4T_P2,0.03254959,heldout,CD4 T
+S6_seoul:S6-D10-T1,CD4T_P2,0.021085827,heldout,CD4 T
+S5_cambridge:S5-D02-T1,CD4T_P3,0.06940424,heldout,CD4 T
+S5_cambridge:S5-D03-T1,CD4T_P3,0.06498397,heldout,CD4 T
+S5_cambridge:S5-D04-T1,CD4T_P3,0.055291727,heldout,CD4 T
+S5_cambridge:S5-D05-T1,CD4T_P3,0.10422471,heldout,CD4 T
+S5_cambridge:S5-D06-T1,CD4T_P3,0.0657864,heldout,CD4 T
+S5_cambridge:S5-D07-T1,CD4T_P3,0.10343109,heldout,CD4 T
+S5_cambridge:S5-D08-T1,CD4T_P3,0.05979489,heldout,CD4 T
+S5_cambridge:S5-D09-T1,CD4T_P3,0.10127432,heldout,CD4 T
+S5_cambridge:S5-D10-T1,CD4T_P3,0.06622625,heldout,CD4 T
+S5_cambridge:S5-D11-T1,CD4T_P3,0.109848276,heldout,CD4 T
+S5_cambridge:S5-D12-T1,CD4T_P3,0.06313469,heldout,CD4 T
+S6_seoul:S6-D01-T1,CD4T_P3,0.06362263,heldout,CD4 T
+S6_seoul:S6-D02-T1,CD4T_P3,0.1005625,heldout,CD4 T
+S6_seoul:S6-D03-T1,CD4T_P3,0.10542282,heldout,CD4 T
+S6_seoul:S6-D04-T1,CD4T_P3,0.063776106,heldout,CD4 T
+S6_seoul:S6-D05-T1,CD4T_P3,0.09986937,heldout,CD4 T
+S6_seoul:S6-D06-T1,CD4T_P3,0.09167208,heldout,CD4 T
+S6_seoul:S6-D07-T1,CD4T_P3,0.06721125,heldout,CD4 T
+S6_seoul:S6-D08-T1,CD4T_P3,0.09284305,heldout,CD4 T
+S6_seoul:S6-D09-T1,CD4T_P3,0.092209406,heldout,CD4 T
+S6_seoul:S6-D10-T1,CD4T_P3,0.064955704,heldout,CD4 T
+S5_cambridge:S5-D02-T1,CD4T_P4,0.15432459,heldout,CD4 T
+S5_cambridge:S5-D03-T1,CD4T_P4,0.15262184,heldout,CD4 T
+S5_cambridge:S5-D04-T1,CD4T_P4,0.15166084,heldout,CD4 T
+S5_cambridge:S5-D05-T1,CD4T_P4,0.22363003,heldout,CD4 T
+S5_cambridge:S5-D06-T1,CD4T_P4,0.15007041,heldout,CD4 T
+S5_cambridge:S5-D07-T1,CD4T_P4,0.2136028,heldout,CD4 T
+S5_cambridge:S5-D08-T1,CD4T_P4,0.14754005,heldout,CD4 T
+S5_cambridge:S5-D09-T1,CD4T_P4,0.21525438,heldout,CD4 T
+S5_cambridge:S5-D10-T1,CD4T_P4,0.14486948,heldout,CD4 T
+S5_cambridge:S5-D11-T1,CD4T_P4,0.21390593,heldout,CD4 T
+S5_cambridge:S5-D12-T1,CD4T_P4,0.15760118,heldout,CD4 T
+S6_seoul:S6-D01-T1,CD4T_P4,0.15054113,heldout,CD4 T
+S6_seoul:S6-D02-T1,CD4T_P4,0.214414,heldout,CD4 T
+S6_seoul:S6-D03-T1,CD4T_P4,0.24550834,heldout,CD4 T
+S6_seoul:S6-D04-T1,CD4T_P4,0.15635853,heldout,CD4 T
+S6_seoul:S6-D05-T1,CD4T_P4,0.21800783,heldout,CD4 T
+S6_seoul:S6-D06-T1,CD4T_P4,0.22407652,heldout,CD4 T
+S6_seoul:S6-D07-T1,CD4T_P4,0.15438071,heldout,CD4 T
+S6_seoul:S6-D08-T1,CD4T_P4,0.20399785,heldout,CD4 T
+S6_seoul:S6-D09-T1,CD4T_P4,0.24469925,heldout,CD4 T
+S6_seoul:S6-D10-T1,CD4T_P4,0.15019001,heldout,CD4 T
+S5_cambridge:S5-D02-T1,CD4T_P5,0.048379213,heldout,CD4 T
+S5_cambridge:S5-D03-T1,CD4T_P5,0.060007583,heldout,CD4 T
+S5_cambridge:S5-D04-T1,CD4T_P5,0.025640462,heldout,CD4 T
+S5_cambridge:S5-D05-T1,CD4T_P5,0.106930695,heldout,CD4 T
+S5_cambridge:S5-D06-T1,CD4T_P5,0.016890166,heldout,CD4 T
+S5_cambridge:S5-D07-T1,CD4T_P5,0.08513317,heldout,CD4 T
+S5_cambridge:S5-D08-T1,CD4T_P5,0.08927424,heldout,CD4 T
+S5_cambridge:S5-D09-T1,CD4T_P5,0.08667099,heldout,CD4 T
+S5_cambridge:S5-D10-T1,CD4T_P5,0.020867601,heldout,CD4 T
+S5_cambridge:S5-D11-T1,CD4T_P5,0.1412478,heldout,CD4 T
+S5_cambridge:S5-D12-T1,CD4T_P5,0.018555522,heldout,CD4 T
+S6_seoul:S6-D01-T1,CD4T_P5,0.030415224,heldout,CD4 T
+S6_seoul:S6-D02-T1,CD4T_P5,0.16499734,heldout,CD4 T
+S6_seoul:S6-D03-T1,CD4T_P5,0.05854154,heldout,CD4 T
+S6_seoul:S6-D04-T1,CD4T_P5,0.107142374,heldout,CD4 T
+S6_seoul:S6-D05-T1,CD4T_P5,0.11687857,heldout,CD4 T
+S6_seoul:S6-D06-T1,CD4T_P5,0.14842825,heldout,CD4 T
+S6_seoul:S6-D07-T1,CD4T_P5,0.022994183,heldout,CD4 T
+S6_seoul:S6-D08-T1,CD4T_P5,0.11367415,heldout,CD4 T
+S6_seoul:S6-D09-T1,CD4T_P5,0.16197644,heldout,CD4 T
+S6_seoul:S6-D10-T1,CD4T_P5,0.08411338,heldout,CD4 T
+S5_cambridge:S5-D02-T1,CD4T_P6,0.21306488,heldout,CD4 T
+S5_cambridge:S5-D03-T1,CD4T_P6,0.20350634,heldout,CD4 T
+S5_cambridge:S5-D04-T1,CD4T_P6,0.22560354,heldout,CD4 T
+S5_cambridge:S5-D05-T1,CD4T_P6,0.2849231,heldout,CD4 T
+S5_cambridge:S5-D06-T1,CD4T_P6,0.22942139,heldout,CD4 T
+S5_cambridge:S5-D07-T1,CD4T_P6,0.26599938,heldout,CD4 T
+S5_cambridge:S5-D08-T1,CD4T_P6,0.18065648,heldout,CD4 T
+S5_cambridge:S5-D09-T1,CD4T_P6,0.3038484,heldout,CD4 T
+S5_cambridge:S5-D10-T1,CD4T_P6,0.22695537,heldout,CD4 T
+S5_cambridge:S5-D11-T1,CD4T_P6,0.28092948,heldout,CD4 T
+S5_cambridge:S5-D12-T1,CD4T_P6,0.22905092,heldout,CD4 T
+S6_seoul:S6-D01-T1,CD4T_P6,0.2343688,heldout,CD4 T
+S6_seoul:S6-D02-T1,CD4T_P6,0.23361045,heldout,CD4 T
+S6_seoul:S6-D03-T1,CD4T_P6,0.294975,heldout,CD4 T
+S6_seoul:S6-D04-T1,CD4T_P6,0.16186026,heldout,CD4 T
+S6_seoul:S6-D05-T1,CD4T_P6,0.26924706,heldout,CD4 T
+S6_seoul:S6-D06-T1,CD4T_P6,0.22304724,heldout,CD4 T
+S6_seoul:S6-D07-T1,CD4T_P6,0.2248426,heldout,CD4 T
+S6_seoul:S6-D08-T1,CD4T_P6,0.24807273,heldout,CD4 T
+S6_seoul:S6-D09-T1,CD4T_P6,0.2228566,heldout,CD4 T
+S6_seoul:S6-D10-T1,CD4T_P6,0.18523897,heldout,CD4 T
+S5_cambridge:S5-D02-T1,CD4T_P7,0.47338915,heldout,CD4 T
+S5_cambridge:S5-D03-T1,CD4T_P7,0.4807926,heldout,CD4 T
+S5_cambridge:S5-D04-T1,CD4T_P7,0.50665486,heldout,CD4 T
+S5_cambridge:S5-D05-T1,CD4T_P7,0.15849443,heldout,CD4 T
+S5_cambridge:S5-D06-T1,CD4T_P7,0.50356025,heldout,CD4 T
+S5_cambridge:S5-D07-T1,CD4T_P7,0.22449736,heldout,CD4 T
+S5_cambridge:S5-D08-T1,CD4T_P7,0.48265162,heldout,CD4 T
+S5_cambridge:S5-D09-T1,CD4T_P7,0.17693487,heldout,CD4 T
+S5_cambridge:S5-D10-T1,CD4T_P7,0.50612026,heldout,CD4 T
+S5_cambridge:S5-D11-T1,CD4T_P7,0.1397134,heldout,CD4 T
+S5_cambridge:S5-D12-T1,CD4T_P7,0.49628758,heldout,CD4 T
+S6_seoul:S6-D01-T1,CD4T_P7,0.48457074,heldout,CD4 T
+S6_seoul:S6-D02-T1,CD4T_P7,0.17329286,heldout,CD4 T
+S6_seoul:S6-D03-T1,CD4T_P7,0.18558955,heldout,CD4 T
+S6_seoul:S6-D04-T1,CD4T_P7,0.4747877,heldout,CD4 T
+S6_seoul:S6-D05-T1,CD4T_P7,0.18259369,heldout,CD4 T
+S6_seoul:S6-D06-T1,CD4T_P7,0.20429747,heldout,CD4 T
+S6_seoul:S6-D07-T1,CD4T_P7,0.49816856,heldout,CD4 T
+S6_seoul:S6-D08-T1,CD4T_P7,0.24574259,heldout,CD4 T
+S6_seoul:S6-D09-T1,CD4T_P7,0.16511884,heldout,CD4 T
+S6_seoul:S6-D10-T1,CD4T_P7,0.48125368,heldout,CD4 T
+S1_newcastle:S1-D01-T1,CD8T_P1,0.03803492,train,CD8 T
+S1_newcastle:S1-D02-T1,CD8T_P1,0.044610348,train,CD8 T
+S1_newcastle:S1-D03-T1,CD8T_P1,0.04449665,train,CD8 T
+S1_newcastle:S1-D04-T1,CD8T_P1,0.046460457,train,CD8 T
+S1_newcastle:S1-D06-T1,CD8T_P1,0.090062924,train,CD8 T
+S1_newcastle:S1-D07-T1,CD8T_P1,0.12685302,train,CD8 T
+S1_newcastle:S1-D08-T1,CD8T_P1,0.12141132,train,CD8 T
+S1_newcastle:S1-D09-T1,CD8T_P1,0.12296004,train,CD8 T
+S1_newcastle:S1-D10-T1,CD8T_P1,0.05148917,train,CD8 T
+S1_newcastle:S1-D11-T1,CD8T_P1,0.123351276,train,CD8 T
+S1_newcastle:S1-D12-T1,CD8T_P1,0.092720546,train,CD8 T
+S2_berlin:S2-D01-T1,CD8T_P1,0.17233871,train,CD8 T
+S2_berlin:S2-D02-T1,CD8T_P1,0.010764783,train,CD8 T
+S2_berlin:S2-D03-T1,CD8T_P1,0.13088521,train,CD8 T
+S2_berlin:S2-D04-T1,CD8T_P1,0.032470133,train,CD8 T
+S2_berlin:S2-D05-T1,CD8T_P1,0.15854172,train,CD8 T
+S2_berlin:S2-D06-T1,CD8T_P1,0.014344829,train,CD8 T
+S2_berlin:S2-D07-T1,CD8T_P1,0.038575515,train,CD8 T
+S2_berlin:S2-D08-T1,CD8T_P1,0.036763158,train,CD8 T
+S2_berlin:S2-D09-T1,CD8T_P1,0.03672303,train,CD8 T
+S2_berlin:S2-D10-T1,CD8T_P1,0.0471743,train,CD8 T
+S2_berlin:S2-D11-T1,CD8T_P1,0.037116278,train,CD8 T
+S3_seattle:S3-D01-T1,CD8T_P1,0.01954144,train,CD8 T
+S3_seattle:S3-D02-T1,CD8T_P1,0.055719525,train,CD8 T
+S3_seattle:S3-D03-T1,CD8T_P1,0.02186501,train,CD8 T
+S3_seattle:S3-D04-T1,CD8T_P1,0.01470649,train,CD8 T
+S3_seattle:S3-D05-T1,CD8T_P1,0.023033107,train,CD8 T
+S3_seattle:S3-D06-T1,CD8T_P1,0.046269465,train,CD8 T
+S3_seattle:S3-D07-T1,CD8T_P1,0.040243458,train,CD8 T
+S3_seattle:S3-D08-T1,CD8T_P1,0.016985757,train,CD8 T
+S3_seattle:S3-D09-T1,CD8T_P1,0.017971814,train,CD8 T
+S3_seattle:S3-D10-T1,CD8T_P1,0.058128662,train,CD8 T
+S4_stanford:S4-D01-T1,CD8T_P1,0.12056879,train,CD8 T
+S4_stanford:S4-D02-T1,CD8T_P1,0.026710525,train,CD8 T
+S4_stanford:S4-D03-T1,CD8T_P1,0.043948703,train,CD8 T
+S4_stanford:S4-D04-T1,CD8T_P1,0.19277225,train,CD8 T
+S4_stanford:S4-D05-T1,CD8T_P1,0.06657038,train,CD8 T
+S4_stanford:S4-D06-T1,CD8T_P1,0.07106176,train,CD8 T
+S4_stanford:S4-D07-T1,CD8T_P1,0.024059802,train,CD8 T
+S4_stanford:S4-D08-T1,CD8T_P1,0.052044887,train,CD8 T
+S4_stanford:S4-D09-T1,CD8T_P1,0.05523337,train,CD8 T
+S4_stanford:S4-D10-T1,CD8T_P1,0.059243668,train,CD8 T
+S1_newcastle:S1-D01-T1,CD8T_P2,0.005831538,train,CD8 T
+S1_newcastle:S1-D02-T1,CD8T_P2,0.0049840175,train,CD8 T
+S1_newcastle:S1-D03-T1,CD8T_P2,0.0063991747,train,CD8 T
+S1_newcastle:S1-D04-T1,CD8T_P2,0.0051657553,train,CD8 T
+S1_newcastle:S1-D06-T1,CD8T_P2,0.005169345,train,CD8 T
+S1_newcastle:S1-D07-T1,CD8T_P2,0.006291868,train,CD8 T
+S1_newcastle:S1-D08-T1,CD8T_P2,0.008905028,train,CD8 T
+S1_newcastle:S1-D09-T1,CD8T_P2,0.0072924355,train,CD8 T
+S1_newcastle:S1-D10-T1,CD8T_P2,0.004951473,train,CD8 T
+S1_newcastle:S1-D11-T1,CD8T_P2,0.008877496,train,CD8 T
+S1_newcastle:S1-D12-T1,CD8T_P2,0.006941875,train,CD8 T
+S2_berlin:S2-D01-T1,CD8T_P2,0.010599105,train,CD8 T
+S2_berlin:S2-D02-T1,CD8T_P2,0.0023088471,train,CD8 T
+S2_berlin:S2-D03-T1,CD8T_P2,0.008188129,train,CD8 T
+S2_berlin:S2-D04-T1,CD8T_P2,0.004004841,train,CD8 T
+S2_berlin:S2-D05-T1,CD8T_P2,0.0085111465,train,CD8 T
+S2_berlin:S2-D06-T1,CD8T_P2,0.002321042,train,CD8 T
+S2_berlin:S2-D07-T1,CD8T_P2,0.0024371357,train,CD8 T
+S2_berlin:S2-D08-T1,CD8T_P2,0.006287698,train,CD8 T
+S2_berlin:S2-D09-T1,CD8T_P2,0.004955538,train,CD8 T
+S2_berlin:S2-D10-T1,CD8T_P2,0.005874387,train,CD8 T
+S2_berlin:S2-D11-T1,CD8T_P2,0.003099193,train,CD8 T
+S3_seattle:S3-D01-T1,CD8T_P2,0.0025509773,train,CD8 T
+S3_seattle:S3-D02-T1,CD8T_P2,0.0035642213,train,CD8 T
+S3_seattle:S3-D03-T1,CD8T_P2,0.0023518736,train,CD8 T
+S3_seattle:S3-D04-T1,CD8T_P2,0.0036047907,train,CD8 T
+S3_seattle:S3-D05-T1,CD8T_P2,0.0026485769,train,CD8 T
+S3_seattle:S3-D06-T1,CD8T_P2,0.0041202726,train,CD8 T
+S3_seattle:S3-D07-T1,CD8T_P2,0.00348521,train,CD8 T
+S3_seattle:S3-D08-T1,CD8T_P2,0.0027517602,train,CD8 T
+S3_seattle:S3-D09-T1,CD8T_P2,0.0028070498,train,CD8 T
+S3_seattle:S3-D10-T1,CD8T_P2,0.0032368668,train,CD8 T
+S4_stanford:S4-D01-T1,CD8T_P2,0.05980513,train,CD8 T
+S4_stanford:S4-D02-T1,CD8T_P2,0.045868218,train,CD8 T
+S4_stanford:S4-D03-T1,CD8T_P2,0.047009747,train,CD8 T
+S4_stanford:S4-D04-T1,CD8T_P2,0.08372203,train,CD8 T
+S4_stanford:S4-D05-T1,CD8T_P2,0.055111732,train,CD8 T
+S4_stanford:S4-D06-T1,CD8T_P2,0.054746445,train,CD8 T
+S4_stanford:S4-D07-T1,CD8T_P2,0.043839768,train,CD8 T
+S4_stanford:S4-D08-T1,CD8T_P2,0.05083212,train,CD8 T
+S4_stanford:S4-D09-T1,CD8T_P2,0.04604337,train,CD8 T
+S4_stanford:S4-D10-T1,CD8T_P2,0.052815843,train,CD8 T
+S1_newcastle:S1-D01-T1,CD8T_P3,0.013095485,train,CD8 T
+S1_newcastle:S1-D02-T1,CD8T_P3,0.015785098,train,CD8 T
+S1_newcastle:S1-D03-T1,CD8T_P3,0.017563082,train,CD8 T
+S1_newcastle:S1-D04-T1,CD8T_P3,0.018405594,train,CD8 T
+S1_newcastle:S1-D06-T1,CD8T_P3,0.02004855,train,CD8 T
+S1_newcastle:S1-D07-T1,CD8T_P3,0.032149438,train,CD8 T
+S1_newcastle:S1-D08-T1,CD8T_P3,0.038681798,train,CD8 T
+S1_newcastle:S1-D09-T1,CD8T_P3,0.037135646,train,CD8 T
+S1_newcastle:S1-D10-T1,CD8T_P3,0.023237037,train,CD8 T
+S1_newcastle:S1-D11-T1,CD8T_P3,0.030664194,train,CD8 T
+S1_newcastle:S1-D12-T1,CD8T_P3,0.019891413,train,CD8 T
+S2_berlin:S2-D01-T1,CD8T_P3,0.2528729,train,CD8 T
+S2_berlin:S2-D02-T1,CD8T_P3,0.018871859,train,CD8 T
+S2_berlin:S2-D03-T1,CD8T_P3,0.19217505,train,CD8 T
+S2_berlin:S2-D04-T1,CD8T_P3,0.115389705,train,CD8 T
+S2_berlin:S2-D05-T1,CD8T_P3,0.222138,train,CD8 T
+S2_berlin:S2-D06-T1,CD8T_P3,0.018929029,train,CD8 T
+S2_berlin:S2-D07-T1,CD8T_P3,0.023955997,train,CD8 T
+S2_berlin:S2-D08-T1,CD8T_P3,0.123745434,train,CD8 T
+S2_berlin:S2-D09-T1,CD8T_P3,0.12514196,train,CD8 T
+S2_berlin:S2-D10-T1,CD8T_P3,0.14198242,train,CD8 T
+S2_berlin:S2-D11-T1,CD8T_P3,0.02577656,train,CD8 T
+S3_seattle:S3-D01-T1,CD8T_P3,0.0136788385,train,CD8 T
+S3_seattle:S3-D02-T1,CD8T_P3,0.018299427,train,CD8 T
+S3_seattle:S3-D03-T1,CD8T_P3,0.010192243,train,CD8 T
+S3_seattle:S3-D04-T1,CD8T_P3,0.0077582295,train,CD8 T
+S3_seattle:S3-D05-T1,CD8T_P3,0.010247586,train,CD8 T
+S3_seattle:S3-D06-T1,CD8T_P3,0.010902906,train,CD8 T
+S3_seattle:S3-D07-T1,CD8T_P3,0.016234437,train,CD8 T
+S3_seattle:S3-D08-T1,CD8T_P3,0.010254356,train,CD8 T
+S3_seattle:S3-D09-T1,CD8T_P3,0.009816106,train,CD8 T
+S3_seattle:S3-D10-T1,CD8T_P3,0.019564975,train,CD8 T
+S4_stanford:S4-D01-T1,CD8T_P3,0.02648099,train,CD8 T
+S4_stanford:S4-D02-T1,CD8T_P3,0.021162853,train,CD8 T
+S4_stanford:S4-D03-T1,CD8T_P3,0.018070757,train,CD8 T
+S4_stanford:S4-D04-T1,CD8T_P3,0.05417159,train,CD8 T
+S4_stanford:S4-D05-T1,CD8T_P3,0.0355535,train,CD8 T
+S4_stanford:S4-D06-T1,CD8T_P3,0.028418554,train,CD8 T
+S4_stanford:S4-D07-T1,CD8T_P3,0.0170864,train,CD8 T
+S4_stanford:S4-D08-T1,CD8T_P3,0.030573456,train,CD8 T
+S4_stanford:S4-D09-T1,CD8T_P3,0.0197336,train,CD8 T
+S4_stanford:S4-D10-T1,CD8T_P3,0.012595917,train,CD8 T
+S1_newcastle:S1-D01-T1,CD8T_P4,0.24901739,train,CD8 T
+S1_newcastle:S1-D02-T1,CD8T_P4,0.24739417,train,CD8 T
+S1_newcastle:S1-D03-T1,CD8T_P4,0.26391265,train,CD8 T
+S1_newcastle:S1-D04-T1,CD8T_P4,0.2649167,train,CD8 T
+S1_newcastle:S1-D06-T1,CD8T_P4,0.31408778,train,CD8 T
+S1_newcastle:S1-D07-T1,CD8T_P4,0.36954167,train,CD8 T
+S1_newcastle:S1-D08-T1,CD8T_P4,0.37201458,train,CD8 T
+S1_newcastle:S1-D09-T1,CD8T_P4,0.3688963,train,CD8 T
+S1_newcastle:S1-D10-T1,CD8T_P4,0.27392995,train,CD8 T
+S1_newcastle:S1-D11-T1,CD8T_P4,0.37986642,train,CD8 T
+S1_newcastle:S1-D12-T1,CD8T_P4,0.32383797,train,CD8 T
+S2_berlin:S2-D01-T1,CD8T_P4,0.08328813,train,CD8 T
+S2_berlin:S2-D02-T1,CD8T_P4,0.022249533,train,CD8 T
+S2_berlin:S2-D03-T1,CD8T_P4,0.09117692,train,CD8 T
+S2_berlin:S2-D04-T1,CD8T_P4,0.051332407,train,CD8 T
+S2_berlin:S2-D05-T1,CD8T_P4,0.07206765,train,CD8 T
+S2_berlin:S2-D06-T1,CD8T_P4,0.01900226,train,CD8 T
+S2_berlin:S2-D07-T1,CD8T_P4,0.03576806,train,CD8 T
+S2_berlin:S2-D08-T1,CD8T_P4,0.051792964,train,CD8 T
+S2_berlin:S2-D09-T1,CD8T_P4,0.04489647,train,CD8 T
+S2_berlin:S2-D10-T1,CD8T_P4,0.041906286,train,CD8 T
+S2_berlin:S2-D11-T1,CD8T_P4,0.034526363,train,CD8 T
+S3_seattle:S3-D01-T1,CD8T_P4,0.03164315,train,CD8 T
+S3_seattle:S3-D02-T1,CD8T_P4,0.040671866,train,CD8 T
+S3_seattle:S3-D03-T1,CD8T_P4,0.019324465,train,CD8 T
+S3_seattle:S3-D04-T1,CD8T_P4,0.029066177,train,CD8 T
+S3_seattle:S3-D05-T1,CD8T_P4,0.026753644,train,CD8 T
+S3_seattle:S3-D06-T1,CD8T_P4,0.033466503,train,CD8 T
+S3_seattle:S3-D07-T1,CD8T_P4,0.04342644,train,CD8 T
+S3_seattle:S3-D08-T1,CD8T_P4,0.02864009,train,CD8 T
+S3_seattle:S3-D09-T1,CD8T_P4,0.026042392,train,CD8 T
+S3_seattle:S3-D10-T1,CD8T_P4,0.03903047,train,CD8 T
+S4_stanford:S4-D01-T1,CD8T_P4,0.07564614,train,CD8 T
+S4_stanford:S4-D02-T1,CD8T_P4,0.0629567,train,CD8 T
+S4_stanford:S4-D03-T1,CD8T_P4,0.065172076,train,CD8 T
+S4_stanford:S4-D04-T1,CD8T_P4,0.11784529,train,CD8 T
+S4_stanford:S4-D05-T1,CD8T_P4,0.06088673,train,CD8 T
+S4_stanford:S4-D06-T1,CD8T_P4,0.069007486,train,CD8 T
+S4_stanford:S4-D07-T1,CD8T_P4,0.05333233,train,CD8 T
+S4_stanford:S4-D08-T1,CD8T_P4,0.06383515,train,CD8 T
+S4_stanford:S4-D09-T1,CD8T_P4,0.059607886,train,CD8 T
+S4_stanford:S4-D10-T1,CD8T_P4,0.05519067,train,CD8 T
+S1_newcastle:S1-D01-T1,CD8T_P5,0.2068147,train,CD8 T
+S1_newcastle:S1-D02-T1,CD8T_P5,0.19819728,train,CD8 T
+S1_newcastle:S1-D03-T1,CD8T_P5,0.2083362,train,CD8 T
+S1_newcastle:S1-D04-T1,CD8T_P5,0.17227226,train,CD8 T
+S1_newcastle:S1-D06-T1,CD8T_P5,0.32360655,train,CD8 T
+S1_newcastle:S1-D07-T1,CD8T_P5,0.28833285,train,CD8 T
+S1_newcastle:S1-D08-T1,CD8T_P5,0.31938797,train,CD8 T
+S1_newcastle:S1-D09-T1,CD8T_P5,0.37366062,train,CD8 T
+S1_newcastle:S1-D10-T1,CD8T_P5,0.20529978,train,CD8 T
+S1_newcastle:S1-D11-T1,CD8T_P5,0.33991727,train,CD8 T
+S1_newcastle:S1-D12-T1,CD8T_P5,0.2969298,train,CD8 T
+S2_berlin:S2-D01-T1,CD8T_P5,0.25478205,train,CD8 T
+S2_berlin:S2-D02-T1,CD8T_P5,0.11210165,train,CD8 T
+S2_berlin:S2-D03-T1,CD8T_P5,0.3006358,train,CD8 T
+S2_berlin:S2-D04-T1,CD8T_P5,0.19924024,train,CD8 T
+S2_berlin:S2-D05-T1,CD8T_P5,0.2815859,train,CD8 T
+S2_berlin:S2-D06-T1,CD8T_P5,0.06562339,train,CD8 T
+S2_berlin:S2-D07-T1,CD8T_P5,0.12135792,train,CD8 T
+S2_berlin:S2-D08-T1,CD8T_P5,0.1732308,train,CD8 T
+S2_berlin:S2-D09-T1,CD8T_P5,0.19910006,train,CD8 T
+S2_berlin:S2-D10-T1,CD8T_P5,0.23555613,train,CD8 T
+S2_berlin:S2-D11-T1,CD8T_P5,0.1373282,train,CD8 T
+S3_seattle:S3-D01-T1,CD8T_P5,0.6940578,train,CD8 T
+S3_seattle:S3-D02-T1,CD8T_P5,0.8385014,train,CD8 T
+S3_seattle:S3-D03-T1,CD8T_P5,0.68272805,train,CD8 T
+S3_seattle:S3-D04-T1,CD8T_P5,0.6623642,train,CD8 T
+S3_seattle:S3-D05-T1,CD8T_P5,0.68217164,train,CD8 T
+S3_seattle:S3-D06-T1,CD8T_P5,0.7766228,train,CD8 T
+S3_seattle:S3-D07-T1,CD8T_P5,0.761684,train,CD8 T
+S3_seattle:S3-D08-T1,CD8T_P5,0.6757763,train,CD8 T
+S3_seattle:S3-D09-T1,CD8T_P5,0.7108133,train,CD8 T
+S3_seattle:S3-D10-T1,CD8T_P5,0.8222895,train,CD8 T
+S4_stanford:S4-D01-T1,CD8T_P5,0.40049544,train,CD8 T
+S4_stanford:S4-D02-T1,CD8T_P5,0.23931117,train,CD8 T
+S4_stanford:S4-D03-T1,CD8T_P5,0.2116572,train,CD8 T
+S4_stanford:S4-D04-T1,CD8T_P5,0.36355162,train,CD8 T
+S4_stanford:S4-D05-T1,CD8T_P5,0.24718395,train,CD8 T
+S4_stanford:S4-D06-T1,CD8T_P5,0.25590557,train,CD8 T
+S4_stanford:S4-D07-T1,CD8T_P5,0.198769,train,CD8 T
+S4_stanford:S4-D08-T1,CD8T_P5,0.22344156,train,CD8 T
+S4_stanford:S4-D09-T1,CD8T_P5,0.32974267,train,CD8 T
+S4_stanford:S4-D10-T1,CD8T_P5,0.19482778,train,CD8 T
+S1_newcastle:S1-D01-T1,CD8T_P6,0.07708634,train,CD8 T
+S1_newcastle:S1-D02-T1,CD8T_P6,0.036750026,train,CD8 T
+S1_newcastle:S1-D03-T1,CD8T_P6,0.030407047,train,CD8 T
+S1_newcastle:S1-D04-T1,CD8T_P6,0.0048329583,train,CD8 T
+S1_newcastle:S1-D06-T1,CD8T_P6,0.057834562,train,CD8 T
+S1_newcastle:S1-D07-T1,CD8T_P6,0.053701017,train,CD8 T
+S1_newcastle:S1-D08-T1,CD8T_P6,0.015189473,train,CD8 T
+S1_newcastle:S1-D09-T1,CD8T_P6,0.025958162,train,CD8 T
+S1_newcastle:S1-D10-T1,CD8T_P6,0.013467775,train,CD8 T
+S1_newcastle:S1-D11-T1,CD8T_P6,0.0342196,train,CD8 T
+S1_newcastle:S1-D12-T1,CD8T_P6,0.12030267,train,CD8 T
+S2_berlin:S2-D01-T1,CD8T_P6,0.04668573,train,CD8 T
+S2_berlin:S2-D02-T1,CD8T_P6,0.6172985,train,CD8 T
+S2_berlin:S2-D03-T1,CD8T_P6,0.09047124,train,CD8 T
+S2_berlin:S2-D04-T1,CD8T_P6,0.05690074,train,CD8 T
+S2_berlin:S2-D05-T1,CD8T_P6,0.05246439,train,CD8 T
+S2_berlin:S2-D06-T1,CD8T_P6,0.63761145,train,CD8 T
+S2_berlin:S2-D07-T1,CD8T_P6,0.7170047,train,CD8 T
+S2_berlin:S2-D08-T1,CD8T_P6,0.07754535,train,CD8 T
+S2_berlin:S2-D09-T1,CD8T_P6,0.043853603,train,CD8 T
+S2_berlin:S2-D10-T1,CD8T_P6,0.021644652,train,CD8 T
+S2_berlin:S2-D11-T1,CD8T_P6,0.7106316,train,CD8 T
+S3_seattle:S3-D01-T1,CD8T_P6,0.0039303927,train,CD8 T
+S3_seattle:S3-D02-T1,CD8T_P6,0.0085602915,train,CD8 T
+S3_seattle:S3-D03-T1,CD8T_P6,0.012558457,train,CD8 T
+S3_seattle:S3-D04-T1,CD8T_P6,0.046575163,train,CD8 T
+S3_seattle:S3-D05-T1,CD8T_P6,0.019223616,train,CD8 T
+S3_seattle:S3-D06-T1,CD8T_P6,0.059498996,train,CD8 T
+S3_seattle:S3-D07-T1,CD8T_P6,0.057923514,train,CD8 T
+S3_seattle:S3-D08-T1,CD8T_P6,0.014822723,train,CD8 T
+S3_seattle:S3-D09-T1,CD8T_P6,0.018564155,train,CD8 T
+S3_seattle:S3-D10-T1,CD8T_P6,0.013201741,train,CD8 T
+S4_stanford:S4-D01-T1,CD8T_P6,0.1647593,train,CD8 T
+S4_stanford:S4-D02-T1,CD8T_P6,0.091873,train,CD8 T
+S4_stanford:S4-D03-T1,CD8T_P6,0.045531087,train,CD8 T
+S4_stanford:S4-D04-T1,CD8T_P6,0.085588835,train,CD8 T
+S4_stanford:S4-D05-T1,CD8T_P6,0.011141619,train,CD8 T
+S4_stanford:S4-D06-T1,CD8T_P6,0.01788763,train,CD8 T
+S4_stanford:S4-D07-T1,CD8T_P6,0.03603402,train,CD8 T
+S4_stanford:S4-D08-T1,CD8T_P6,0.020061268,train,CD8 T
+S4_stanford:S4-D09-T1,CD8T_P6,0.03900962,train,CD8 T
+S4_stanford:S4-D10-T1,CD8T_P6,0.14140788,train,CD8 T
+S1_newcastle:S1-D01-T1,CD8T_P7,0.41011962,train,CD8 T
+S1_newcastle:S1-D02-T1,CD8T_P7,0.45227903,train,CD8 T
+S1_newcastle:S1-D03-T1,CD8T_P7,0.42888522,train,CD8 T
+S1_newcastle:S1-D04-T1,CD8T_P7,0.48794627,train,CD8 T
+S1_newcastle:S1-D06-T1,CD8T_P7,0.18919031,train,CD8 T
+S1_newcastle:S1-D07-T1,CD8T_P7,0.123130105,train,CD8 T
+S1_newcastle:S1-D08-T1,CD8T_P7,0.12440985,train,CD8 T
+S1_newcastle:S1-D09-T1,CD8T_P7,0.06409678,train,CD8 T
+S1_newcastle:S1-D10-T1,CD8T_P7,0.42762482,train,CD8 T
+S1_newcastle:S1-D11-T1,CD8T_P7,0.083103746,train,CD8 T
+S1_newcastle:S1-D12-T1,CD8T_P7,0.13937575,train,CD8 T
+S2_berlin:S2-D01-T1,CD8T_P7,0.17943338,train,CD8 T
+S2_berlin:S2-D02-T1,CD8T_P7,0.21640484,train,CD8 T
+S2_berlin:S2-D03-T1,CD8T_P7,0.18646763,train,CD8 T
+S2_berlin:S2-D04-T1,CD8T_P7,0.54066193,train,CD8 T
+S2_berlin:S2-D05-T1,CD8T_P7,0.20469116,train,CD8 T
+S2_berlin:S2-D06-T1,CD8T_P7,0.242168,train,CD8 T
+S2_berlin:S2-D07-T1,CD8T_P7,0.060900606,train,CD8 T
+S2_berlin:S2-D08-T1,CD8T_P7,0.5306346,train,CD8 T
+S2_berlin:S2-D09-T1,CD8T_P7,0.54532933,train,CD8 T
+S2_berlin:S2-D10-T1,CD8T_P7,0.5058618,train,CD8 T
+S2_berlin:S2-D11-T1,CD8T_P7,0.051521793,train,CD8 T
+S3_seattle:S3-D01-T1,CD8T_P7,0.2345974,train,CD8 T
+S3_seattle:S3-D02-T1,CD8T_P7,0.03468332,train,CD8 T
+S3_seattle:S3-D03-T1,CD8T_P7,0.2509799,train,CD8 T
+S3_seattle:S3-D04-T1,CD8T_P7,0.23592493,train,CD8 T
+S3_seattle:S3-D05-T1,CD8T_P7,0.23592182,train,CD8 T
+S3_seattle:S3-D06-T1,CD8T_P7,0.06911913,train,CD8 T
+S3_seattle:S3-D07-T1,CD8T_P7,0.077002935,train,CD8 T
+S3_seattle:S3-D08-T1,CD8T_P7,0.25076902,train,CD8 T
+S3_seattle:S3-D09-T1,CD8T_P7,0.2139852,train,CD8 T
+S3_seattle:S3-D10-T1,CD8T_P7,0.044547796,train,CD8 T
+S4_stanford:S4-D01-T1,CD8T_P7,0.1522442,train,CD8 T
+S4_stanford:S4-D02-T1,CD8T_P7,0.51211756,train,CD8 T
+S4_stanford:S4-D03-T1,CD8T_P7,0.5686104,train,CD8 T
+S4_stanford:S4-D04-T1,CD8T_P7,0.10234838,train,CD8 T
+S4_stanford:S4-D05-T1,CD8T_P7,0.52355206,train,CD8 T
+S4_stanford:S4-D06-T1,CD8T_P7,0.50297254,train,CD8 T
+S4_stanford:S4-D07-T1,CD8T_P7,0.6268787,train,CD8 T
+S4_stanford:S4-D08-T1,CD8T_P7,0.5592116,train,CD8 T
+S4_stanford:S4-D09-T1,CD8T_P7,0.4506295,train,CD8 T
+S4_stanford:S4-D10-T1,CD8T_P7,0.48391822,train,CD8 T
+S5_cambridge:S5-D02-T1,CD8T_P1,0.052079644,heldout,CD8 T
+S5_cambridge:S5-D03-T1,CD8T_P1,0.041487873,heldout,CD8 T
+S5_cambridge:S5-D04-T1,CD8T_P1,0.053553548,heldout,CD8 T
+S5_cambridge:S5-D05-T1,CD8T_P1,0.07426466,heldout,CD8 T
+S5_cambridge:S5-D06-T1,CD8T_P1,0.048951678,heldout,CD8 T
+S5_cambridge:S5-D07-T1,CD8T_P1,0.085037045,heldout,CD8 T
+S5_cambridge:S5-D08-T1,CD8T_P1,0.049780235,heldout,CD8 T
+S5_cambridge:S5-D09-T1,CD8T_P1,0.08527617,heldout,CD8 T
+S5_cambridge:S5-D10-T1,CD8T_P1,0.05305979,heldout,CD8 T
+S5_cambridge:S5-D11-T1,CD8T_P1,0.075634055,heldout,CD8 T
+S5_cambridge:S5-D12-T1,CD8T_P1,0.05032768,heldout,CD8 T
+S6_seoul:S6-D01-T1,CD8T_P1,0.038361084,heldout,CD8 T
+S6_seoul:S6-D02-T1,CD8T_P1,0.06524342,heldout,CD8 T
+S6_seoul:S6-D03-T1,CD8T_P1,0.080632605,heldout,CD8 T
+S6_seoul:S6-D04-T1,CD8T_P1,0.02542744,heldout,CD8 T
+S6_seoul:S6-D05-T1,CD8T_P1,0.08559351,heldout,CD8 T
+S6_seoul:S6-D06-T1,CD8T_P1,0.060811512,heldout,CD8 T
+S6_seoul:S6-D07-T1,CD8T_P1,0.047548868,heldout,CD8 T
+S6_seoul:S6-D08-T1,CD8T_P1,0.07466631,heldout,CD8 T
+S6_seoul:S6-D09-T1,CD8T_P1,0.07604138,heldout,CD8 T
+S6_seoul:S6-D10-T1,CD8T_P1,0.045888204,heldout,CD8 T
+S5_cambridge:S5-D02-T1,CD8T_P2,0.007790546,heldout,CD8 T
+S5_cambridge:S5-D03-T1,CD8T_P2,0.007920295,heldout,CD8 T
+S5_cambridge:S5-D04-T1,CD8T_P2,0.009195887,heldout,CD8 T
+S5_cambridge:S5-D05-T1,CD8T_P2,0.01020218,heldout,CD8 T
+S5_cambridge:S5-D06-T1,CD8T_P2,0.00867095,heldout,CD8 T
+S5_cambridge:S5-D07-T1,CD8T_P2,0.009802963,heldout,CD8 T
+S5_cambridge:S5-D08-T1,CD8T_P2,0.008212033,heldout,CD8 T
+S5_cambridge:S5-D09-T1,CD8T_P2,0.009514337,heldout,CD8 T
+S5_cambridge:S5-D10-T1,CD8T_P2,0.0077876854,heldout,CD8 T
+S5_cambridge:S5-D11-T1,CD8T_P2,0.009396298,heldout,CD8 T
+S5_cambridge:S5-D12-T1,CD8T_P2,0.007735775,heldout,CD8 T
+S6_seoul:S6-D01-T1,CD8T_P2,0.012753685,heldout,CD8 T
+S6_seoul:S6-D02-T1,CD8T_P2,0.01304404,heldout,CD8 T
+S6_seoul:S6-D03-T1,CD8T_P2,0.014066484,heldout,CD8 T
+S6_seoul:S6-D04-T1,CD8T_P2,0.010608732,heldout,CD8 T
+S6_seoul:S6-D05-T1,CD8T_P2,0.014293771,heldout,CD8 T
+S6_seoul:S6-D06-T1,CD8T_P2,0.011405607,heldout,CD8 T
+S6_seoul:S6-D07-T1,CD8T_P2,0.012111728,heldout,CD8 T
+S6_seoul:S6-D08-T1,CD8T_P2,0.013053371,heldout,CD8 T
+S6_seoul:S6-D09-T1,CD8T_P2,0.014572074,heldout,CD8 T
+S6_seoul:S6-D10-T1,CD8T_P2,0.012388655,heldout,CD8 T
+S5_cambridge:S5-D02-T1,CD8T_P3,0.035565104,heldout,CD8 T
+S5_cambridge:S5-D03-T1,CD8T_P3,0.0349269,heldout,CD8 T
+S5_cambridge:S5-D04-T1,CD8T_P3,0.046946533,heldout,CD8 T
+S5_cambridge:S5-D05-T1,CD8T_P3,0.042477198,heldout,CD8 T
+S5_cambridge:S5-D06-T1,CD8T_P3,0.042030297,heldout,CD8 T
+S5_cambridge:S5-D07-T1,CD8T_P3,0.0476706,heldout,CD8 T
+S5_cambridge:S5-D08-T1,CD8T_P3,0.032574214,heldout,CD8 T
+S5_cambridge:S5-D09-T1,CD8T_P3,0.047854718,heldout,CD8 T
+S5_cambridge:S5-D10-T1,CD8T_P3,0.039364245,heldout,CD8 T
+S5_cambridge:S5-D11-T1,CD8T_P3,0.041686848,heldout,CD8 T
+S5_cambridge:S5-D12-T1,CD8T_P3,0.04098543,heldout,CD8 T
+S6_seoul:S6-D01-T1,CD8T_P3,0.049811278,heldout,CD8 T
+S6_seoul:S6-D02-T1,CD8T_P3,0.03947253,heldout,CD8 T
+S6_seoul:S6-D03-T1,CD8T_P3,0.059764948,heldout,CD8 T
+S6_seoul:S6-D04-T1,CD8T_P3,0.03292772,heldout,CD8 T
+S6_seoul:S6-D05-T1,CD8T_P3,0.05688676,heldout,CD8 T
+S6_seoul:S6-D06-T1,CD8T_P3,0.038148586,heldout,CD8 T
+S6_seoul:S6-D07-T1,CD8T_P3,0.04700788,heldout,CD8 T
+S6_seoul:S6-D08-T1,CD8T_P3,0.049228624,heldout,CD8 T
+S6_seoul:S6-D09-T1,CD8T_P3,0.040033836,heldout,CD8 T
+S6_seoul:S6-D10-T1,CD8T_P3,0.03691061,heldout,CD8 T
+S5_cambridge:S5-D02-T1,CD8T_P4,0.096388504,heldout,CD8 T
+S5_cambridge:S5-D03-T1,CD8T_P4,0.08226159,heldout,CD8 T
+S5_cambridge:S5-D04-T1,CD8T_P4,0.092977926,heldout,CD8 T
+S5_cambridge:S5-D05-T1,CD8T_P4,0.11692073,heldout,CD8 T
+S5_cambridge:S5-D06-T1,CD8T_P4,0.10212864,heldout,CD8 T
+S5_cambridge:S5-D07-T1,CD8T_P4,0.120881304,heldout,CD8 T
+S5_cambridge:S5-D08-T1,CD8T_P4,0.09561926,heldout,CD8 T
+S5_cambridge:S5-D09-T1,CD8T_P4,0.12202601,heldout,CD8 T
+S5_cambridge:S5-D10-T1,CD8T_P4,0.08425892,heldout,CD8 T
+S5_cambridge:S5-D11-T1,CD8T_P4,0.11388716,heldout,CD8 T
+S5_cambridge:S5-D12-T1,CD8T_P4,0.08636109,heldout,CD8 T
+S6_seoul:S6-D01-T1,CD8T_P4,0.10388548,heldout,CD8 T
+S6_seoul:S6-D02-T1,CD8T_P4,0.11725865,heldout,CD8 T
+S6_seoul:S6-D03-T1,CD8T_P4,0.13632758,heldout,CD8 T
+S6_seoul:S6-D04-T1,CD8T_P4,0.09212748,heldout,CD8 T
+S6_seoul:S6-D05-T1,CD8T_P4,0.1284805,heldout,CD8 T
+S6_seoul:S6-D06-T1,CD8T_P4,0.112316035,heldout,CD8 T
+S6_seoul:S6-D07-T1,CD8T_P4,0.10906169,heldout,CD8 T
+S6_seoul:S6-D08-T1,CD8T_P4,0.11838383,heldout,CD8 T
+S6_seoul:S6-D09-T1,CD8T_P4,0.13558745,heldout,CD8 T
+S6_seoul:S6-D10-T1,CD8T_P4,0.090495974,heldout,CD8 T
+S5_cambridge:S5-D02-T1,CD8T_P5,0.4613852,heldout,CD8 T
+S5_cambridge:S5-D03-T1,CD8T_P5,0.44440645,heldout,CD8 T
+S5_cambridge:S5-D04-T1,CD8T_P5,0.39468965,heldout,CD8 T
+S5_cambridge:S5-D05-T1,CD8T_P5,0.54730296,heldout,CD8 T
+S5_cambridge:S5-D06-T1,CD8T_P5,0.46138313,heldout,CD8 T
+S5_cambridge:S5-D07-T1,CD8T_P5,0.5040876,heldout,CD8 T
+S5_cambridge:S5-D08-T1,CD8T_P5,0.41150743,heldout,CD8 T
+S5_cambridge:S5-D09-T1,CD8T_P5,0.53387624,heldout,CD8 T
+S5_cambridge:S5-D10-T1,CD8T_P5,0.46912438,heldout,CD8 T
+S5_cambridge:S5-D11-T1,CD8T_P5,0.4690425,heldout,CD8 T
+S5_cambridge:S5-D12-T1,CD8T_P5,0.4492327,heldout,CD8 T
+S6_seoul:S6-D01-T1,CD8T_P5,0.43361768,heldout,CD8 T
+S6_seoul:S6-D02-T1,CD8T_P5,0.48320433,heldout,CD8 T
+S6_seoul:S6-D03-T1,CD8T_P5,0.5372411,heldout,CD8 T
+S6_seoul:S6-D04-T1,CD8T_P5,0.38755983,heldout,CD8 T
+S6_seoul:S6-D05-T1,CD8T_P5,0.49024916,heldout,CD8 T
+S6_seoul:S6-D06-T1,CD8T_P5,0.48622018,heldout,CD8 T
+S6_seoul:S6-D07-T1,CD8T_P5,0.47051427,heldout,CD8 T
+S6_seoul:S6-D08-T1,CD8T_P5,0.5024865,heldout,CD8 T
+S6_seoul:S6-D09-T1,CD8T_P5,0.43387827,heldout,CD8 T
+S6_seoul:S6-D10-T1,CD8T_P5,0.36883882,heldout,CD8 T
+S5_cambridge:S5-D02-T1,CD8T_P6,0.03902197,heldout,CD8 T
+S5_cambridge:S5-D03-T1,CD8T_P6,0.030260453,heldout,CD8 T
+S5_cambridge:S5-D04-T1,CD8T_P6,0.017633257,heldout,CD8 T
+S5_cambridge:S5-D05-T1,CD8T_P6,0.07154242,heldout,CD8 T
+S5_cambridge:S5-D06-T1,CD8T_P6,0.018349983,heldout,CD8 T
+S5_cambridge:S5-D07-T1,CD8T_P6,0.05039779,heldout,CD8 T
+S5_cambridge:S5-D08-T1,CD8T_P6,0.089779645,heldout,CD8 T
+S5_cambridge:S5-D09-T1,CD8T_P6,0.049285784,heldout,CD8 T
+S5_cambridge:S5-D10-T1,CD8T_P6,0.010727735,heldout,CD8 T
+S5_cambridge:S5-D11-T1,CD8T_P6,0.112676516,heldout,CD8 T
+S5_cambridge:S5-D12-T1,CD8T_P6,0.017738622,heldout,CD8 T
+S6_seoul:S6-D01-T1,CD8T_P6,0.01171722,heldout,CD8 T
+S6_seoul:S6-D02-T1,CD8T_P6,0.12679271,heldout,CD8 T
+S6_seoul:S6-D03-T1,CD8T_P6,0.026635345,heldout,CD8 T
+S6_seoul:S6-D04-T1,CD8T_P6,0.10647527,heldout,CD8 T
+S6_seoul:S6-D05-T1,CD8T_P6,0.06143644,heldout,CD8 T
+S6_seoul:S6-D06-T1,CD8T_P6,0.107093945,heldout,CD8 T
+S6_seoul:S6-D07-T1,CD8T_P6,0.017329855,heldout,CD8 T
+S6_seoul:S6-D08-T1,CD8T_P6,0.06984206,heldout,CD8 T
+S6_seoul:S6-D09-T1,CD8T_P6,0.12837861,heldout,CD8 T
+S6_seoul:S6-D10-T1,CD8T_P6,0.053953044,heldout,CD8 T
+S5_cambridge:S5-D02-T1,CD8T_P7,0.30776903,heldout,CD8 T
+S5_cambridge:S5-D03-T1,CD8T_P7,0.35873646,heldout,CD8 T
+S5_cambridge:S5-D04-T1,CD8T_P7,0.3850032,heldout,CD8 T
+S5_cambridge:S5-D05-T1,CD8T_P7,0.13728984,heldout,CD8 T
+S5_cambridge:S5-D06-T1,CD8T_P7,0.3184853,heldout,CD8 T
+S5_cambridge:S5-D07-T1,CD8T_P7,0.18212266,heldout,CD8 T
+S5_cambridge:S5-D08-T1,CD8T_P7,0.31252718,heldout,CD8 T
+S5_cambridge:S5-D09-T1,CD8T_P7,0.15216671,heldout,CD8 T
+S5_cambridge:S5-D10-T1,CD8T_P7,0.3356772,heldout,CD8 T
+S5_cambridge:S5-D11-T1,CD8T_P7,0.17767662,heldout,CD8 T
+S5_cambridge:S5-D12-T1,CD8T_P7,0.34761873,heldout,CD8 T
+S6_seoul:S6-D01-T1,CD8T_P7,0.34985355,heldout,CD8 T
+S6_seoul:S6-D02-T1,CD8T_P7,0.15498428,heldout,CD8 T
+S6_seoul:S6-D03-T1,CD8T_P7,0.14533196,heldout,CD8 T
+S6_seoul:S6-D04-T1,CD8T_P7,0.3448735,heldout,CD8 T
+S6_seoul:S6-D05-T1,CD8T_P7,0.16305989,heldout,CD8 T
+S6_seoul:S6-D06-T1,CD8T_P7,0.18400413,heldout,CD8 T
+S6_seoul:S6-D07-T1,CD8T_P7,0.29642573,heldout,CD8 T
+S6_seoul:S6-D08-T1,CD8T_P7,0.17233928,heldout,CD8 T
+S6_seoul:S6-D09-T1,CD8T_P7,0.1715084,heldout,CD8 T
+S6_seoul:S6-D10-T1,CD8T_P7,0.3915247,heldout,CD8 T
+S1_newcastle:S1-D02-T1,NK_P1,0.032405596,train,NK
+S1_newcastle:S1-D03-T1,NK_P1,0.028692963,train,NK
+S1_newcastle:S1-D04-T1,NK_P1,0.029457796,train,NK
+S1_newcastle:S1-D05-T1,NK_P1,0.052047726,train,NK
+S1_newcastle:S1-D06-T1,NK_P1,0.03288977,train,NK
+S1_newcastle:S1-D07-T1,NK_P1,0.028371952,train,NK
+S1_newcastle:S1-D08-T1,NK_P1,0.018333908,train,NK
+S1_newcastle:S1-D09-T1,NK_P1,0.03041853,train,NK
+S1_newcastle:S1-D10-T1,NK_P1,0.022211494,train,NK
+S1_newcastle:S1-D11-T1,NK_P1,0.023967328,train,NK
+S1_newcastle:S1-D12-T1,NK_P1,0.027147098,train,NK
+S2_berlin:S2-D01-T1,NK_P1,0.012362259,train,NK
+S2_berlin:S2-D03-T1,NK_P1,0.013532061,train,NK
+S2_berlin:S2-D04-T1,NK_P1,0.015028966,train,NK
+S2_berlin:S2-D05-T1,NK_P1,0.010399394,train,NK
+S2_berlin:S2-D06-T1,NK_P1,0.014186356,train,NK
+S2_berlin:S2-D07-T1,NK_P1,0.014437625,train,NK
+S2_berlin:S2-D08-T1,NK_P1,0.013429615,train,NK
+S2_berlin:S2-D09-T1,NK_P1,0.01492773,train,NK
+S2_berlin:S2-D10-T1,NK_P1,0.015360824,train,NK
+S2_berlin:S2-D11-T1,NK_P1,0.020195382,train,NK
+S3_seattle:S3-D01-T1,NK_P1,0.18047814,train,NK
+S3_seattle:S3-D02-T1,NK_P1,0.21198079,train,NK
+S3_seattle:S3-D03-T1,NK_P1,0.20702136,train,NK
+S3_seattle:S3-D04-T1,NK_P1,0.17608757,train,NK
+S3_seattle:S3-D05-T1,NK_P1,0.17608336,train,NK
+S3_seattle:S3-D07-T1,NK_P1,0.18377246,train,NK
+S3_seattle:S3-D08-T1,NK_P1,0.22567435,train,NK
+S3_seattle:S3-D09-T1,NK_P1,0.20540331,train,NK
+S3_seattle:S3-D10-T1,NK_P1,0.19660828,train,NK
+S4_stanford:S4-D01-T1,NK_P1,0.029696768,train,NK
+S4_stanford:S4-D02-T1,NK_P1,0.028289989,train,NK
+S4_stanford:S4-D03-T1,NK_P1,0.016011612,train,NK
+S4_stanford:S4-D04-T1,NK_P1,0.02542553,train,NK
+S4_stanford:S4-D05-T1,NK_P1,0.022098478,train,NK
+S4_stanford:S4-D06-T1,NK_P1,0.02042041,train,NK
+S4_stanford:S4-D07-T1,NK_P1,0.028682856,train,NK
+S4_stanford:S4-D08-T1,NK_P1,0.022449395,train,NK
+S4_stanford:S4-D09-T1,NK_P1,0.026535146,train,NK
+S4_stanford:S4-D10-T1,NK_P1,0.023281692,train,NK
+S1_newcastle:S1-D02-T1,NK_P2,0.008100025,train,NK
+S1_newcastle:S1-D03-T1,NK_P2,0.009839903,train,NK
+S1_newcastle:S1-D04-T1,NK_P2,0.0059175305,train,NK
+S1_newcastle:S1-D05-T1,NK_P2,0.019458106,train,NK
+S1_newcastle:S1-D06-T1,NK_P2,0.013296313,train,NK
+S1_newcastle:S1-D07-T1,NK_P2,0.01371416,train,NK
+S1_newcastle:S1-D08-T1,NK_P2,0.005812659,train,NK
+S1_newcastle:S1-D09-T1,NK_P2,0.0071781734,train,NK
+S1_newcastle:S1-D10-T1,NK_P2,0.0046114754,train,NK
+S1_newcastle:S1-D11-T1,NK_P2,0.01378615,train,NK
+S1_newcastle:S1-D12-T1,NK_P2,0.021287225,train,NK
+S2_berlin:S2-D01-T1,NK_P2,0.0055068242,train,NK
+S2_berlin:S2-D03-T1,NK_P2,0.010338224,train,NK
+S2_berlin:S2-D04-T1,NK_P2,0.0069219097,train,NK
+S2_berlin:S2-D05-T1,NK_P2,0.004508843,train,NK
+S2_berlin:S2-D06-T1,NK_P2,0.3051073,train,NK
+S2_berlin:S2-D07-T1,NK_P2,0.30039683,train,NK
+S2_berlin:S2-D08-T1,NK_P2,0.010587085,train,NK
+S2_berlin:S2-D09-T1,NK_P2,0.005581178,train,NK
+S2_berlin:S2-D10-T1,NK_P2,0.003216377,train,NK
+S2_berlin:S2-D11-T1,NK_P2,0.34123662,train,NK
+S3_seattle:S3-D01-T1,NK_P2,0.00489923,train,NK
+S3_seattle:S3-D02-T1,NK_P2,0.0039038158,train,NK
+S3_seattle:S3-D03-T1,NK_P2,0.0069518327,train,NK
+S3_seattle:S3-D04-T1,NK_P2,0.030162727,train,NK
+S3_seattle:S3-D05-T1,NK_P2,0.0092698615,train,NK
+S3_seattle:S3-D07-T1,NK_P2,0.043796927,train,NK
+S3_seattle:S3-D08-T1,NK_P2,0.011544136,train,NK
+S3_seattle:S3-D09-T1,NK_P2,0.009183282,train,NK
+S3_seattle:S3-D10-T1,NK_P2,0.013412774,train,NK
+S4_stanford:S4-D01-T1,NK_P2,0.04271694,train,NK
+S4_stanford:S4-D02-T1,NK_P2,0.026974183,train,NK
+S4_stanford:S4-D03-T1,NK_P2,0.0071089733,train,NK
+S4_stanford:S4-D04-T1,NK_P2,0.02530349,train,NK
+S4_stanford:S4-D05-T1,NK_P2,0.002224108,train,NK
+S4_stanford:S4-D06-T1,NK_P2,0.00603071,train,NK
+S4_stanford:S4-D07-T1,NK_P2,0.009980233,train,NK
+S4_stanford:S4-D08-T1,NK_P2,0.0064743147,train,NK
+S4_stanford:S4-D09-T1,NK_P2,0.0100309495,train,NK
+S4_stanford:S4-D10-T1,NK_P2,0.029388573,train,NK
+S1_newcastle:S1-D02-T1,NK_P3,0.017527001,train,NK
+S1_newcastle:S1-D03-T1,NK_P3,0.021093035,train,NK
+S1_newcastle:S1-D04-T1,NK_P3,0.024481274,train,NK
+S1_newcastle:S1-D05-T1,NK_P3,0.024737196,train,NK
+S1_newcastle:S1-D06-T1,NK_P3,0.018304994,train,NK
+S1_newcastle:S1-D07-T1,NK_P3,0.017128624,train,NK
+S1_newcastle:S1-D08-T1,NK_P3,0.019527158,train,NK
+S1_newcastle:S1-D09-T1,NK_P3,0.010955523,train,NK
+S1_newcastle:S1-D10-T1,NK_P3,0.017243564,train,NK
+S1_newcastle:S1-D11-T1,NK_P3,0.021940213,train,NK
+S1_newcastle:S1-D12-T1,NK_P3,0.01795456,train,NK
+S2_berlin:S2-D01-T1,NK_P3,0.0066811116,train,NK
+S2_berlin:S2-D03-T1,NK_P3,0.0074609197,train,NK
+S2_berlin:S2-D04-T1,NK_P3,0.010196055,train,NK
+S2_berlin:S2-D05-T1,NK_P3,0.007250346,train,NK
+S2_berlin:S2-D06-T1,NK_P3,0.012529132,train,NK
+S2_berlin:S2-D07-T1,NK_P3,0.006576623,train,NK
+S2_berlin:S2-D08-T1,NK_P3,0.010597206,train,NK
+S2_berlin:S2-D09-T1,NK_P3,0.008165059,train,NK
+S2_berlin:S2-D10-T1,NK_P3,0.005942478,train,NK
+S2_berlin:S2-D11-T1,NK_P3,0.011640824,train,NK
+S3_seattle:S3-D01-T1,NK_P3,0.018860059,train,NK
+S3_seattle:S3-D02-T1,NK_P3,0.016605029,train,NK
+S3_seattle:S3-D03-T1,NK_P3,0.024778053,train,NK
+S3_seattle:S3-D04-T1,NK_P3,0.026311556,train,NK
+S3_seattle:S3-D05-T1,NK_P3,0.02663013,train,NK
+S3_seattle:S3-D07-T1,NK_P3,0.017276188,train,NK
+S3_seattle:S3-D08-T1,NK_P3,0.026808215,train,NK
+S3_seattle:S3-D09-T1,NK_P3,0.031578448,train,NK
+S3_seattle:S3-D10-T1,NK_P3,0.024687117,train,NK
+S4_stanford:S4-D01-T1,NK_P3,0.19904849,train,NK
+S4_stanford:S4-D02-T1,NK_P3,0.2142077,train,NK
+S4_stanford:S4-D03-T1,NK_P3,0.16470791,train,NK
+S4_stanford:S4-D04-T1,NK_P3,0.19185281,train,NK
+S4_stanford:S4-D05-T1,NK_P3,0.19267724,train,NK
+S4_stanford:S4-D06-T1,NK_P3,0.18426377,train,NK
+S4_stanford:S4-D07-T1,NK_P3,0.20274675,train,NK
+S4_stanford:S4-D08-T1,NK_P3,0.21365404,train,NK
+S4_stanford:S4-D09-T1,NK_P3,0.1808094,train,NK
+S4_stanford:S4-D10-T1,NK_P3,0.1946558,train,NK
+S1_newcastle:S1-D02-T1,NK_P4,0.43173614,train,NK
+S1_newcastle:S1-D03-T1,NK_P4,0.437953,train,NK
+S1_newcastle:S1-D04-T1,NK_P4,0.43510228,train,NK
+S1_newcastle:S1-D05-T1,NK_P4,0.4693522,train,NK
+S1_newcastle:S1-D06-T1,NK_P4,0.49110276,train,NK
+S1_newcastle:S1-D07-T1,NK_P4,0.44695327,train,NK
+S1_newcastle:S1-D08-T1,NK_P4,0.4225662,train,NK
+S1_newcastle:S1-D09-T1,NK_P4,0.41210762,train,NK
+S1_newcastle:S1-D10-T1,NK_P4,0.41763586,train,NK
+S1_newcastle:S1-D11-T1,NK_P4,0.44494587,train,NK
+S1_newcastle:S1-D12-T1,NK_P4,0.40881106,train,NK
+S2_berlin:S2-D01-T1,NK_P4,0.038890816,train,NK
+S2_berlin:S2-D03-T1,NK_P4,0.04974663,train,NK
+S2_berlin:S2-D04-T1,NK_P4,0.034616064,train,NK
+S2_berlin:S2-D05-T1,NK_P4,0.04304127,train,NK
+S2_berlin:S2-D06-T1,NK_P4,0.043754086,train,NK
+S2_berlin:S2-D07-T1,NK_P4,0.04841181,train,NK
+S2_berlin:S2-D08-T1,NK_P4,0.038194153,train,NK
+S2_berlin:S2-D09-T1,NK_P4,0.03558714,train,NK
+S2_berlin:S2-D10-T1,NK_P4,0.030872593,train,NK
+S2_berlin:S2-D11-T1,NK_P4,0.033904124,train,NK
+S3_seattle:S3-D01-T1,NK_P4,0.090010636,train,NK
+S3_seattle:S3-D02-T1,NK_P4,0.08533933,train,NK
+S3_seattle:S3-D03-T1,NK_P4,0.10158384,train,NK
+S3_seattle:S3-D04-T1,NK_P4,0.08604326,train,NK
+S3_seattle:S3-D05-T1,NK_P4,0.08916338,train,NK
+S3_seattle:S3-D07-T1,NK_P4,0.094036445,train,NK
+S3_seattle:S3-D08-T1,NK_P4,0.073771656,train,NK
+S3_seattle:S3-D09-T1,NK_P4,0.098243825,train,NK
+S3_seattle:S3-D10-T1,NK_P4,0.10451766,train,NK
+S4_stanford:S4-D01-T1,NK_P4,0.06173649,train,NK
+S4_stanford:S4-D02-T1,NK_P4,0.052537017,train,NK
+S4_stanford:S4-D03-T1,NK_P4,0.05777163,train,NK
+S4_stanford:S4-D04-T1,NK_P4,0.070094906,train,NK
+S4_stanford:S4-D05-T1,NK_P4,0.058129992,train,NK
+S4_stanford:S4-D06-T1,NK_P4,0.05862457,train,NK
+S4_stanford:S4-D07-T1,NK_P4,0.07913373,train,NK
+S4_stanford:S4-D08-T1,NK_P4,0.08333446,train,NK
+S4_stanford:S4-D09-T1,NK_P4,0.06522269,train,NK
+S4_stanford:S4-D10-T1,NK_P4,0.08688208,train,NK
+S1_newcastle:S1-D02-T1,NK_P5,0.02691007,train,NK
+S1_newcastle:S1-D03-T1,NK_P5,0.05580574,train,NK
+S1_newcastle:S1-D04-T1,NK_P5,0.034073323,train,NK
+S1_newcastle:S1-D05-T1,NK_P5,0.011903632,train,NK
+S1_newcastle:S1-D06-T1,NK_P5,0.08174392,train,NK
+S1_newcastle:S1-D07-T1,NK_P5,0.10218375,train,NK
+S1_newcastle:S1-D08-T1,NK_P5,0.07403923,train,NK
+S1_newcastle:S1-D09-T1,NK_P5,0.14063938,train,NK
+S1_newcastle:S1-D10-T1,NK_P5,0.070758045,train,NK
+S1_newcastle:S1-D11-T1,NK_P5,0.08646075,train,NK
+S1_newcastle:S1-D12-T1,NK_P5,0.05831845,train,NK
+S2_berlin:S2-D01-T1,NK_P5,0.04630586,train,NK
+S2_berlin:S2-D03-T1,NK_P5,0.022691263,train,NK
+S2_berlin:S2-D04-T1,NK_P5,0.025130423,train,NK
+S2_berlin:S2-D05-T1,NK_P5,0.033081762,train,NK
+S2_berlin:S2-D06-T1,NK_P5,0.017281493,train,NK
+S2_berlin:S2-D07-T1,NK_P5,0.035329692,train,NK
+S2_berlin:S2-D08-T1,NK_P5,0.036414526,train,NK
+S2_berlin:S2-D09-T1,NK_P5,0.025536122,train,NK
+S2_berlin:S2-D10-T1,NK_P5,0.061037567,train,NK
+S2_berlin:S2-D11-T1,NK_P5,0.05520877,train,NK
+S3_seattle:S3-D01-T1,NK_P5,0.16476417,train,NK
+S3_seattle:S3-D02-T1,NK_P5,0.18052138,train,NK
+S3_seattle:S3-D03-T1,NK_P5,0.09706831,train,NK
+S3_seattle:S3-D04-T1,NK_P5,0.060583964,train,NK
+S3_seattle:S3-D05-T1,NK_P5,0.058726057,train,NK
+S3_seattle:S3-D07-T1,NK_P5,0.150443,train,NK
+S3_seattle:S3-D08-T1,NK_P5,0.07624278,train,NK
+S3_seattle:S3-D09-T1,NK_P5,0.11515156,train,NK
+S3_seattle:S3-D10-T1,NK_P5,0.16503957,train,NK
+S4_stanford:S4-D01-T1,NK_P5,0.108978406,train,NK
+S4_stanford:S4-D02-T1,NK_P5,0.040156852,train,NK
+S4_stanford:S4-D03-T1,NK_P5,0.08950537,train,NK
+S4_stanford:S4-D04-T1,NK_P5,0.19026828,train,NK
+S4_stanford:S4-D05-T1,NK_P5,0.13449359,train,NK
+S4_stanford:S4-D06-T1,NK_P5,0.12700452,train,NK
+S4_stanford:S4-D07-T1,NK_P5,0.057853658,train,NK
+S4_stanford:S4-D08-T1,NK_P5,0.14376748,train,NK
+S4_stanford:S4-D09-T1,NK_P5,0.120728284,train,NK
+S4_stanford:S4-D10-T1,NK_P5,0.111211054,train,NK
+S1_newcastle:S1-D02-T1,NK_P6,0.23162168,train,NK
+S1_newcastle:S1-D03-T1,NK_P6,0.18066908,train,NK
+S1_newcastle:S1-D04-T1,NK_P6,0.24082097,train,NK
+S1_newcastle:S1-D05-T1,NK_P6,0.14536704,train,NK
+S1_newcastle:S1-D06-T1,NK_P6,0.16704841,train,NK
+S1_newcastle:S1-D07-T1,NK_P6,0.17295003,train,NK
+S1_newcastle:S1-D08-T1,NK_P6,0.2477959,train,NK
+S1_newcastle:S1-D09-T1,NK_P6,0.19626449,train,NK
+S1_newcastle:S1-D10-T1,NK_P6,0.28569877,train,NK
+S1_newcastle:S1-D11-T1,NK_P6,0.19286709,train,NK
+S1_newcastle:S1-D12-T1,NK_P6,0.16711996,train,NK
+S2_berlin:S2-D01-T1,NK_P6,0.8042991,train,NK
+S2_berlin:S2-D03-T1,NK_P6,0.75785977,train,NK
+S2_berlin:S2-D04-T1,NK_P6,0.76378584,train,NK
+S2_berlin:S2-D05-T1,NK_P6,0.79481125,train,NK
+S2_berlin:S2-D06-T1,NK_P6,0.42055064,train,NK
+S2_berlin:S2-D07-T1,NK_P6,0.43964145,train,NK
+S2_berlin:S2-D08-T1,NK_P6,0.7258715,train,NK
+S2_berlin:S2-D09-T1,NK_P6,0.8037461,train,NK
+S2_berlin:S2-D10-T1,NK_P6,0.7725813,train,NK
+S2_berlin:S2-D11-T1,NK_P6,0.4200346,train,NK
+S3_seattle:S3-D01-T1,NK_P6,0.2923023,train,NK
+S3_seattle:S3-D02-T1,NK_P6,0.27394852,train,NK
+S3_seattle:S3-D03-T1,NK_P6,0.2332803,train,NK
+S3_seattle:S3-D04-T1,NK_P6,0.15809874,train,NK
+S3_seattle:S3-D05-T1,NK_P6,0.27687198,train,NK
+S3_seattle:S3-D07-T1,NK_P6,0.17507066,train,NK
+S3_seattle:S3-D08-T1,NK_P6,0.24430713,train,NK
+S3_seattle:S3-D09-T1,NK_P6,0.19483595,train,NK
+S3_seattle:S3-D10-T1,NK_P6,0.2723809,train,NK
+S4_stanford:S4-D01-T1,NK_P6,0.19619413,train,NK
+S4_stanford:S4-D02-T1,NK_P6,0.18897496,train,NK
+S4_stanford:S4-D03-T1,NK_P6,0.28183103,train,NK
+S4_stanford:S4-D04-T1,NK_P6,0.2615861,train,NK
+S4_stanford:S4-D05-T1,NK_P6,0.2704988,train,NK
+S4_stanford:S4-D06-T1,NK_P6,0.29009894,train,NK
+S4_stanford:S4-D07-T1,NK_P6,0.20699473,train,NK
+S4_stanford:S4-D08-T1,NK_P6,0.2568278,train,NK
+S4_stanford:S4-D09-T1,NK_P6,0.22463678,train,NK
+S4_stanford:S4-D10-T1,NK_P6,0.092616685,train,NK
+S1_newcastle:S1-D02-T1,NK_P7,0.25169948,train,NK
+S1_newcastle:S1-D03-T1,NK_P7,0.2659463,train,NK
+S1_newcastle:S1-D04-T1,NK_P7,0.23014681,train,NK
+S1_newcastle:S1-D05-T1,NK_P7,0.27713415,train,NK
+S1_newcastle:S1-D06-T1,NK_P7,0.19561388,train,NK
+S1_newcastle:S1-D07-T1,NK_P7,0.2186982,train,NK
+S1_newcastle:S1-D08-T1,NK_P7,0.21192497,train,NK
+S1_newcastle:S1-D09-T1,NK_P7,0.20243628,train,NK
+S1_newcastle:S1-D10-T1,NK_P7,0.18184078,train,NK
+S1_newcastle:S1-D11-T1,NK_P7,0.2160326,train,NK
+S1_newcastle:S1-D12-T1,NK_P7,0.29936165,train,NK
+S2_berlin:S2-D01-T1,NK_P7,0.08595403,train,NK
+S2_berlin:S2-D03-T1,NK_P7,0.13837111,train,NK
+S2_berlin:S2-D04-T1,NK_P7,0.14432074,train,NK
+S2_berlin:S2-D05-T1,NK_P7,0.106907114,train,NK
+S2_berlin:S2-D06-T1,NK_P7,0.18659098,train,NK
+S2_berlin:S2-D07-T1,NK_P7,0.15520595,train,NK
+S2_berlin:S2-D08-T1,NK_P7,0.16490594,train,NK
+S2_berlin:S2-D09-T1,NK_P7,0.10645669,train,NK
+S2_berlin:S2-D10-T1,NK_P7,0.1109889,train,NK
+S2_berlin:S2-D11-T1,NK_P7,0.117779724,train,NK
+S3_seattle:S3-D01-T1,NK_P7,0.24868548,train,NK
+S3_seattle:S3-D02-T1,NK_P7,0.22770114,train,NK
+S3_seattle:S3-D03-T1,NK_P7,0.32931632,train,NK
+S3_seattle:S3-D04-T1,NK_P7,0.46271217,train,NK
+S3_seattle:S3-D05-T1,NK_P7,0.36325523,train,NK
+S3_seattle:S3-D07-T1,NK_P7,0.3356043,train,NK
+S3_seattle:S3-D08-T1,NK_P7,0.34165168,train,NK
+S3_seattle:S3-D09-T1,NK_P7,0.34560364,train,NK
+S3_seattle:S3-D10-T1,NK_P7,0.22335374,train,NK
+S4_stanford:S4-D01-T1,NK_P7,0.3616288,train,NK
+S4_stanford:S4-D02-T1,NK_P7,0.4488593,train,NK
+S4_stanford:S4-D03-T1,NK_P7,0.3830635,train,NK
+S4_stanford:S4-D04-T1,NK_P7,0.23546888,train,NK
+S4_stanford:S4-D05-T1,NK_P7,0.3198778,train,NK
+S4_stanford:S4-D06-T1,NK_P7,0.3135571,train,NK
+S4_stanford:S4-D07-T1,NK_P7,0.41460806,train,NK
+S4_stanford:S4-D08-T1,NK_P7,0.27349252,train,NK
+S4_stanford:S4-D09-T1,NK_P7,0.37203678,train,NK
+S4_stanford:S4-D10-T1,NK_P7,0.4619641,train,NK
+S5_cambridge:S5-D02-T1,NK_P1,0.055099335,heldout,NK
+S5_cambridge:S5-D03-T1,NK_P1,0.05500301,heldout,NK
+S5_cambridge:S5-D04-T1,NK_P1,0.04513544,heldout,NK
+S5_cambridge:S5-D05-T1,NK_P1,0.06332838,heldout,NK
+S5_cambridge:S5-D06-T1,NK_P1,0.050269682,heldout,NK
+S5_cambridge:S5-D07-T1,NK_P1,0.05485369,heldout,NK
+S5_cambridge:S5-D08-T1,NK_P1,0.049054682,heldout,NK
+S5_cambridge:S5-D09-T1,NK_P1,0.060526196,heldout,NK
+S5_cambridge:S5-D10-T1,NK_P1,0.055821806,heldout,NK
+S5_cambridge:S5-D11-T1,NK_P1,0.064418964,heldout,NK
+S5_cambridge:S5-D12-T1,NK_P1,0.05186113,heldout,NK
+S6_seoul:S6-D01-T1,NK_P1,0.041060623,heldout,NK
+S6_seoul:S6-D02-T1,NK_P1,0.046288468,heldout,NK
+S6_seoul:S6-D03-T1,NK_P1,0.04274742,heldout,NK
+S6_seoul:S6-D04-T1,NK_P1,0.04107825,heldout,NK
+S6_seoul:S6-D05-T1,NK_P1,0.050394114,heldout,NK
+S6_seoul:S6-D06-T1,NK_P1,0.047276642,heldout,NK
+S6_seoul:S6-D07-T1,NK_P1,0.041003082,heldout,NK
+S6_seoul:S6-D08-T1,NK_P1,0.048564576,heldout,NK
+S6_seoul:S6-D09-T1,NK_P1,0.04351083,heldout,NK
+S6_seoul:S6-D10-T1,NK_P1,0.0432586,heldout,NK
+S5_cambridge:S5-D02-T1,NK_P2,0.007792924,heldout,NK
+S5_cambridge:S5-D03-T1,NK_P2,0.0045854505,heldout,NK
+S5_cambridge:S5-D04-T1,NK_P2,0.0049026306,heldout,NK
+S5_cambridge:S5-D05-T1,NK_P2,0.013332362,heldout,NK
+S5_cambridge:S5-D06-T1,NK_P2,0.0064575076,heldout,NK
+S5_cambridge:S5-D07-T1,NK_P2,0.011366653,heldout,NK
+S5_cambridge:S5-D08-T1,NK_P2,0.015069345,heldout,NK
+S5_cambridge:S5-D09-T1,NK_P2,0.011912202,heldout,NK
+S5_cambridge:S5-D10-T1,NK_P2,0.004462799,heldout,NK
+S5_cambridge:S5-D11-T1,NK_P2,0.029769208,heldout,NK
+S5_cambridge:S5-D12-T1,NK_P2,0.003431265,heldout,NK
+S6_seoul:S6-D01-T1,NK_P2,0.003688158,heldout,NK
+S6_seoul:S6-D02-T1,NK_P2,0.03135637,heldout,NK
+S6_seoul:S6-D03-T1,NK_P2,0.0071637887,heldout,NK
+S6_seoul:S6-D04-T1,NK_P2,0.025189279,heldout,NK
+S6_seoul:S6-D05-T1,NK_P2,0.0145374695,heldout,NK
+S6_seoul:S6-D06-T1,NK_P2,0.028770387,heldout,NK
+S6_seoul:S6-D07-T1,NK_P2,0.00454691,heldout,NK
+S6_seoul:S6-D08-T1,NK_P2,0.012054636,heldout,NK
+S6_seoul:S6-D09-T1,NK_P2,0.030372662,heldout,NK
+S6_seoul:S6-D10-T1,NK_P2,0.012110517,heldout,NK
+S5_cambridge:S5-D02-T1,NK_P3,0.027844943,heldout,NK
+S5_cambridge:S5-D03-T1,NK_P3,0.026336517,heldout,NK
+S5_cambridge:S5-D04-T1,NK_P3,0.031959012,heldout,NK
+S5_cambridge:S5-D05-T1,NK_P3,0.039199136,heldout,NK
+S5_cambridge:S5-D06-T1,NK_P3,0.035362586,heldout,NK
+S5_cambridge:S5-D07-T1,NK_P3,0.031683564,heldout,NK
+S5_cambridge:S5-D08-T1,NK_P3,0.037122753,heldout,NK
+S5_cambridge:S5-D09-T1,NK_P3,0.030071415,heldout,NK
+S5_cambridge:S5-D10-T1,NK_P3,0.033952452,heldout,NK
+S5_cambridge:S5-D11-T1,NK_P3,0.039316937,heldout,NK
+S5_cambridge:S5-D12-T1,NK_P3,0.03089945,heldout,NK
+S6_seoul:S6-D01-T1,NK_P3,0.038066816,heldout,NK
+S6_seoul:S6-D02-T1,NK_P3,0.039815962,heldout,NK
+S6_seoul:S6-D03-T1,NK_P3,0.03542051,heldout,NK
+S6_seoul:S6-D04-T1,NK_P3,0.043623846,heldout,NK
+S6_seoul:S6-D05-T1,NK_P3,0.03954685,heldout,NK
+S6_seoul:S6-D06-T1,NK_P3,0.037794515,heldout,NK
+S6_seoul:S6-D07-T1,NK_P3,0.03710862,heldout,NK
+S6_seoul:S6-D08-T1,NK_P3,0.040393695,heldout,NK
+S6_seoul:S6-D09-T1,NK_P3,0.04811862,heldout,NK
+S6_seoul:S6-D10-T1,NK_P3,0.044421203,heldout,NK
+S5_cambridge:S5-D02-T1,NK_P4,0.14975698,heldout,NK
+S5_cambridge:S5-D03-T1,NK_P4,0.13071352,heldout,NK
+S5_cambridge:S5-D04-T1,NK_P4,0.1488186,heldout,NK
+S5_cambridge:S5-D05-T1,NK_P4,0.14954217,heldout,NK
+S5_cambridge:S5-D06-T1,NK_P4,0.123177685,heldout,NK
+S5_cambridge:S5-D07-T1,NK_P4,0.15248322,heldout,NK
+S5_cambridge:S5-D08-T1,NK_P4,0.14176618,heldout,NK
+S5_cambridge:S5-D09-T1,NK_P4,0.15651098,heldout,NK
+S5_cambridge:S5-D10-T1,NK_P4,0.1225835,heldout,NK
+S5_cambridge:S5-D11-T1,NK_P4,0.15683386,heldout,NK
+S5_cambridge:S5-D12-T1,NK_P4,0.11426794,heldout,NK
+S6_seoul:S6-D01-T1,NK_P4,0.13179654,heldout,NK
+S6_seoul:S6-D02-T1,NK_P4,0.14548513,heldout,NK
+S6_seoul:S6-D03-T1,NK_P4,0.15751791,heldout,NK
+S6_seoul:S6-D04-T1,NK_P4,0.14609447,heldout,NK
+S6_seoul:S6-D05-T1,NK_P4,0.15491274,heldout,NK
+S6_seoul:S6-D06-T1,NK_P4,0.15870379,heldout,NK
+S6_seoul:S6-D07-T1,NK_P4,0.13591833,heldout,NK
+S6_seoul:S6-D08-T1,NK_P4,0.14968981,heldout,NK
+S6_seoul:S6-D09-T1,NK_P4,0.15777518,heldout,NK
+S6_seoul:S6-D10-T1,NK_P4,0.14656487,heldout,NK
+S5_cambridge:S5-D02-T1,NK_P5,0.053020597,heldout,NK
+S5_cambridge:S5-D03-T1,NK_P5,0.07273856,heldout,NK
+S5_cambridge:S5-D04-T1,NK_P5,0.053101778,heldout,NK
+S5_cambridge:S5-D05-T1,NK_P5,0.07180785,heldout,NK
+S5_cambridge:S5-D06-T1,NK_P5,0.0923846,heldout,NK
+S5_cambridge:S5-D07-T1,NK_P5,0.045389187,heldout,NK
+S5_cambridge:S5-D08-T1,NK_P5,0.045308314,heldout,NK
+S5_cambridge:S5-D09-T1,NK_P5,0.07154527,heldout,NK
+S5_cambridge:S5-D10-T1,NK_P5,0.058788285,heldout,NK
+S5_cambridge:S5-D11-T1,NK_P5,0.062848575,heldout,NK
+S5_cambridge:S5-D12-T1,NK_P5,0.05586011,heldout,NK
+S6_seoul:S6-D01-T1,NK_P5,0.086095825,heldout,NK
+S6_seoul:S6-D02-T1,NK_P5,0.071041144,heldout,NK
+S6_seoul:S6-D03-T1,NK_P5,0.03727841,heldout,NK
+S6_seoul:S6-D04-T1,NK_P5,0.04226369,heldout,NK
+S6_seoul:S6-D05-T1,NK_P5,0.076870546,heldout,NK
+S6_seoul:S6-D06-T1,NK_P5,0.031286113,heldout,NK
+S6_seoul:S6-D07-T1,NK_P5,0.09609598,heldout,NK
+S6_seoul:S6-D08-T1,NK_P5,0.041583892,heldout,NK
+S6_seoul:S6-D09-T1,NK_P5,0.042204265,heldout,NK
+S6_seoul:S6-D10-T1,NK_P5,0.07328913,heldout,NK
+S5_cambridge:S5-D02-T1,NK_P6,0.48097962,heldout,NK
+S5_cambridge:S5-D03-T1,NK_P6,0.46826947,heldout,NK
+S5_cambridge:S5-D04-T1,NK_P6,0.48469505,heldout,NK
+S5_cambridge:S5-D05-T1,NK_P6,0.45857564,heldout,NK
+S5_cambridge:S5-D06-T1,NK_P6,0.49804217,heldout,NK
+S5_cambridge:S5-D07-T1,NK_P6,0.4893136,heldout,NK
+S5_cambridge:S5-D08-T1,NK_P6,0.46273047,heldout,NK
+S5_cambridge:S5-D09-T1,NK_P6,0.4364376,heldout,NK
+S5_cambridge:S5-D10-T1,NK_P6,0.5229199,heldout,NK
+S5_cambridge:S5-D11-T1,NK_P6,0.39109936,heldout,NK
+S5_cambridge:S5-D12-T1,NK_P6,0.55895144,heldout,NK
+S6_seoul:S6-D01-T1,NK_P6,0.4749885,heldout,NK
+S6_seoul:S6-D02-T1,NK_P6,0.3766601,heldout,NK
+S6_seoul:S6-D03-T1,NK_P6,0.49243185,heldout,NK
+S6_seoul:S6-D04-T1,NK_P6,0.37712952,heldout,NK
+S6_seoul:S6-D05-T1,NK_P6,0.44821227,heldout,NK
+S6_seoul:S6-D06-T1,NK_P6,0.3737527,heldout,NK
+S6_seoul:S6-D07-T1,NK_P6,0.4518162,heldout,NK
+S6_seoul:S6-D08-T1,NK_P6,0.44266456,heldout,NK
+S6_seoul:S6-D09-T1,NK_P6,0.38124746,heldout,NK
+S6_seoul:S6-D10-T1,NK_P6,0.41411057,heldout,NK
+S5_cambridge:S5-D02-T1,NK_P7,0.22550559,heldout,NK
+S5_cambridge:S5-D03-T1,NK_P7,0.24235351,heldout,NK
+S5_cambridge:S5-D04-T1,NK_P7,0.23138753,heldout,NK
+S5_cambridge:S5-D05-T1,NK_P7,0.20421448,heldout,NK
+S5_cambridge:S5-D06-T1,NK_P7,0.19430575,heldout,NK
+S5_cambridge:S5-D07-T1,NK_P7,0.2149101,heldout,NK
+S5_cambridge:S5-D08-T1,NK_P7,0.24894828,heldout,NK
+S5_cambridge:S5-D09-T1,NK_P7,0.23299631,heldout,NK
+S5_cambridge:S5-D10-T1,NK_P7,0.20147124,heldout,NK
+S5_cambridge:S5-D11-T1,NK_P7,0.2557131,heldout,NK
+S5_cambridge:S5-D12-T1,NK_P7,0.18472865,heldout,NK
+S6_seoul:S6-D01-T1,NK_P7,0.22430354,heldout,NK
+S6_seoul:S6-D02-T1,NK_P7,0.28935283,heldout,NK
+S6_seoul:S6-D03-T1,NK_P7,0.2274401,heldout,NK
+S6_seoul:S6-D04-T1,NK_P7,0.32462093,heldout,NK
+S6_seoul:S6-D05-T1,NK_P7,0.21552601,heldout,NK
+S6_seoul:S6-D06-T1,NK_P7,0.32241583,heldout,NK
+S6_seoul:S6-D07-T1,NK_P7,0.23351088,heldout,NK
+S6_seoul:S6-D08-T1,NK_P7,0.26504883,heldout,NK
+S6_seoul:S6-D09-T1,NK_P7,0.296771,heldout,NK
+S6_seoul:S6-D10-T1,NK_P7,0.2662451,heldout,NK
+S1_newcastle:S1-D01-T1,Bnaive_P1,0.026148131,train,B naive
+S1_newcastle:S1-D02-T1,Bnaive_P1,0.02388396,train,B naive
+S1_newcastle:S1-D03-T1,Bnaive_P1,0.030131733,train,B naive
+S1_newcastle:S1-D04-T1,Bnaive_P1,0.04431123,train,B naive
+S1_newcastle:S1-D06-T1,Bnaive_P1,0.054928258,train,B naive
+S1_newcastle:S1-D07-T1,Bnaive_P1,0.031818666,train,B naive
+S1_newcastle:S1-D08-T1,Bnaive_P1,0.055679,train,B naive
+S1_newcastle:S1-D09-T1,Bnaive_P1,0.09266225,train,B naive
+S1_newcastle:S1-D10-T1,Bnaive_P1,0.040047456,train,B naive
+S1_newcastle:S1-D11-T1,Bnaive_P1,0.05865882,train,B naive
+S1_newcastle:S1-D12-T1,Bnaive_P1,0.033678245,train,B naive
+S2_berlin:S2-D01-T1,Bnaive_P1,0.03253784,train,B naive
+S2_berlin:S2-D02-T1,Bnaive_P1,0.028949626,train,B naive
+S2_berlin:S2-D03-T1,Bnaive_P1,0.026754415,train,B naive
+S2_berlin:S2-D04-T1,Bnaive_P1,0.016589316,train,B naive
+S2_berlin:S2-D05-T1,Bnaive_P1,0.023946,train,B naive
+S2_berlin:S2-D06-T1,Bnaive_P1,0.057695836,train,B naive
+S2_berlin:S2-D07-T1,Bnaive_P1,0.050178234,train,B naive
+S2_berlin:S2-D08-T1,Bnaive_P1,0.011239364,train,B naive
+S2_berlin:S2-D09-T1,Bnaive_P1,0.0119216135,train,B naive
+S2_berlin:S2-D10-T1,Bnaive_P1,0.015414919,train,B naive
+S2_berlin:S2-D11-T1,Bnaive_P1,0.054701496,train,B naive
+S3_seattle:S3-D02-T1,Bnaive_P1,0.22188176,train,B naive
+S3_seattle:S3-D04-T1,Bnaive_P1,0.080864705,train,B naive
+S3_seattle:S3-D05-T1,Bnaive_P1,0.079055324,train,B naive
+S3_seattle:S3-D06-T1,Bnaive_P1,0.12561564,train,B naive
+S3_seattle:S3-D08-T1,Bnaive_P1,0.10972629,train,B naive
+S3_seattle:S3-D09-T1,Bnaive_P1,0.09766507,train,B naive
+S3_seattle:S3-D10-T1,Bnaive_P1,0.13913824,train,B naive
+S4_stanford:S4-D01-T1,Bnaive_P1,0.037005316,train,B naive
+S4_stanford:S4-D02-T1,Bnaive_P1,0.020261567,train,B naive
+S4_stanford:S4-D04-T1,Bnaive_P1,0.04902422,train,B naive
+S4_stanford:S4-D05-T1,Bnaive_P1,0.04702716,train,B naive
+S4_stanford:S4-D06-T1,Bnaive_P1,0.042758565,train,B naive
+S4_stanford:S4-D07-T1,Bnaive_P1,0.02000038,train,B naive
+S4_stanford:S4-D08-T1,Bnaive_P1,0.03974892,train,B naive
+S4_stanford:S4-D09-T1,Bnaive_P1,0.012702909,train,B naive
+S4_stanford:S4-D10-T1,Bnaive_P1,0.017484833,train,B naive
+S1_newcastle:S1-D01-T1,Bnaive_P2,0.0017535496,train,B naive
+S1_newcastle:S1-D02-T1,Bnaive_P2,0.0007648538,train,B naive
+S1_newcastle:S1-D03-T1,Bnaive_P2,0.0016723694,train,B naive
+S1_newcastle:S1-D04-T1,Bnaive_P2,0.0002615093,train,B naive
+S1_newcastle:S1-D06-T1,Bnaive_P2,0.0011142915,train,B naive
+S1_newcastle:S1-D07-T1,Bnaive_P2,0.0015177029,train,B naive
+S1_newcastle:S1-D08-T1,Bnaive_P2,0.001128582,train,B naive
+S1_newcastle:S1-D09-T1,Bnaive_P2,0.00131995,train,B naive
+S1_newcastle:S1-D10-T1,Bnaive_P2,0.00021071105,train,B naive
+S1_newcastle:S1-D11-T1,Bnaive_P2,0.0016656129,train,B naive
+S1_newcastle:S1-D12-T1,Bnaive_P2,0.0018783376,train,B naive
+S2_berlin:S2-D01-T1,Bnaive_P2,0.0008959061,train,B naive
+S2_berlin:S2-D02-T1,Bnaive_P2,0.055887178,train,B naive
+S2_berlin:S2-D03-T1,Bnaive_P2,0.0019990844,train,B naive
+S2_berlin:S2-D04-T1,Bnaive_P2,0.0009626191,train,B naive
+S2_berlin:S2-D05-T1,Bnaive_P2,0.00092527724,train,B naive
+S2_berlin:S2-D06-T1,Bnaive_P2,0.066214256,train,B naive
+S2_berlin:S2-D07-T1,Bnaive_P2,0.074730925,train,B naive
+S2_berlin:S2-D08-T1,Bnaive_P2,0.00038238257,train,B naive
+S2_berlin:S2-D09-T1,Bnaive_P2,0.001244441,train,B naive
+S2_berlin:S2-D10-T1,Bnaive_P2,0.00028428677,train,B naive
+S2_berlin:S2-D11-T1,Bnaive_P2,0.06611366,train,B naive
+S3_seattle:S3-D02-T1,Bnaive_P2,0.0011972135,train,B naive
+S3_seattle:S3-D04-T1,Bnaive_P2,0.00083536806,train,B naive
+S3_seattle:S3-D05-T1,Bnaive_P2,0.000534191,train,B naive
+S3_seattle:S3-D06-T1,Bnaive_P2,0.0021590274,train,B naive
+S3_seattle:S3-D08-T1,Bnaive_P2,0.0005217692,train,B naive
+S3_seattle:S3-D09-T1,Bnaive_P2,0.00062469195,train,B naive
+S3_seattle:S3-D10-T1,Bnaive_P2,0.00045198223,train,B naive
+S4_stanford:S4-D01-T1,Bnaive_P2,0.0024011706,train,B naive
+S4_stanford:S4-D02-T1,Bnaive_P2,0.0006037562,train,B naive
+S4_stanford:S4-D04-T1,Bnaive_P2,0.001965752,train,B naive
+S4_stanford:S4-D05-T1,Bnaive_P2,0.0003849265,train,B naive
+S4_stanford:S4-D06-T1,Bnaive_P2,0.0006471425,train,B naive
+S4_stanford:S4-D07-T1,Bnaive_P2,0.0016073694,train,B naive
+S4_stanford:S4-D08-T1,Bnaive_P2,0.000459274,train,B naive
+S4_stanford:S4-D09-T1,Bnaive_P2,0.0004789336,train,B naive
+S4_stanford:S4-D10-T1,Bnaive_P2,0.0015853976,train,B naive
+S1_newcastle:S1-D01-T1,Bnaive_P3,0.073309004,train,B naive
+S1_newcastle:S1-D02-T1,Bnaive_P3,0.07220298,train,B naive
+S1_newcastle:S1-D03-T1,Bnaive_P3,0.07384563,train,B naive
+S1_newcastle:S1-D04-T1,Bnaive_P3,0.08538242,train,B naive
+S1_newcastle:S1-D06-T1,Bnaive_P3,0.09138182,train,B naive
+S1_newcastle:S1-D07-T1,Bnaive_P3,0.089206345,train,B naive
+S1_newcastle:S1-D08-T1,Bnaive_P3,0.1068663,train,B naive
+S1_newcastle:S1-D09-T1,Bnaive_P3,0.1260055,train,B naive
+S1_newcastle:S1-D10-T1,Bnaive_P3,0.09450151,train,B naive
+S1_newcastle:S1-D11-T1,Bnaive_P3,0.10236652,train,B naive
+S1_newcastle:S1-D12-T1,Bnaive_P3,0.07716399,train,B naive
+S2_berlin:S2-D01-T1,Bnaive_P3,0.0114883315,train,B naive
+S2_berlin:S2-D02-T1,Bnaive_P3,0.011029642,train,B naive
+S2_berlin:S2-D03-T1,Bnaive_P3,0.011955698,train,B naive
+S2_berlin:S2-D04-T1,Bnaive_P3,0.0072495616,train,B naive
+S2_berlin:S2-D05-T1,Bnaive_P3,0.01244394,train,B naive
+S2_berlin:S2-D06-T1,Bnaive_P3,0.014600945,train,B naive
+S2_berlin:S2-D07-T1,Bnaive_P3,0.014245472,train,B naive
+S2_berlin:S2-D08-T1,Bnaive_P3,0.007361893,train,B naive
+S2_berlin:S2-D09-T1,Bnaive_P3,0.0066547026,train,B naive
+S2_berlin:S2-D10-T1,Bnaive_P3,0.00813752,train,B naive
+S2_berlin:S2-D11-T1,Bnaive_P3,0.0131356,train,B naive
+S3_seattle:S3-D02-T1,Bnaive_P3,0.017281495,train,B naive
+S3_seattle:S3-D04-T1,Bnaive_P3,0.010414569,train,B naive
+S3_seattle:S3-D05-T1,Bnaive_P3,0.009460767,train,B naive
+S3_seattle:S3-D06-T1,Bnaive_P3,0.009049657,train,B naive
+S3_seattle:S3-D08-T1,Bnaive_P3,0.01072286,train,B naive
+S3_seattle:S3-D09-T1,Bnaive_P3,0.011542997,train,B naive
+S3_seattle:S3-D10-T1,Bnaive_P3,0.010575042,train,B naive
+S4_stanford:S4-D01-T1,Bnaive_P3,0.01273684,train,B naive
+S4_stanford:S4-D02-T1,Bnaive_P3,0.017636677,train,B naive
+S4_stanford:S4-D04-T1,Bnaive_P3,0.018354967,train,B naive
+S4_stanford:S4-D05-T1,Bnaive_P3,0.015576352,train,B naive
+S4_stanford:S4-D06-T1,Bnaive_P3,0.0134214545,train,B naive
+S4_stanford:S4-D07-T1,Bnaive_P3,0.0115009565,train,B naive
+S4_stanford:S4-D08-T1,Bnaive_P3,0.016901042,train,B naive
+S4_stanford:S4-D09-T1,Bnaive_P3,0.010943263,train,B naive
+S4_stanford:S4-D10-T1,Bnaive_P3,0.012437018,train,B naive
+S1_newcastle:S1-D01-T1,Bnaive_P4,0.046471722,train,B naive
+S1_newcastle:S1-D02-T1,Bnaive_P4,0.037662674,train,B naive
+S1_newcastle:S1-D03-T1,Bnaive_P4,0.04793849,train,B naive
+S1_newcastle:S1-D04-T1,Bnaive_P4,0.030376364,train,B naive
+S1_newcastle:S1-D06-T1,Bnaive_P4,0.03284107,train,B naive
+S1_newcastle:S1-D07-T1,Bnaive_P4,0.03627767,train,B naive
+S1_newcastle:S1-D08-T1,Bnaive_P4,0.05860572,train,B naive
+S1_newcastle:S1-D09-T1,Bnaive_P4,0.06327475,train,B naive
+S1_newcastle:S1-D10-T1,Bnaive_P4,0.04258574,train,B naive
+S1_newcastle:S1-D11-T1,Bnaive_P4,0.045395173,train,B naive
+S1_newcastle:S1-D12-T1,Bnaive_P4,0.036973078,train,B naive
+S2_berlin:S2-D01-T1,Bnaive_P4,0.019752508,train,B naive
+S2_berlin:S2-D02-T1,Bnaive_P4,0.06757778,train,B naive
+S2_berlin:S2-D03-T1,Bnaive_P4,0.017402217,train,B naive
+S2_berlin:S2-D04-T1,Bnaive_P4,0.023467302,train,B naive
+S2_berlin:S2-D05-T1,Bnaive_P4,0.018247105,train,B naive
+S2_berlin:S2-D06-T1,Bnaive_P4,0.065380804,train,B naive
+S2_berlin:S2-D07-T1,Bnaive_P4,0.06470652,train,B naive
+S2_berlin:S2-D08-T1,Bnaive_P4,0.017637301,train,B naive
+S2_berlin:S2-D09-T1,Bnaive_P4,0.029221663,train,B naive
+S2_berlin:S2-D10-T1,Bnaive_P4,0.013729672,train,B naive
+S2_berlin:S2-D11-T1,Bnaive_P4,0.073424585,train,B naive
+S3_seattle:S3-D02-T1,Bnaive_P4,0.055355392,train,B naive
+S3_seattle:S3-D04-T1,Bnaive_P4,0.049685713,train,B naive
+S3_seattle:S3-D05-T1,Bnaive_P4,0.034946285,train,B naive
+S3_seattle:S3-D06-T1,Bnaive_P4,0.053133518,train,B naive
+S3_seattle:S3-D08-T1,Bnaive_P4,0.04513492,train,B naive
+S3_seattle:S3-D09-T1,Bnaive_P4,0.042126108,train,B naive
+S3_seattle:S3-D10-T1,Bnaive_P4,0.056958452,train,B naive
+S4_stanford:S4-D01-T1,Bnaive_P4,0.35305297,train,B naive
+S4_stanford:S4-D02-T1,Bnaive_P4,0.366569,train,B naive
+S4_stanford:S4-D04-T1,Bnaive_P4,0.4114441,train,B naive
+S4_stanford:S4-D05-T1,Bnaive_P4,0.38054538,train,B naive
+S4_stanford:S4-D06-T1,Bnaive_P4,0.3620942,train,B naive
+S4_stanford:S4-D07-T1,Bnaive_P4,0.3402897,train,B naive
+S4_stanford:S4-D08-T1,Bnaive_P4,0.35940114,train,B naive
+S4_stanford:S4-D09-T1,Bnaive_P4,0.3090449,train,B naive
+S4_stanford:S4-D10-T1,Bnaive_P4,0.34269506,train,B naive
+S1_newcastle:S1-D01-T1,Bnaive_P5,0.05897064,train,B naive
+S1_newcastle:S1-D02-T1,Bnaive_P5,0.04495374,train,B naive
+S1_newcastle:S1-D03-T1,Bnaive_P5,0.05716235,train,B naive
+S1_newcastle:S1-D04-T1,Bnaive_P5,0.060634777,train,B naive
+S1_newcastle:S1-D06-T1,Bnaive_P5,0.061912555,train,B naive
+S1_newcastle:S1-D07-T1,Bnaive_P5,0.06205027,train,B naive
+S1_newcastle:S1-D08-T1,Bnaive_P5,0.08510775,train,B naive
+S1_newcastle:S1-D09-T1,Bnaive_P5,0.10442504,train,B naive
+S1_newcastle:S1-D10-T1,Bnaive_P5,0.09992569,train,B naive
+S1_newcastle:S1-D11-T1,Bnaive_P5,0.06926067,train,B naive
+S1_newcastle:S1-D12-T1,Bnaive_P5,0.041954182,train,B naive
+S2_berlin:S2-D01-T1,Bnaive_P5,0.2396545,train,B naive
+S2_berlin:S2-D02-T1,Bnaive_P5,0.12599817,train,B naive
+S2_berlin:S2-D03-T1,Bnaive_P5,0.21799612,train,B naive
+S2_berlin:S2-D04-T1,Bnaive_P5,0.20788516,train,B naive
+S2_berlin:S2-D05-T1,Bnaive_P5,0.22932728,train,B naive
+S2_berlin:S2-D06-T1,Bnaive_P5,0.13284649,train,B naive
+S2_berlin:S2-D07-T1,Bnaive_P5,0.15309398,train,B naive
+S2_berlin:S2-D08-T1,Bnaive_P5,0.2061588,train,B naive
+S2_berlin:S2-D09-T1,Bnaive_P5,0.19951145,train,B naive
+S2_berlin:S2-D10-T1,Bnaive_P5,0.22050184,train,B naive
+S2_berlin:S2-D11-T1,Bnaive_P5,0.15788104,train,B naive
+S3_seattle:S3-D02-T1,Bnaive_P5,0.06517231,train,B naive
+S3_seattle:S3-D04-T1,Bnaive_P5,0.06192985,train,B naive
+S3_seattle:S3-D05-T1,Bnaive_P5,0.04004188,train,B naive
+S3_seattle:S3-D06-T1,Bnaive_P5,0.041457944,train,B naive
+S3_seattle:S3-D08-T1,Bnaive_P5,0.061340373,train,B naive
+S3_seattle:S3-D09-T1,Bnaive_P5,0.05093295,train,B naive
+S3_seattle:S3-D10-T1,Bnaive_P5,0.07690735,train,B naive
+S4_stanford:S4-D01-T1,Bnaive_P5,0.062888354,train,B naive
+S4_stanford:S4-D02-T1,Bnaive_P5,0.07302265,train,B naive
+S4_stanford:S4-D04-T1,Bnaive_P5,0.0709925,train,B naive
+S4_stanford:S4-D05-T1,Bnaive_P5,0.09401814,train,B naive
+S4_stanford:S4-D06-T1,Bnaive_P5,0.060993675,train,B naive
+S4_stanford:S4-D07-T1,Bnaive_P5,0.054157767,train,B naive
+S4_stanford:S4-D08-T1,Bnaive_P5,0.090026446,train,B naive
+S4_stanford:S4-D09-T1,Bnaive_P5,0.047087185,train,B naive
+S4_stanford:S4-D10-T1,Bnaive_P5,0.04370657,train,B naive
+S1_newcastle:S1-D01-T1,Bnaive_P6,0.45720863,train,B naive
+S1_newcastle:S1-D02-T1,Bnaive_P6,0.577591,train,B naive
+S1_newcastle:S1-D03-T1,Bnaive_P6,0.5680423,train,B naive
+S1_newcastle:S1-D04-T1,Bnaive_P6,0.63010746,train,B naive
+S1_newcastle:S1-D06-T1,Bnaive_P6,0.58009166,train,B naive
+S1_newcastle:S1-D07-T1,Bnaive_P6,0.54584527,train,B naive
+S1_newcastle:S1-D08-T1,Bnaive_P6,0.53961205,train,B naive
+S1_newcastle:S1-D09-T1,Bnaive_P6,0.43636137,train,B naive
+S1_newcastle:S1-D10-T1,Bnaive_P6,0.48282576,train,B naive
+S1_newcastle:S1-D11-T1,Bnaive_P6,0.43594173,train,B naive
+S1_newcastle:S1-D12-T1,Bnaive_P6,0.5734832,train,B naive
+S2_berlin:S2-D01-T1,Bnaive_P6,0.64107174,train,B naive
+S2_berlin:S2-D02-T1,Bnaive_P6,0.4679981,train,B naive
+S2_berlin:S2-D03-T1,Bnaive_P6,0.64132994,train,B naive
+S2_berlin:S2-D04-T1,Bnaive_P6,0.62061095,train,B naive
+S2_berlin:S2-D05-T1,Bnaive_P6,0.66209596,train,B naive
+S2_berlin:S2-D06-T1,Bnaive_P6,0.555401,train,B naive
+S2_berlin:S2-D07-T1,Bnaive_P6,0.5142067,train,B naive
+S2_berlin:S2-D08-T1,Bnaive_P6,0.6241568,train,B naive
+S2_berlin:S2-D09-T1,Bnaive_P6,0.62700754,train,B naive
+S2_berlin:S2-D10-T1,Bnaive_P6,0.63496727,train,B naive
+S2_berlin:S2-D11-T1,Bnaive_P6,0.46883962,train,B naive
+S3_seattle:S3-D02-T1,Bnaive_P6,0.37077367,train,B naive
+S3_seattle:S3-D04-T1,Bnaive_P6,0.33797115,train,B naive
+S3_seattle:S3-D05-T1,Bnaive_P6,0.46512952,train,B naive
+S3_seattle:S3-D06-T1,Bnaive_P6,0.36517003,train,B naive
+S3_seattle:S3-D08-T1,Bnaive_P6,0.3733786,train,B naive
+S3_seattle:S3-D09-T1,Bnaive_P6,0.35723618,train,B naive
+S3_seattle:S3-D10-T1,Bnaive_P6,0.4895606,train,B naive
+S4_stanford:S4-D01-T1,Bnaive_P6,0.38566667,train,B naive
+S4_stanford:S4-D02-T1,Bnaive_P6,0.2527557,train,B naive
+S4_stanford:S4-D04-T1,Bnaive_P6,0.27387437,train,B naive
+S4_stanford:S4-D05-T1,Bnaive_P6,0.2738874,train,B naive
+S4_stanford:S4-D06-T1,Bnaive_P6,0.40963292,train,B naive
+S4_stanford:S4-D07-T1,Bnaive_P6,0.28699666,train,B naive
+S4_stanford:S4-D08-T1,Bnaive_P6,0.37551928,train,B naive
+S4_stanford:S4-D09-T1,Bnaive_P6,0.3466427,train,B naive
+S4_stanford:S4-D10-T1,Bnaive_P6,0.39197814,train,B naive
+S1_newcastle:S1-D01-T1,Bnaive_P7,0.33613834,train,B naive
+S1_newcastle:S1-D02-T1,Bnaive_P7,0.24294078,train,B naive
+S1_newcastle:S1-D03-T1,Bnaive_P7,0.22120716,train,B naive
+S1_newcastle:S1-D04-T1,Bnaive_P7,0.14892629,train,B naive
+S1_newcastle:S1-D06-T1,Bnaive_P7,0.17773035,train,B naive
+S1_newcastle:S1-D07-T1,Bnaive_P7,0.23328407,train,B naive
+S1_newcastle:S1-D08-T1,Bnaive_P7,0.15300064,train,B naive
+S1_newcastle:S1-D09-T1,Bnaive_P7,0.17595114,train,B naive
+S1_newcastle:S1-D10-T1,Bnaive_P7,0.23990312,train,B naive
+S1_newcastle:S1-D11-T1,Bnaive_P7,0.28671148,train,B naive
+S1_newcastle:S1-D12-T1,Bnaive_P7,0.23486897,train,B naive
+S2_berlin:S2-D01-T1,Bnaive_P7,0.05459921,train,B naive
+S2_berlin:S2-D02-T1,Bnaive_P7,0.24255951,train,B naive
+S2_berlin:S2-D03-T1,Bnaive_P7,0.082562506,train,B naive
+S2_berlin:S2-D04-T1,Bnaive_P7,0.123235054,train,B naive
+S2_berlin:S2-D05-T1,Bnaive_P7,0.053014446,train,B naive
+S2_berlin:S2-D06-T1,Bnaive_P7,0.107860655,train,B naive
+S2_berlin:S2-D07-T1,Bnaive_P7,0.12883818,train,B naive
+S2_berlin:S2-D08-T1,Bnaive_P7,0.13306352,train,B naive
+S2_berlin:S2-D09-T1,Bnaive_P7,0.124438606,train,B naive
+S2_berlin:S2-D10-T1,Bnaive_P7,0.1069645,train,B naive
+S2_berlin:S2-D11-T1,Bnaive_P7,0.16590403,train,B naive
+S3_seattle:S3-D02-T1,Bnaive_P7,0.26833817,train,B naive
+S3_seattle:S3-D04-T1,Bnaive_P7,0.45829862,train,B naive
+S3_seattle:S3-D05-T1,Bnaive_P7,0.37083203,train,B naive
+S3_seattle:S3-D06-T1,Bnaive_P7,0.4034142,train,B naive
+S3_seattle:S3-D08-T1,Bnaive_P7,0.39917514,train,B naive
+S3_seattle:S3-D09-T1,Bnaive_P7,0.43987203,train,B naive
+S3_seattle:S3-D10-T1,Bnaive_P7,0.22640833,train,B naive
+S4_stanford:S4-D01-T1,Bnaive_P7,0.14624864,train,B naive
+S4_stanford:S4-D02-T1,Bnaive_P7,0.26915064,train,B naive
+S4_stanford:S4-D04-T1,Bnaive_P7,0.1743441,train,B naive
+S4_stanford:S4-D05-T1,Bnaive_P7,0.18856065,train,B naive
+S4_stanford:S4-D06-T1,Bnaive_P7,0.11045205,train,B naive
+S4_stanford:S4-D07-T1,Bnaive_P7,0.28544718,train,B naive
+S4_stanford:S4-D08-T1,Bnaive_P7,0.117943935,train,B naive
+S4_stanford:S4-D09-T1,Bnaive_P7,0.2731001,train,B naive
+S4_stanford:S4-D10-T1,Bnaive_P7,0.19011298,train,B naive
+S5_cambridge:S5-D02-T1,Bnaive_P1,0.045719374,heldout,B naive
+S5_cambridge:S5-D03-T1,Bnaive_P1,0.04444064,heldout,B naive
+S5_cambridge:S5-D04-T1,Bnaive_P1,0.047509786,heldout,B naive
+S5_cambridge:S5-D05-T1,Bnaive_P1,0.054900065,heldout,B naive
+S5_cambridge:S5-D06-T1,Bnaive_P1,0.04592525,heldout,B naive
+S5_cambridge:S5-D07-T1,Bnaive_P1,0.04789235,heldout,B naive
+S5_cambridge:S5-D08-T1,Bnaive_P1,0.033916604,heldout,B naive
+S5_cambridge:S5-D09-T1,Bnaive_P1,0.05647163,heldout,B naive
+S5_cambridge:S5-D10-T1,Bnaive_P1,0.050791822,heldout,B naive
+S5_cambridge:S5-D11-T1,Bnaive_P1,0.046281878,heldout,B naive
+S5_cambridge:S5-D12-T1,Bnaive_P1,0.057374954,heldout,B naive
+S6_seoul:S6-D01-T1,Bnaive_P1,0.07237398,heldout,B naive
+S6_seoul:S6-D02-T1,Bnaive_P1,0.06666926,heldout,B naive
+S6_seoul:S6-D03-T1,Bnaive_P1,0.060531374,heldout,B naive
+S6_seoul:S6-D04-T1,Bnaive_P1,0.057953015,heldout,B naive
+S6_seoul:S6-D05-T1,Bnaive_P1,0.07936122,heldout,B naive
+S6_seoul:S6-D06-T1,Bnaive_P1,0.062096927,heldout,B naive
+S6_seoul:S6-D07-T1,Bnaive_P1,0.06315141,heldout,B naive
+S6_seoul:S6-D08-T1,Bnaive_P1,0.07512055,heldout,B naive
+S6_seoul:S6-D09-T1,Bnaive_P1,0.07250709,heldout,B naive
+S6_seoul:S6-D10-T1,Bnaive_P1,0.06505745,heldout,B naive
+S5_cambridge:S5-D02-T1,Bnaive_P2,0.000718599,heldout,B naive
+S5_cambridge:S5-D03-T1,Bnaive_P2,0.0013467934,heldout,B naive
+S5_cambridge:S5-D04-T1,Bnaive_P2,0.0009273224,heldout,B naive
+S5_cambridge:S5-D05-T1,Bnaive_P2,0.0013931654,heldout,B naive
+S5_cambridge:S5-D06-T1,Bnaive_P2,0.0011263711,heldout,B naive
+S5_cambridge:S5-D07-T1,Bnaive_P2,0.0010529405,heldout,B naive
+S5_cambridge:S5-D08-T1,Bnaive_P2,0.0010407198,heldout,B naive
+S5_cambridge:S5-D09-T1,Bnaive_P2,0.0010467155,heldout,B naive
+S5_cambridge:S5-D10-T1,Bnaive_P2,0.0002515694,heldout,B naive
+S5_cambridge:S5-D11-T1,Bnaive_P2,0.0014752658,heldout,B naive
+S5_cambridge:S5-D12-T1,Bnaive_P2,0.0003801829,heldout,B naive
+S6_seoul:S6-D01-T1,Bnaive_P2,0.00046435304,heldout,B naive
+S6_seoul:S6-D02-T1,Bnaive_P2,0.0014875659,heldout,B naive
+S6_seoul:S6-D03-T1,Bnaive_P2,0.0011343658,heldout,B naive
+S6_seoul:S6-D04-T1,Bnaive_P2,0.0017016726,heldout,B naive
+S6_seoul:S6-D05-T1,Bnaive_P2,0.002013984,heldout,B naive
+S6_seoul:S6-D06-T1,Bnaive_P2,0.002390354,heldout,B naive
+S6_seoul:S6-D07-T1,Bnaive_P2,0.000778727,heldout,B naive
+S6_seoul:S6-D08-T1,Bnaive_P2,0.0016670255,heldout,B naive
+S6_seoul:S6-D09-T1,Bnaive_P2,0.002918012,heldout,B naive
+S6_seoul:S6-D10-T1,Bnaive_P2,0.0014096473,heldout,B naive
+S5_cambridge:S5-D02-T1,Bnaive_P3,0.025421586,heldout,B naive
+S5_cambridge:S5-D03-T1,Bnaive_P3,0.023090899,heldout,B naive
+S5_cambridge:S5-D04-T1,Bnaive_P3,0.023610063,heldout,B naive
+S5_cambridge:S5-D05-T1,Bnaive_P3,0.022384822,heldout,B naive
+S5_cambridge:S5-D06-T1,Bnaive_P3,0.024772147,heldout,B naive
+S5_cambridge:S5-D07-T1,Bnaive_P3,0.02604789,heldout,B naive
+S5_cambridge:S5-D08-T1,Bnaive_P3,0.01848258,heldout,B naive
+S5_cambridge:S5-D09-T1,Bnaive_P3,0.026303412,heldout,B naive
+S5_cambridge:S5-D10-T1,Bnaive_P3,0.024908375,heldout,B naive
+S5_cambridge:S5-D11-T1,Bnaive_P3,0.02651911,heldout,B naive
+S5_cambridge:S5-D12-T1,Bnaive_P3,0.023461102,heldout,B naive
+S6_seoul:S6-D01-T1,Bnaive_P3,0.033311825,heldout,B naive
+S6_seoul:S6-D02-T1,Bnaive_P3,0.038797043,heldout,B naive
+S6_seoul:S6-D03-T1,Bnaive_P3,0.04116178,heldout,B naive
+S6_seoul:S6-D04-T1,Bnaive_P3,0.03311276,heldout,B naive
+S6_seoul:S6-D05-T1,Bnaive_P3,0.03770602,heldout,B naive
+S6_seoul:S6-D06-T1,Bnaive_P3,0.03901737,heldout,B naive
+S6_seoul:S6-D07-T1,Bnaive_P3,0.030569794,heldout,B naive
+S6_seoul:S6-D08-T1,Bnaive_P3,0.039423242,heldout,B naive
+S6_seoul:S6-D09-T1,Bnaive_P3,0.04070713,heldout,B naive
+S6_seoul:S6-D10-T1,Bnaive_P3,0.031981003,heldout,B naive
+S5_cambridge:S5-D02-T1,Bnaive_P4,0.07006033,heldout,B naive
+S5_cambridge:S5-D03-T1,Bnaive_P4,0.0554718,heldout,B naive
+S5_cambridge:S5-D04-T1,Bnaive_P4,0.0679935,heldout,B naive
+S5_cambridge:S5-D05-T1,Bnaive_P4,0.090672,heldout,B naive
+S5_cambridge:S5-D06-T1,Bnaive_P4,0.08110049,heldout,B naive
+S5_cambridge:S5-D07-T1,Bnaive_P4,0.086878076,heldout,B naive
+S5_cambridge:S5-D08-T1,Bnaive_P4,0.06641944,heldout,B naive
+S5_cambridge:S5-D09-T1,Bnaive_P4,0.08159039,heldout,B naive
+S5_cambridge:S5-D10-T1,Bnaive_P4,0.079649255,heldout,B naive
+S5_cambridge:S5-D11-T1,Bnaive_P4,0.060883965,heldout,B naive
+S5_cambridge:S5-D12-T1,Bnaive_P4,0.081956826,heldout,B naive
+S6_seoul:S6-D01-T1,Bnaive_P4,0.114546776,heldout,B naive
+S6_seoul:S6-D02-T1,Bnaive_P4,0.12459705,heldout,B naive
+S6_seoul:S6-D03-T1,Bnaive_P4,0.088949546,heldout,B naive
+S6_seoul:S6-D04-T1,Bnaive_P4,0.122373104,heldout,B naive
+S6_seoul:S6-D05-T1,Bnaive_P4,0.121952824,heldout,B naive
+S6_seoul:S6-D06-T1,Bnaive_P4,0.11861607,heldout,B naive
+S6_seoul:S6-D07-T1,Bnaive_P4,0.13206418,heldout,B naive
+S6_seoul:S6-D08-T1,Bnaive_P4,0.12816373,heldout,B naive
+S6_seoul:S6-D09-T1,Bnaive_P4,0.1240651,heldout,B naive
+S6_seoul:S6-D10-T1,Bnaive_P4,0.13778445,heldout,B naive
+S5_cambridge:S5-D02-T1,Bnaive_P5,0.117234804,heldout,B naive
+S5_cambridge:S5-D03-T1,Bnaive_P5,0.10613959,heldout,B naive
+S5_cambridge:S5-D04-T1,Bnaive_P5,0.11717436,heldout,B naive
+S5_cambridge:S5-D05-T1,Bnaive_P5,0.10140118,heldout,B naive
+S5_cambridge:S5-D06-T1,Bnaive_P5,0.10742821,heldout,B naive
+S5_cambridge:S5-D07-T1,Bnaive_P5,0.1113998,heldout,B naive
+S5_cambridge:S5-D08-T1,Bnaive_P5,0.07646332,heldout,B naive
+S5_cambridge:S5-D09-T1,Bnaive_P5,0.12704936,heldout,B naive
+S5_cambridge:S5-D10-T1,Bnaive_P5,0.121612035,heldout,B naive
+S5_cambridge:S5-D11-T1,Bnaive_P5,0.11310912,heldout,B naive
+S5_cambridge:S5-D12-T1,Bnaive_P5,0.13895047,heldout,B naive
+S6_seoul:S6-D01-T1,Bnaive_P5,0.17117634,heldout,B naive
+S6_seoul:S6-D02-T1,Bnaive_P5,0.13867669,heldout,B naive
+S6_seoul:S6-D03-T1,Bnaive_P5,0.12801386,heldout,B naive
+S6_seoul:S6-D04-T1,Bnaive_P5,0.1619486,heldout,B naive
+S6_seoul:S6-D05-T1,Bnaive_P5,0.15976986,heldout,B naive
+S6_seoul:S6-D06-T1,Bnaive_P5,0.15390153,heldout,B naive
+S6_seoul:S6-D07-T1,Bnaive_P5,0.17021416,heldout,B naive
+S6_seoul:S6-D08-T1,Bnaive_P5,0.16417179,heldout,B naive
+S6_seoul:S6-D09-T1,Bnaive_P5,0.14525379,heldout,B naive
+S6_seoul:S6-D10-T1,Bnaive_P5,0.15845962,heldout,B naive
+S5_cambridge:S5-D02-T1,Bnaive_P6,0.48613614,heldout,B naive
+S5_cambridge:S5-D03-T1,Bnaive_P6,0.5249726,heldout,B naive
+S5_cambridge:S5-D04-T1,Bnaive_P6,0.5399352,heldout,B naive
+S5_cambridge:S5-D05-T1,Bnaive_P6,0.55804205,heldout,B naive
+S5_cambridge:S5-D06-T1,Bnaive_P6,0.55817914,heldout,B naive
+S5_cambridge:S5-D07-T1,Bnaive_P6,0.48927197,heldout,B naive
+S5_cambridge:S5-D08-T1,Bnaive_P6,0.56250423,heldout,B naive
+S5_cambridge:S5-D09-T1,Bnaive_P6,0.46600088,heldout,B naive
+S5_cambridge:S5-D10-T1,Bnaive_P6,0.5001571,heldout,B naive
+S5_cambridge:S5-D11-T1,Bnaive_P6,0.49725103,heldout,B naive
+S5_cambridge:S5-D12-T1,Bnaive_P6,0.4644383,heldout,B naive
+S6_seoul:S6-D01-T1,Bnaive_P6,0.4061456,heldout,B naive
+S6_seoul:S6-D02-T1,Bnaive_P6,0.36531293,heldout,B naive
+S6_seoul:S6-D03-T1,Bnaive_P6,0.51353526,heldout,B naive
+S6_seoul:S6-D04-T1,Bnaive_P6,0.39648333,heldout,B naive
+S6_seoul:S6-D05-T1,Bnaive_P6,0.36416277,heldout,B naive
+S6_seoul:S6-D06-T1,Bnaive_P6,0.33312327,heldout,B naive
+S6_seoul:S6-D07-T1,Bnaive_P6,0.41126907,heldout,B naive
+S6_seoul:S6-D08-T1,Bnaive_P6,0.36214456,heldout,B naive
+S6_seoul:S6-D09-T1,Bnaive_P6,0.38403058,heldout,B naive
+S6_seoul:S6-D10-T1,Bnaive_P6,0.35404253,heldout,B naive
+S5_cambridge:S5-D02-T1,Bnaive_P7,0.25470915,heldout,B naive
+S5_cambridge:S5-D03-T1,Bnaive_P7,0.24453764,heldout,B naive
+S5_cambridge:S5-D04-T1,Bnaive_P7,0.20284979,heldout,B naive
+S5_cambridge:S5-D05-T1,Bnaive_P7,0.17120673,heldout,B naive
+S5_cambridge:S5-D06-T1,Bnaive_P7,0.18146838,heldout,B naive
+S5_cambridge:S5-D07-T1,Bnaive_P7,0.23745698,heldout,B naive
+S5_cambridge:S5-D08-T1,Bnaive_P7,0.24117312,heldout,B naive
+S5_cambridge:S5-D09-T1,Bnaive_P7,0.24153763,heldout,B naive
+S5_cambridge:S5-D10-T1,Bnaive_P7,0.22262983,heldout,B naive
+S5_cambridge:S5-D11-T1,Bnaive_P7,0.25447962,heldout,B naive
+S5_cambridge:S5-D12-T1,Bnaive_P7,0.23343818,heldout,B naive
+S6_seoul:S6-D01-T1,Bnaive_P7,0.20198114,heldout,B naive
+S6_seoul:S6-D02-T1,Bnaive_P7,0.26445946,heldout,B naive
+S6_seoul:S6-D03-T1,Bnaive_P7,0.1666738,heldout,B naive
+S6_seoul:S6-D04-T1,Bnaive_P7,0.2264275,heldout,B naive
+S6_seoul:S6-D05-T1,Bnaive_P7,0.23503329,heldout,B naive
+S6_seoul:S6-D06-T1,Bnaive_P7,0.29085448,heldout,B naive
+S6_seoul:S6-D07-T1,Bnaive_P7,0.19195263,heldout,B naive
+S6_seoul:S6-D08-T1,Bnaive_P7,0.22930913,heldout,B naive
+S6_seoul:S6-D09-T1,Bnaive_P7,0.23051831,heldout,B naive
+S6_seoul:S6-D10-T1,Bnaive_P7,0.2512653,heldout,B naive
