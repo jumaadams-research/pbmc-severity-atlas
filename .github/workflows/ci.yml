@@ -1,0 +1,48 @@
+name: ci
+on:
+  push: {branches: [main]}
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11", cache: pip}
+      - run: pip install -e .[dev]
+      - run: ruff check src tests --select E,F --ignore E501
+      - run: pytest -q
+
+  pipeline-smoke:
+    # Full Snakemake DAG on a small simulated subsample (CPU, ~15 min).
+    runs-on: ubuntu-latest
+    needs: unit
+    steps:
+      - uses: actions/checkout@v4
+      - uses: conda-incubator/setup-miniconda@v3
+        with: {miniforge-version: latest, activate-environment: atlas, python-version: "3.11"}
+      - shell: bash -el {0}
+        run: |
+          mamba install -y -c conda-forge -c bioconda snakemake r-base bioconductor-edger bioconductor-limma
+          pip install -e .[dev]
+      - shell: bash -el {0}
+        run: |
+          python - <<'PY'
+          import yaml
+          c = yaml.safe_load(open("config/test.yaml"))
+          c["merge"]["max_cells_per_sample"] = 250
+          c["integration"]["scvi"].update(max_epochs=15, scanvi_epochs=5, query_epochs=15)
+          c["programs"].update(ks=[3, 5], max_cells=3000)
+          c["ccc"]["n_perms"] = 20
+          yaml.safe_dump(c, open("config/ci.yaml", "w"))
+          PY
+          snakemake -s workflow/Snakefile --configfile config/ci.yaml -c 2
+      - uses: actions/upload-artifact@v4
+        with:
+          name: smoke-report
+          path: |
+            results_test/REPORT.md
+            results_test/figures/
+            results_test/replication/
