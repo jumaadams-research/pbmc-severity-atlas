@@ -1,0 +1,42 @@
+{
+  "selected": "scanvi",
+  "pool": "all",
+  "ranking_all": [
+    "scanvi",
+    "scvi",
+    "harmony",
+    "pca"
+  ],
+  "ranking_label_free": [
+    "scvi",
+    "harmony",
+    "pca"
+  ],
+  "scores": {
+    "scanvi": {
+      "Bio conservation": 0.8795,
+      "Batch correction": 0.7004,
+      "Total": 0.8079,
+      "total_scaled": 0.7707
+    },
+    "scvi": {
+      "Bio conservation": 0.7774,
+      "Batch correction": 0.7032,
+      "Total": 0.7477,
+      "total_scaled": 0.5485
+    },
+    "harmony": {
+      "Bio conservation": 0.7481,
+      "Batch correction": 0.7747,
+      "Total": 0.7587,
+      "total_scaled": 0.4693
+    },
+    "pca": {
+      "Bio conservation": 0.6983,
+      "Batch correction": 0.2884,
+      "Total": 0.5343,
+      "total_scaled": 0.0
+    }
+  },
+  "n_cells_scored": 15121
+}
