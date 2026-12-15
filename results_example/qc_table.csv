@@ -1,0 +1,7 @@
+study,input,unmapped_severity,low_counts,high_counts,low_genes,high_genes,high_mito,doublets,ambient_flagged_sample,small_sample,final,pct_removed
+S1_newcastle,5108,0,20,0,88,0,130,70,0,0,4800,6.029757243539546
+S2_berlin,4399,0,13,0,101,0,101,50,0,0,4134,6.024096385542165
+S3_seattle,3974,0,31,0,48,0,94,60,0,0,3741,5.863110216406642
+S4_stanford,4081,0,9,0,81,0,83,81,0,0,3827,6.22396471453075
+S5_cambridge,4982,0,31,0,85,0,111,93,294,0,4368,12.324367723805697
+S6_seoul,4100,0,15,0,95,0,93,100,0,0,3797,7.390243902439019

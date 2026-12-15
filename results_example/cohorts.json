@@ -1,0 +1,40 @@
+{
+  "dropped_longitudinal_samples": {
+    "S1_newcastle": [],
+    "S2_berlin": [],
+    "S3_seattle": [],
+    "S4_stanford": [],
+    "S5_cambridge": [],
+    "S6_seoul": []
+  },
+  "n_genes": 1521,
+  "n_hvg": 1000,
+  "train": {
+    "cells": 16502,
+    "donors": 43,
+    "studies": [
+      "S1_newcastle",
+      "S2_berlin",
+      "S3_seattle",
+      "S4_stanford"
+    ],
+    "donors_by_group": {
+      "mild": 17,
+      "healthy": 13,
+      "severe": 13
+    }
+  },
+  "heldout": {
+    "cells": 8165,
+    "donors": 21,
+    "studies": [
+      "S5_cambridge",
+      "S6_seoul"
+    ],
+    "donors_by_group": {
+      "mild": 8,
+      "healthy": 7,
+      "severe": 6
+    }
+  }
+}
