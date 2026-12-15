@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__</title>
+<meta name="claude:search" content="Interactive single-cell atlas explorer: a zoomable UMAP of immune cells from several studies in one shared reference space. Colour cells by cell type, disease severity, study or cohort, search gene expression, and filter mapped cells by confidence. Warm, rounded design; works like a lightweight cellxgene viewer.">
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/nunito@5/400.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/nunito@5/600.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/nunito@5/800.css" rel="stylesheet">
+<style>
+  :root { color-scheme:light dark; --bg:light-dark(#FFF8F0,#1E1712); --card:light-dark(#FFFFFF,#2A211A); --ink:light-dark(#2B2118,#F6EBDD);
+    --muted:light-dark(#7A6A5C,#BFAE9C); --accent:light-dark(#D9622B,#F08A4B); --line:light-dark(#F0E2D3,#4A3A2C); --hover:light-dark(#FFF1E6,#3A2C21); --field:light-dark(#FFFDFB,#231B15); }
+  :root[data-theme=light] { color-scheme:light } :root[data-theme=dark] { color-scheme:dark }
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Nunito", system-ui, sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:18px 24px 6px; }
+  h1 { margin:0; font-size:24px; font-weight:800; }
+  h1 span { color:var(--accent); }
+  .sub { color:var(--muted); font-size:15px; margin-top:4px; }
+  main { display:grid; grid-template-columns: 300px 1fr; gap:16px; padding:12px 24px 24px; height:calc(100vh - 90px); }
+  aside, .stage { background:var(--card); border-radius:18px; box-shadow:0 4px 18px rgba(120,70,30,.08); }
+  aside { padding:16px; overflow:auto; }
+  label.h { display:block; font-weight:800; font-size:14px; margin:14px 0 6px; }
+  select, input[type=text] { width:100%; font:inherit; font-size:15px; padding:9px 12px; border-radius:12px;
+    border:2px solid var(--line); background:var(--field); color:var(--ink); }
+  select:focus, input:focus { outline:none; border-color:var(--accent); }
+  .legend { margin-top:6px; }
+  .item { display:flex; align-items:center; gap:8px; padding:5px 8px; border-radius:10px; cursor:pointer; font-size:14px; }
+  .item:hover { background:var(--hover); }
+  .item.off { opacity:.35; }
+  .dot { width:13px; height:13px; border-radius:50%; flex:none; }
+  .count { margin-left:auto; color:var(--muted); font-size:12px; }
+  .stage { position:relative; overflow:hidden; }
+  canvas { width:100%; height:100%; display:block; cursor:grab; }
+  #tip { position:absolute; pointer-events:none; background:#2B2118; color:#fff; padding:8px 11px; border-radius:10px;
+    font-size:13px; display:none; line-height:1.35; }
+  .pill { display:inline-block; background:var(--hover); color:var(--accent); font-weight:800; border-radius:999px; padding:3px 10px; font-size:13px; }
+  .note { color:var(--muted); font-size:13px; margin-top:12px; line-height:1.45; }
+  .bar { height:12px; border-radius:6px; background:linear-gradient(90deg,#F3E6DA,#F4A259,#BC4B51,#5B2A86); margin-top:6px; }
+  .row { display:flex; justify-content:space-between; font-size:12px; color:var(--muted); }
+  input[type=range] { width:100%; accent-color:var(--accent); }
+  @media (max-width: 800px) { main { grid-template-columns:1fr; height:auto; } .stage { height:70vh; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>__TITLE__ <span>explorer</span></h1>
+  <div class="sub" id="sub"></div>
+</header>
+<main>
+  <aside>
+    <span class="pill" id="ncells"></span>
+    <label class="h" for="colorby">Colour cells by</label>
+    <select id="colorby"></select>
+    <label class="h" for="gene">…or by gene expression</label>
+    <input type="text" id="gene" list="genelist" placeholder="Type a gene, e.g. IFI27">
+    <datalist id="genelist"></datalist>
+    <div id="genebar" style="display:none"><div class="bar"></div><div class="row"><span>0</span><span id="gmax"></span></div></div>
+    <label class="h" for="conf">Held-out cells: minimum mapping confidence <span id="confv">0.00</span></label>
+    <input type="range" id="conf" min="0" max="1" step="0.05" value="0">
+    <div class="legend" id="legend"></div>
+    <div class="note">Drag to pan, scroll to zoom, double-click to reset. Click a legend entry to hide or show it.
+      Training studies and held-out studies share one scANVI latent space; held-out cells were placed by scArches mapping.</div>
+  </aside>
+  <div class="stage"><canvas id="cv"></canvas><div id="tip"></div></div>
+</main>
+<script>
+(async function(){
+  const D = await (await fetch("data.json")).json();
+  const cv = document.getElementById("cv"), ctx = cv.getContext("2d"), tip = document.getElementById("tip");
+  document.getElementById("sub").textContent = D.meta.subtitle || "";
+  document.getElementById("ncells").textContent = `${D.n.toLocaleString()} cells shown of ${D.meta.n_cells_total.toLocaleString()}`;
+  const sel = document.getElementById("colorby");
+  for (const [k,f] of Object.entries(D.fields)) { const o=document.createElement("option"); o.value=k; o.textContent=f.title; sel.appendChild(o); }
+  const dl = document.getElementById("genelist");
+  Object.keys(D.genes).sort().forEach(g=>{const o=document.createElement("option"); o.value=g; dl.appendChild(o);});
+  const cohort = D.fields.cohort; const heldIdx = cohort.categories.indexOf("heldout");
+  let field = sel.value, gene = null, gvals = null, hidden = new Set(), minConf = 0;
+  let view = {s:1, tx:0, ty:0};
+  const ramp = t => { const s=[[243,230,218],[244,162,89],[188,75,81],[91,42,134]];
+    const x=Math.min(.999,Math.max(0,t))*3, i=Math.floor(x), f=x-i, a=s[i], b=s[i+1];
+    return `rgb(${a.map((v,j)=>Math.round(v+(b[j]-v)*f)).join(",")})`; };
+  function size(){ const r=cv.getBoundingClientRect(), d=window.devicePixelRatio||1; cv.width=r.width*d; cv.height=r.height*d; ctx.setTransform(d,0,0,d,0,0); draw(); }
+  function px(i){ const r=cv.getBoundingClientRect(), m=24, w=r.width-2*m, h=r.height-2*m, s=Math.min(w,h);
+    return [m+(w-s)/2+D.x[i]*s, m+(h-s)/2+(1-D.y[i])*s]; }
+  function visible(i){ const f=D.fields[field]; if (!gene && hidden.has(f.codes[i])) return false;
+    if (cohort.codes[i]===heldIdx && D.conf[i]<minConf) return false; return true; }
+  function draw(){
+    const r=cv.getBoundingClientRect(); ctx.save(); ctx.clearRect(0,0,r.width,r.height);
+    ctx.translate(view.tx,view.ty); ctx.scale(view.s,view.s);
+    const rad = Math.max(0.7, 2.2/Math.sqrt(view.s)) * (D.n>30000?0.8:1.1);
+    const order = gene ? [...Array(D.n).keys()].sort((a,b)=>gvals[a]-gvals[b]) : [...Array(D.n).keys()];
+    const f=D.fields[field];
+    for (const i of order){ if(!visible(i)) continue; const [x,y]=px(i);
+      ctx.fillStyle = gene ? ramp(gvals[i]/255) : f.colors[f.codes[i]];
+      ctx.beginPath(); ctx.arc(x,y,rad,0,6.283); ctx.fill(); }
+    ctx.restore();
+  }
+  function legend(){
+    const el=document.getElementById("legend"); el.innerHTML="";
+    if (gene) return; const f=D.fields[field]; const cnt=new Array(f.categories.length).fill(0); f.codes.forEach(c=>cnt[c]++);
+    f.categories.forEach((c,j)=>{ const d=document.createElement("div"); d.className="item"+(hidden.has(j)?" off":"");
+      d.innerHTML=`<span class="dot" style="background:${f.colors[j]}"></span>${c}<span class="count">${cnt[j].toLocaleString()}</span>`;
+      d.onclick=()=>{ hidden.has(j)?hidden.delete(j):hidden.add(j); legend(); draw(); }; el.appendChild(d); });
+  }
+  sel.onchange=()=>{ field=sel.value; hidden.clear(); gene=null; document.getElementById("gene").value="";
+    document.getElementById("genebar").style.display="none"; legend(); draw(); };
+  document.getElementById("gene").oninput=e=>{ const g=e.target.value.trim().toUpperCase();
+    if (D.genes[g]) { gene=g; const b=atob(D.genes[g].b64); gvals=new Uint8Array(b.length); for(let i=0;i<b.length;i++) gvals[i]=b.charCodeAt(i);
+      document.getElementById("genebar").style.display="block"; document.getElementById("gmax").textContent=`${D.genes[g].max} log-norm`; }
+    else if (!g) { gene=null; document.getElementById("genebar").style.display="none"; }
+    legend(); draw(); };
+  document.getElementById("conf").oninput=e=>{ minConf=+e.target.value; document.getElementById("confv").textContent=minConf.toFixed(2); draw(); };
+  let drag=null;
+  cv.onmousedown=e=>{drag=[e.clientX-view.tx,e.clientY-view.ty]; cv.style.cursor="grabbing";};
+  window.onmouseup=()=>{drag=null; cv.style.cursor="grab";};
+  cv.ondblclick=()=>{view={s:1,tx:0,ty:0}; draw();};
+  cv.onwheel=e=>{ e.preventDefault(); const r=cv.getBoundingClientRect(), mx=e.clientX-r.left, my=e.clientY-r.top;
+    const k=e.deltaY<0?1.15:1/1.15; view.tx=mx-(mx-view.tx)*k; view.ty=my-(my-view.ty)*k; view.s*=k; draw(); };
+  cv.onmousemove=e=>{
+    if (drag){ view.tx=e.clientX-drag[0]; view.ty=e.clientY-drag[1]; draw(); return; }
+    const r=cv.getBoundingClientRect(), mx=(e.clientX-r.left-view.tx)/view.s, my=(e.clientY-r.top-view.ty)/view.s;
+    let best=-1, bd=36/(view.s*view.s);
+    for (let i=0;i<D.n;i+=1){ if(!visible(i)) continue; const [x,y]=px(i), d=(x-mx)**2+(y-my)**2; if(d<bd){bd=d;best=i;} }
+    if (best<0){ tip.style.display="none"; return; }
+    const F=D.fields, line=k=>`<b>${F[k].title}:</b> ${F[k].categories[F[k].codes[best]]}`;
+    tip.innerHTML=[line("final_label"),line("severity_group"),line("study"),
+      cohort.codes[best]===heldIdx?`<b>Mapping confidence:</b> ${D.conf[best].toFixed(2)}`:"",
+      gene?`<b>${gene}:</b> ${(gvals[best]/255*D.genes[gene].max).toFixed(2)}`:""].filter(Boolean).join("<br>");
+    tip.style.display="block"; tip.style.left=(e.clientX-r.left+14)+"px"; tip.style.top=(e.clientY-r.top+14)+"px"; };
+  cv.onmouseleave=()=>tip.style.display="none";
+  window.onresize=size; legend(); size();
+})();
+</script>
+</body>
+</html>
